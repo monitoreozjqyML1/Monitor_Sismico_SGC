@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T11:30:32.701843-05:00",
+  "actualizado": "2026-12-02T11:40:29.074970-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 2972,
@@ -2769,34 +2769,6 @@
       "categoria": "PGA BOG.11 - NIVEL VERDE",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vpdnos": {
-      "id": "SGC2026vpdnos",
-      "magnitud": 1.5,
-      "profundidad": 22.0,
-      "latitud": 7.161333333333333,
-      "longitud": -75.84566666666667,
-      "distancia_km": 335.71911809228,
-      "lugar": "Ituango - Antioquia, Colombia",
-      "hora_local": "2026-11-02 11:36:59",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-02 11:36:59",
-      "lat": 7.161333333333333,
-      "lon": -75.84566666666667,
-      "distancia_bogota": 335.7,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vpeghj": {
       "id": "SGC2026vpeghj",
@@ -79828,11 +79800,11 @@
       "id": "SGC2026xowuhg",
       "magnitud": 1.3,
       "profundidad": 5.0,
-      "latitud": 3.8575,
-      "longitud": -75.592,
-      "distancia_km": 193.41596556712597,
+      "latitud": 3.805713393365328,
+      "longitud": -75.62394565713636,
+      "distancia_km": 199.3597965440732,
       "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-30 16:07:04",
+      "hora_local": "2026-11-30 16:07:06",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -79841,7 +79813,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-11-30 16:07:04",
+      "fecha_local": "2026-11-30 16:07:06",
       "lat": 3.8575,
       "lon": -75.592,
       "distancia_bogota": 193.4,
@@ -84580,6 +84552,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-02T11:30:20.065507-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xrjshz": {
+      "id": "SGC2026xrjshz",
+      "magnitud": 1.4,
+      "profundidad": 13.0,
+      "latitud": 4.185100545613193,
+      "longitud": -75.52528980329066,
+      "distancia_km": 171.38501616485942,
+      "lugar": "Roncesvalles - Tolima, Colombia",
+      "hora_local": "2026-12-02 00:45:11",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-02 00:45:11",
+      "lat": 4.185100545613193,
+      "lon": -75.52528980329066,
+      "distancia_bogota": 171.4,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-02T11:40:17.024170-05:00",
       "alerta_enviada": false
     }
   }
