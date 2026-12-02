@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T13:30:27.592510-05:00",
+  "actualizado": "2026-12-02T13:40:31.410668-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 2991,
@@ -2769,34 +2769,6 @@
       "categoria": "PGA BOG.11 - NIVEL VERDE",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vphnjz": {
-      "id": "SGC2026vphnjz",
-      "magnitud": 1.6,
-      "profundidad": 16.0,
-      "latitud": 1.871764251418889,
-      "longitud": -75.65649654782345,
-      "distancia_km": 361.3882937828309,
-      "lugar": "Florencia - Caquetá, Colombia",
-      "hora_local": "2026-11-02 13:37:27",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-02 13:37:27",
-      "lat": 1.871764251418889,
-      "lon": -75.65649654782345,
-      "distancia_bogota": 361.4,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vpiank": {
       "id": "SGC2026vpiank",
@@ -84108,13 +84080,13 @@
     },
     "SGC2026xrivsb": {
       "id": "SGC2026xrivsb",
-      "magnitud": 1.0,
-      "profundidad": -3.0,
-      "latitud": 3.834795335349485,
-      "longitud": -75.58996034620318,
-      "distancia_km": 194.4735012190714,
+      "magnitud": 0.8,
+      "profundidad": 9.0,
+      "latitud": 3.814966738542106,
+      "longitud": -75.60187937273554,
+      "distancia_km": 196.72768983120358,
       "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-12-02 00:20:00",
+      "hora_local": "2026-12-02 00:19:59",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -84123,7 +84095,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-02 00:20:00",
+      "fecha_local": "2026-12-02 00:19:59",
       "lat": 3.834795335349485,
       "lon": -75.58996034620318,
       "distancia_bogota": 194.5,
@@ -85112,6 +85084,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-02T13:30:15.409124-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xrvsvk": {
+      "id": "SGC2026xrvsvk",
+      "magnitud": 1.6,
+      "profundidad": 148.0,
+      "latitud": 6.761666666666667,
+      "longitud": -73.197,
+      "distancia_km": 247.7252224799189,
+      "lugar": "Villanueva - Santander, Colombia",
+      "hora_local": "2026-12-02 06:47:52",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-02 06:47:52",
+      "lat": 6.761666666666667,
+      "lon": -73.197,
+      "distancia_bogota": 247.7,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-02T13:40:18.884185-05:00",
       "alerta_enviada": false
     }
   }
