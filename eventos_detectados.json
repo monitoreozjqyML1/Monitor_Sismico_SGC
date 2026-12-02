@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-02T16:20:36.425723-05:00",
+  "actualizado": "2026-12-02T16:30:34.495519-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 2999,
+    "total_eventos": 2998,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2769,34 +2769,6 @@
       "categoria": "PGA BOG.11 - NIVEL VERDE",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vpndpn": {
-      "id": "SGC2026vpndpn",
-      "magnitud": 1.2,
-      "profundidad": 17.0,
-      "latitud": 6.725804749865453,
-      "longitud": -73.11238046486086,
-      "distancia_km": 247.92375673182886,
-      "lugar": "Jordán - Santander, Colombia",
-      "hora_local": "2026-11-02 16:27:07",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-02 16:27:07",
-      "lat": 6.725804749865453,
-      "lon": -73.11238046486086,
-      "distancia_bogota": 247.9,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vpockn": {
       "id": "SGC2026vpockn",
