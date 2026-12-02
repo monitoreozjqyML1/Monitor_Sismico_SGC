@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-02T11:50:33.109659-05:00",
+  "actualizado": "2026-12-02T12:00:32.975809-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 2973,
+    "total_eventos": 2974,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2769,34 +2769,6 @@
       "categoria": "PGA BOG.11 - NIVEL VERDE",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vpeghj": {
-      "id": "SGC2026vpeghj",
-      "magnitud": 1.2,
-      "profundidad": 76.0,
-      "latitud": 5.585833333333333,
-      "longitud": -74.33983333333333,
-      "distancia_km": 101.69539710698207,
-      "lugar": "Yacopí - Cundinamarca, Colombia",
-      "hora_local": "2026-11-02 11:58:32",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-02 11:58:32",
-      "lat": 5.585833333333333,
-      "lon": -74.33983333333333,
-      "distancia_bogota": 101.7,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vpfrql": {
       "id": "SGC2026vpfrql",
@@ -84608,6 +84580,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-02T11:50:20.674770-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xjnnfm": {
+      "id": "SGC2026xjnnfm",
+      "magnitud": 2.0,
+      "profundidad": 131.0,
+      "latitud": 6.730034850517693,
+      "longitud": -73.11666067477637,
+      "distancia_km": 248.1466173946272,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-11-27 18:04:10",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-11-27 18:04:10",
+      "lat": 6.730034850517693,
+      "lon": -73.11666067477637,
+      "distancia_bogota": 248.1,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-02T12:00:20.919200-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xjnosa": {
+      "id": "SGC2026xjnosa",
+      "magnitud": 1.8,
+      "profundidad": 74.0,
+      "latitud": 8.393166666666666,
+      "longitud": -73.75366666666666,
+      "distancia_km": 410.9460479007393,
+      "lugar": "Morales - Bolívar, Colombia",
+      "hora_local": "2026-11-27 18:05:53",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-11-27 18:05:53",
+      "lat": 8.393166666666666,
+      "lon": -73.75366666666666,
+      "distancia_bogota": 410.9,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-02T12:00:20.919200-05:00",
       "alerta_enviada": false
     }
   }
