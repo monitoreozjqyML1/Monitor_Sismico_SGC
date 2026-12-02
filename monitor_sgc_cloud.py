@@ -307,7 +307,7 @@ def obtener_eventos():
     Los registros OVSP se excluyen expresamente.
     """
     try:
-        url = "https://monitor-sismico-sgc-1.onrender.com/api/sgc/eventos"
+        url = "https://monitor-sismico-sgc.onrender.com/api/sgc/eventos"
 
         token = os.environ.get("SGC_PROXY_TOKEN")
         if not token:
