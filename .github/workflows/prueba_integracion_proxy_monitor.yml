@@ -1,6 +1,8 @@
 ﻿name: Prueba integracion proxy y analizador
 
 on:
+  workflow_dispatch:
+
   push:
     branches:
       - prueba-api-quincenal-aislada
