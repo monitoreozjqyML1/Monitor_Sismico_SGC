@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-02T13:50:32.521815-05:00",
+  "actualizado": "2026-12-02T14:00:36.215221-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 2992,
+    "total_eventos": 2991,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2769,34 +2769,6 @@
       "categoria": "PGA BOG.11 - NIVEL VERDE",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vpiank": {
-      "id": "SGC2026vpiank",
-      "magnitud": 1.4,
-      "profundidad": 142.0,
-      "latitud": 6.801,
-      "longitud": -73.19333333333333,
-      "distancia_km": 251.91175265651043,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-11-02 13:52:42",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-02 13:52:42",
-      "lat": 6.801,
-      "lon": -73.19333333333333,
-      "distancia_bogota": 251.9,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vpilko": {
       "id": "SGC2026vpilko",
