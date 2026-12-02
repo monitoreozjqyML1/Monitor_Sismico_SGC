@@ -578,12 +578,67 @@ def api_sgc_diagnostico():
                 timeout=45
             )
 
-            resultados.append({
+            resultado = {
                 "perfil": nombre,
                 "http_status": respuesta.status_code,
                 "duracion_segundos": round(monotonic() - comienzo, 2),
                 "content_type": respuesta.headers.get("Content-Type")
-            })
+            }
+
+            # Inspeccion estructural solamente: nunca devuelve eventos ni
+            # el cuerpo de la respuesta del SGC.
+            if respuesta.status_code == 200:
+                try:
+                    datos = respuesta.json()
+                    resultado["json_valido"] = True
+                    resultado["document_type"] = (
+                        datos.get("type") if isinstance(datos, dict) else None
+                    )
+
+                    features = (
+                        datos.get("features")
+                        if isinstance(datos, dict)
+                        else None
+                    )
+                    resultado["features_es_lista"] = isinstance(features, list)
+                    resultado["features_count"] = (
+                        len(features) if isinstance(features, list) else None
+                    )
+
+                    metadata = (
+                        datos.get("metadata")
+                        if isinstance(datos, dict)
+                        else None
+                    )
+                    resultado["metadata_es_objeto"] = isinstance(metadata, dict)
+
+                    if isinstance(features, list):
+                        agencias = {}
+                        for feature in features:
+                            if not isinstance(feature, dict):
+                                continue
+                            propiedades = feature.get("properties")
+                            if not isinstance(propiedades, dict):
+                                continue
+                            agencia = str(propiedades.get("agency", "")).strip()
+                            if agencia:
+                                agencias[agencia] = agencias.get(agencia, 0) + 1
+                        resultado["agencias_en_features"] = agencias
+
+                    if isinstance(metadata, dict):
+                        resultado["metadata_keys"] = sorted(
+                            str(clave) for clave in metadata.keys()
+                        )
+                        if "agency" in metadata:
+                            resultado["metadata_agency"] = metadata.get("agency")
+                        if "count" in metadata:
+                            resultado["metadata_count"] = metadata.get("count")
+
+                except ValueError:
+                    resultado["json_valido"] = False
+                    resultado["json_error_tipo"] = "JSONDecodeError"
+
+            resultados.append(resultado)
 
         except requests.RequestException as error:
             resultados.append({
@@ -610,7 +665,6 @@ def api_sgc_diagnostico():
         "periodo_consultado": parametros,
         "resultados": resultados
     }), 200
-
 
 # API PGA BOG.11
 # Intermediario Render -> SGC
