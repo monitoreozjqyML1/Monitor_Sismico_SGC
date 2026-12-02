@@ -8,6 +8,7 @@ on:
       - prueba-api-quincenal-aislada
       - main
       - integrar-proxy-sgc-en-main
+      - reparacion/proxy-sgc-render
     paths:
       - monitor_sgc_cloud.py
       - .github/workflows/prueba_integracion_proxy_monitor.yml
