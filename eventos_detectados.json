@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T14:10:30.909570-05:00",
+  "actualizado": "2026-12-02T14:20:28.390973-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 2990,
@@ -84080,12 +84080,12 @@
     },
     "SGC2026xrjkud": {
       "id": "SGC2026xrjkud",
-      "magnitud": 1.8,
-      "profundidad": 121.0,
-      "latitud": 5.948523755016167,
-      "longitud": -73.2222346263928,
-      "distancia_km": 166.69879917166503,
-      "lugar": "Gámbita - Santander, Colombia",
+      "magnitud": 1.9,
+      "profundidad": 140.0,
+      "latitud": 6.079833333333333,
+      "longitud": -73.23533333333333,
+      "distancia_km": 178.17780794755075,
+      "lugar": "Suaita - Santander, Colombia",
       "hora_local": "2026-12-02 00:36:26",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -84640,11 +84640,11 @@
     },
     "SGC2026xrladd": {
       "id": "SGC2026xrladd",
-      "magnitud": 0.6,
-      "profundidad": -2.0,
-      "latitud": 3.8911085502824436,
-      "longitud": -75.62341007628375,
-      "distancia_km": 194.6770953938508,
+      "magnitud": 0.4,
+      "profundidad": 0.0,
+      "latitud": 3.8805,
+      "longitud": -75.63416666666667,
+      "distancia_km": 196.2849688809421,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-02 01:24:26",
       "candidato_acelerografico": false,
