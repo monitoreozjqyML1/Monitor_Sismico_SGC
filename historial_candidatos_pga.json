@@ -1,9 +1,9 @@
 {
   "version_esquema": 1,
   "creado": "2026-10-09T15:50:15.196934-05:00",
-  "actualizado": "2026-11-13T15:20:37.273812-05:00",
+  "actualizado": "2026-12-02T11:20:31.032360-05:00",
   "magnitud_minima": 4.0,
-  "total_candidatos": 57,
+  "total_candidatos": 58,
   "eventos": {
     "SGC2026sblqei": {
       "id": "SGC2026sblqei",
@@ -2927,6 +2927,60 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
+    },
+    "SGC2026xqhhaw": {
+      "id": "SGC2026xqhhaw",
+      "magnitud": 4.4,
+      "profundidad": 89.0,
+      "latitud": 5.126826703318349,
+      "longitud": -76.2993658437628,
+      "distancia_km": 251.04272150509678,
+      "lugar": "San José del Palmar - Chocó, Colombia",
+      "hora_local": "2026-12-01 10:27:14",
+      "candidato_acelerografico": true,
+      "acelerografia_bogota": {
+        "estado": "OK",
+        "estaciones": [
+          {
+            "descripcion": "Bogota, SGC",
+            "stationCode": "BOG",
+            "locationCode": "11",
+            "networkCode": "CM",
+            "latitude": 4.64,
+            "longitude": -74.08,
+            "elevation": 2584.0,
+            "distanceEpicentral": 252.0,
+            "distanceHipocentral": 267.0,
+            "pgaE": 0.085716,
+            "pgaN": 0.051385,
+            "pgaZ": 0.027027
+          }
+        ],
+        "pga_maximo_cm_s2": 0.085716,
+        "estacion_critica": "BOG.11",
+        "componente_critica": "EW"
+      },
+      "fecha_local": "2026-12-01 10:27:14",
+      "alerta_pga": {
+        "estado": "VERDE",
+        "porcentaje_ns": 0.9175892857142858,
+        "porcentaje_ew": 2.316648648648649,
+        "porcentaje_maximo": 2.316648648648649,
+        "componente_critica": "EW",
+        "pga_ns_m_s2": 0.00051385,
+        "pga_ew_m_s2": 0.00085716,
+        "pga_ns_critico_m_s2": 0.056,
+        "pga_ew_critico_m_s2": 0.037
+      },
+      "lat": 5.126826703318349,
+      "lon": -76.2993658437628,
+      "distancia_bogota": 251.0,
+      "tipo_magnitud": "MLv",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "PGA BOG.11 - NIVEL VERDE",
+      "fecha_deteccion": "2026-12-02T11:20:16.102018-05:00",
+      "alerta_enviada": true
     }
   },
   "alcance_registro": "Acumulaci?n desde la inicializaci?n del hist?rico; no incluye eventos anteriores que ya no est?n en el cat?logo operativo."
