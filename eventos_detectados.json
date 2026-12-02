@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-02T13:40:31.410668-05:00",
+  "actualizado": "2026-12-02T13:50:32.521815-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 2991,
+    "total_eventos": 2992,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -84052,11 +84052,11 @@
     },
     "SGC2026xrivsl": {
       "id": "SGC2026xrivsl",
-      "magnitud": 2.0,
-      "profundidad": 128.0,
-      "latitud": 6.735322476332994,
-      "longitud": -73.2782046813419,
-      "distancia_km": 241.62369965333266,
+      "magnitud": 1.8,
+      "profundidad": 134.0,
+      "latitud": 6.760703080246441,
+      "longitud": -73.22258573670732,
+      "distancia_km": 246.5337255556384,
       "lugar": "Zapatoca - Santander, Colombia",
       "hora_local": "2026-12-02 00:18:58",
       "candidato_acelerografico": false,
@@ -85112,6 +85112,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-02T13:40:18.884185-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xrmcua": {
+      "id": "SGC2026xrmcua",
+      "magnitud": 1.5,
+      "profundidad": 12.0,
+      "latitud": 3.825541990172708,
+      "longitud": -75.64237417129043,
+      "distancia_km": 200.02999320173518,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-02 01:57:02",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-02 01:57:02",
+      "lat": 3.825541990172708,
+      "lon": -75.64237417129043,
+      "distancia_bogota": 200.0,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-02T13:50:20.121027-05:00",
       "alerta_enviada": false
     }
   }
