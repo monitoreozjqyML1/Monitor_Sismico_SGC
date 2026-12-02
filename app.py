@@ -1,4 +1,4 @@
-﻿from flask import Flask, jsonify, render_template, request
+from flask import Flask, jsonify, render_template, request
 import hmac
 import json
 import math
@@ -498,6 +498,118 @@ def api_sgc_eventos():
             "estado": "error",
             "error": str(error)
         }), 502
+
+
+# ============================================================
+# DIAGNOSTICO TEMPORAL DE ACCESO AL SGC
+# No modifica el monitor ni el catalogo de eventos
+# ============================================================
+
+@app.route("/api/sgc/diagnostico", methods=["GET"])
+def api_sgc_diagnostico():
+
+    clave_configurada = os.environ.get("SGC_PROXY_TOKEN")
+
+    if not clave_configurada:
+        return jsonify({
+            "estado": "error",
+            "error": "Servicio sin clave configurada"
+        }), 503
+
+    autorizacion = request.headers.get("Authorization", "")
+    esquema, separador, clave_recibida = autorizacion.partition(" ")
+
+    if (
+        not separador
+        or esquema.lower() != "bearer"
+        or not hmac.compare_digest(
+            clave_recibida,
+            clave_configurada
+        )
+    ):
+        return jsonify({
+            "estado": "no_autorizado"
+        }), 401
+
+    ahora = datetime.now(timezone.utc)
+    inicio = ahora - timedelta(days=30)
+
+    parametros = {
+        "startdate": inicio.strftime("%Y-%m-%dT%H:%M:%S"),
+        "enddate": ahora.strftime("%Y-%m-%dT%H:%M:%S")
+    }
+
+    perfiles = [
+        (
+            "monitor_actual",
+            {
+                "User-Agent": "Monitor-Sismico-SGC/1.0",
+                "Accept": "application/json"
+            }
+        ),
+        (
+            "navegador",
+            {
+                "User-Agent": (
+                    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                    "AppleWebKit/537.36 (KHTML, like Gecko) "
+                    "Chrome/153.0.0.0 Safari/537.36"
+                ),
+                "Accept": "application/json, text/plain, */*",
+                "Accept-Language": "es-CO,es;q=0.9,en;q=0.8",
+                "Cache-Control": "no-cache",
+                "Pragma": "no-cache",
+                "Origin": "https://www.sgc.gov.co",
+                "Referer": "https://www.sgc.gov.co/"
+            }
+        )
+    ]
+
+    resultados = []
+
+    for nombre, encabezados in perfiles:
+        comienzo = monotonic()
+
+        try:
+            respuesta = requests.get(
+                URL_SGC,
+                params=parametros,
+                headers=encabezados,
+                timeout=45
+            )
+
+            resultados.append({
+                "perfil": nombre,
+                "http_status": respuesta.status_code,
+                "duracion_segundos": round(monotonic() - comienzo, 2),
+                "content_type": respuesta.headers.get("Content-Type")
+            })
+
+        except requests.RequestException as error:
+            resultados.append({
+                "perfil": nombre,
+                "http_status": getattr(
+                    getattr(error, "response", None),
+                    "status_code",
+                    None
+                ),
+                "duracion_segundos": round(monotonic() - comienzo, 2),
+                "error_tipo": type(error).__name__
+            })
+
+        except Exception as error:
+            resultados.append({
+                "perfil": nombre,
+                "http_status": None,
+                "duracion_segundos": round(monotonic() - comienzo, 2),
+                "error_tipo": type(error).__name__
+            })
+
+    return jsonify({
+        "estado": "diagnostico_completado",
+        "periodo_consultado": parametros,
+        "resultados": resultados
+    }), 200
 
 
 # API PGA BOG.11
