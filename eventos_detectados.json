@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-03T01:40:31.288155-05:00",
+  "actualizado": "2026-12-03T01:50:30.389193-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3044,
+    "total_eventos": 3046,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
-    "porcentaje_m4_o_mayores": 1.91,
+    "porcentaje_m4_o_mayores": 1.9,
     "eventos_mayor_igual_4": 58,
     "total_candidatos_acelerograficos": 58,
     "total_alertas": 8,
@@ -86596,6 +86596,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-03T01:40:18.023025-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xszqgy": {
+      "id": "SGC2026xszqgy",
+      "magnitud": 0.8,
+      "profundidad": 7.0,
+      "latitud": 3.807299681109918,
+      "longitud": -75.6399222818523,
+      "distancia_km": 200.80248001806086,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-02 21:50:04",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-02 21:50:04",
+      "lat": 3.807299681109918,
+      "lon": -75.6399222818523,
+      "distancia_bogota": 200.8,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-03T01:50:18.305764-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xszvkk": {
+      "id": "SGC2026xszvkk",
+      "magnitud": 2.1,
+      "profundidad": 126.0,
+      "latitud": 7.1415,
+      "longitud": -73.30066666666667,
+      "distancia_km": 283.40540470690365,
+      "lugar": "Lebrija - Santander, Colombia",
+      "hora_local": "2026-12-02 21:56:01",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-02 21:56:01",
+      "lat": 7.1415,
+      "lon": -73.30066666666667,
+      "distancia_bogota": 283.4,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-03T01:50:18.305764-05:00",
       "alerta_enviada": false
     }
   }
