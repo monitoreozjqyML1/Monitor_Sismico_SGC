@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T21:50:26.587124-05:00",
+  "actualizado": "2026-12-02T22:00:32.237543-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3027,
@@ -2769,34 +2769,6 @@
       "categoria": "PGA BOG.11 - NIVEL VERDE",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vpxyxz": {
-      "id": "SGC2026vpxyxz",
-      "magnitud": 1.0,
-      "profundidad": 9.0,
-      "latitud": 5.234165507368965,
-      "longitud": -75.54403838414378,
-      "distancia_km": 173.1219788228241,
-      "lugar": "Aranzazu - Caldas, Colombia",
-      "hora_local": "2026-11-02 21:53:37",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-02 21:53:37",
-      "lat": 5.234165507368965,
-      "lon": -75.54403838414378,
-      "distancia_bogota": 173.1,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vpyhpr": {
       "id": "SGC2026vpyhpr",
@@ -86120,6 +86092,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-02T20:50:23.207308-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xsznqk": {
+      "id": "SGC2026xsznqk",
+      "magnitud": 2.7,
+      "profundidad": 81.0,
+      "latitud": 4.1675,
+      "longitud": -76.89033333333333,
+      "distancia_km": 318.22305301238447,
+      "lugar": "El Litoral del San Juán (Docordó) - Chocó, Colombia",
+      "hora_local": "2026-12-02 21:47:03",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-02 21:47:03",
+      "lat": 4.1675,
+      "lon": -76.89033333333333,
+      "distancia_bogota": 318.2,
+      "tipo_magnitud": "MLr_1",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-02T22:00:20.018596-05:00",
       "alerta_enviada": false
     }
   }
