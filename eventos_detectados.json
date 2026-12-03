@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-02T22:00:32.237543-05:00",
+  "actualizado": "2026-12-02T22:10:28.698202-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3027,
+    "total_eventos": 3026,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2769,34 +2769,6 @@
       "categoria": "PGA BOG.11 - NIVEL VERDE",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vpyhpr": {
-      "id": "SGC2026vpyhpr",
-      "magnitud": 1.7,
-      "profundidad": 106.0,
-      "latitud": 5.960333333333333,
-      "longitud": -73.76433333333334,
-      "distancia_km": 143.0371018417796,
-      "lugar": "Bolivar - Santander, Colombia",
-      "hora_local": "2026-11-02 22:03:41",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-02 22:03:41",
-      "lat": 5.960333333333333,
-      "lon": -73.76433333333334,
-      "distancia_bogota": 143.0,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vpzkdl": {
       "id": "SGC2026vpzkdl",
