@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T06:50:30.700146-05:00",
+  "actualizado": "2026-12-03T07:00:30.400048-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3054,
@@ -85760,7 +85760,7 @@
     },
     "SGC2026xswxda": {
       "id": "SGC2026xswxda",
-      "magnitud": 1.5,
+      "magnitud": 1.7,
       "profundidad": 143.0,
       "latitud": 6.822166666666667,
       "longitud": -73.20566666666667,
@@ -85984,7 +85984,7 @@
     },
     "SGC2026xsyfrt": {
       "id": "SGC2026xsyfrt",
-      "magnitud": 1.5,
+      "magnitud": 1.7,
       "profundidad": 24.0,
       "latitud": 3.629371072425031,
       "longitud": -74.42125394209077,
@@ -86320,7 +86320,7 @@
     },
     "SGC2026xtbvgc": {
       "id": "SGC2026xtbvgc",
-      "magnitud": 1.6,
+      "magnitud": 1.7,
       "profundidad": 132.0,
       "latitud": 6.760703080246441,
       "longitud": -73.22258573670732,
@@ -86348,13 +86348,13 @@
     },
     "SGC2026xtbwdn": {
       "id": "SGC2026xtbwdn",
-      "magnitud": 1.8,
-      "profundidad": -2.0,
-      "latitud": 3.496122901879439,
-      "longitud": -76.07089463103836,
-      "distancia_km": 259.598951679475,
+      "magnitud": 1.7,
+      "profundidad": 2.0,
+      "latitud": 3.5521717355216325,
+      "longitud": -76.05511242568228,
+      "distancia_km": 254.8929169345271,
       "lugar": "Palmira - Valle del Cauca, Colombia",
-      "hora_local": "2026-12-02 22:57:13",
+      "hora_local": "2026-12-02 22:57:14",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -86363,7 +86363,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-02 22:57:13",
+      "fecha_local": "2026-12-02 22:57:14",
       "lat": 3.496122901879439,
       "lon": -76.07089463103836,
       "distancia_bogota": 259.6,
