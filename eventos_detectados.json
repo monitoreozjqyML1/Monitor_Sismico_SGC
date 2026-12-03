@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-02T21:10:39.502277-05:00",
+  "actualizado": "2026-12-02T21:20:41.477513-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3028,
+    "total_eventos": 3027,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2769,34 +2769,6 @@
       "categoria": "PGA BOG.11 - NIVEL VERDE",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vpwqdr": {
-      "id": "SGC2026vpwqdr",
-      "magnitud": 1.2,
-      "profundidad": 3.0,
-      "latitud": 2.3148333333333335,
-      "longitud": -75.76933333333334,
-      "distancia_km": 326.2955736557197,
-      "lugar": "Agrado - Huila, Colombia",
-      "hora_local": "2026-11-02 21:13:15",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-02 21:13:15",
-      "lat": 2.3148333333333335,
-      "lon": -75.76933333333334,
-      "distancia_bogota": 326.3,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vpxyxz": {
       "id": "SGC2026vpxyxz",
