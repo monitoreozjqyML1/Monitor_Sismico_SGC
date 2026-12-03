@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-03T06:20:32.607246-05:00",
+  "actualizado": "2026-12-03T06:30:29.524452-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3056,
+    "total_eventos": 3055,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vqowin": {
-      "id": "SGC2026vqowin",
-      "magnitud": 1.0,
-      "profundidad": 8.0,
-      "latitud": 6.165316413443518,
-      "longitud": -75.68976012724059,
-      "distancia_km": 241.27538006615998,
-      "lugar": "Angelópolis - Antioquia, Colombia",
-      "hora_local": "2026-11-03 06:23:31",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-03 06:23:31",
-      "lat": 6.165316413443518,
-      "lon": -75.68976012724059,
-      "distancia_bogota": 241.3,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vqptkl": {
       "id": "SGC2026vqptkl",
@@ -86908,13 +86880,13 @@
     },
     "SGC2026xptmbv": {
       "id": "SGC2026xptmbv",
-      "magnitud": 1.3,
-      "profundidad": 19.0,
-      "latitud": 7.343666666666667,
-      "longitud": -75.44216666666667,
-      "distancia_km": 329.6133852527151,
-      "lugar": "Valdivia - Antioquia, Colombia",
-      "hora_local": "2026-12-01 03:30:44",
+      "magnitud": 1.5,
+      "profundidad": 28.0,
+      "latitud": 7.449151961398667,
+      "longitud": -75.07979258445862,
+      "distancia_km": 324.2115085129085,
+      "lugar": "Cáceres - Antioquia, Colombia",
+      "hora_local": "2026-12-01 03:30:39",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -86923,7 +86895,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-01 03:30:44",
+      "fecha_local": "2026-12-01 03:30:39",
       "lat": 7.343666666666667,
       "lon": -75.44216666666667,
       "distancia_bogota": 329.6,
