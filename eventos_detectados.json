@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T20:10:28.903766-05:00",
+  "actualizado": "2026-12-02T20:20:29.575358-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3024,
@@ -85677,11 +85677,11 @@
     "SGC2026xsgvhu": {
       "id": "SGC2026xsgvhu",
       "magnitud": 1.9,
-      "profundidad": 146.0,
-      "latitud": 6.775,
-      "longitud": -73.13716666666667,
-      "distancia_km": 251.73674552636302,
-      "lugar": "Los Santos - Santander, Colombia",
+      "profundidad": 133.0,
+      "latitud": 6.748012778289718,
+      "longitud": -73.17978599988433,
+      "distancia_km": 247.08363644858727,
+      "lugar": "Villanueva - Santander, Colombia",
       "hora_local": "2026-12-02 12:22:38",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
