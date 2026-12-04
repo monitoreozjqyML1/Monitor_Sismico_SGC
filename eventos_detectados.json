@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-04T07:10:26.859304-05:00",
+  "actualizado": "2026-12-04T07:20:28.987661-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3155,
+    "total_eventos": 3153,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2852,62 +2852,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-04T09:10:18.720535-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026vsmeul": {
-      "id": "SGC2026vsmeul",
-      "magnitud": 2.4,
-      "profundidad": 97.0,
-      "latitud": 7.718333333333334,
-      "longitud": -73.65433333333333,
-      "distancia_km": 337.57315521385584,
-      "lugar": "Rionegro - Santander, Colombia",
-      "hora_local": "2026-11-04 07:11:46",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-04 07:11:46",
-      "lat": 7.718333333333334,
-      "lon": -73.65433333333333,
-      "distancia_bogota": 337.6,
-      "tipo_magnitud": "MLr_vmm",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-04T09:30:23.276853-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026vsmkix": {
-      "id": "SGC2026vsmkix",
-      "magnitud": 1.9,
-      "profundidad": 150.0,
-      "latitud": 6.811464288073333,
-      "longitud": -73.08993065315816,
-      "distancia_km": 257.5975321447926,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-11-04 07:18:13",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-04 07:18:13",
-      "lat": 6.811464288073333,
-      "lon": -73.08993065315816,
-      "distancia_bogota": 257.6,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-04T09:45:18.939624-05:00",
       "alerta_enviada": false
     },
     "SGC2026vsrbmi": {
