@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-03T22:50:31.135161-05:00",
+  "actualizado": "2026-12-03T23:00:32.604948-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3143,
+    "total_eventos": 3141,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,62 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vrvuxw": {
-      "id": "SGC2026vrvuxw",
-      "magnitud": 1.4,
-      "profundidad": 143.0,
-      "latitud": 6.809833333333334,
-      "longitud": -73.18033333333334,
-      "distancia_km": 253.37434833606054,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-11-03 22:57:34",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-03 22:57:34",
-      "lat": 6.809833333333334,
-      "lon": -73.18033333333334,
-      "distancia_bogota": 253.4,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-04T03:06:01.018584-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026vrvwua": {
-      "id": "SGC2026vrvwua",
-      "magnitud": 2.3,
-      "profundidad": 11.0,
-      "latitud": 6.702,
-      "longitud": -77.49483333333333,
-      "distancia_km": 438.6512681289177,
-      "lugar": "Juradó - Chocó, Colombia",
-      "hora_local": "2026-11-03 22:59:43",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-03 22:59:43",
-      "lat": 6.702,
-      "lon": -77.49483333333333,
-      "distancia_bogota": 438.7,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-04T03:06:01.018584-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vrwjik": {
       "id": "SGC2026vrwjik",
