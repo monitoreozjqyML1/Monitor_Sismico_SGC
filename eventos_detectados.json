@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T07:00:31.186729-05:00",
+  "actualizado": "2026-12-04T07:10:26.859304-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3155,
@@ -89150,11 +89150,11 @@
       "id": "SGC2026xusxhm",
       "magnitud": 1.7,
       "profundidad": 132.0,
-      "latitud": 6.786083684159887,
-      "longitud": -73.11560426723162,
-      "distancia_km": 253.84551247417895,
+      "latitud": 6.777623482855405,
+      "longitud": -73.15411910595704,
+      "distancia_km": 251.23868611110353,
       "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-12-03 20:35:57",
+      "hora_local": "2026-12-03 20:35:56",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -89163,7 +89163,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-03 20:35:57",
+      "fecha_local": "2026-12-03 20:35:56",
       "lat": 6.786083684159887,
       "lon": -73.11560426723162,
       "distancia_bogota": 253.8,
