@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-04T12:40:30.468306-05:00",
+  "actualizado": "2026-12-04T12:50:27.598880-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3186,
+    "total_eventos": 3187,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -90464,12 +90464,12 @@
     },
     "SGC2026xvkfzh": {
       "id": "SGC2026xvkfzh",
-      "magnitud": 2.2,
-      "profundidad": 144.0,
-      "latitud": 6.7895,
-      "longitud": -73.141,
-      "distancia_km": 253.0340526375352,
-      "lugar": "Los Santos - Santander, Colombia",
+      "magnitud": 2.3,
+      "profundidad": 136.0,
+      "latitud": 6.710999397582609,
+      "longitud": -73.20223738013726,
+      "distancia_km": 242.32044054418523,
+      "lugar": "Barichara - Santander, Colombia",
       "hora_local": "2026-12-04 05:18:57",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -90572,6 +90572,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-04T12:30:19.943872-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xvcrth": {
+      "id": "SGC2026xvcrth",
+      "magnitud": 1.7,
+      "profundidad": 114.0,
+      "latitud": 5.922166666666667,
+      "longitud": -73.74166666666666,
+      "distancia_km": 139.55602581978619,
+      "lugar": "Guavatá - Santander, Colombia",
+      "hora_local": "2026-12-04 01:31:14",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-04 01:31:14",
+      "lat": 5.922166666666667,
+      "lon": -73.74166666666666,
+      "distancia_bogota": 139.6,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-04T12:50:14.572581-05:00",
       "alerta_enviada": false
     }
   }
