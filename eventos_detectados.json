@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T06:50:27.786282-05:00",
+  "actualizado": "2026-12-04T07:00:31.186729-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3155,
@@ -88869,11 +88869,11 @@
     "SGC2026xuqjsp": {
       "id": "SGC2026xuqjsp",
       "magnitud": 1.7,
-      "profundidad": 146.0,
-      "latitud": 6.801333333333333,
-      "longitud": -72.971,
-      "distancia_km": 262.41958413744646,
-      "lugar": "Piedecuesta - Santander, Colombia",
+      "profundidad": 145.0,
+      "latitud": 6.7425,
+      "longitud": -73.16616666666667,
+      "distancia_km": 247.12926242510247,
+      "lugar": "Los Santos - Santander, Colombia",
       "hora_local": "2026-12-03 19:19:52",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
