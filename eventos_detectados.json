@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T04:20:35.074579-05:00",
+  "actualizado": "2026-12-04T04:30:40.201907-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3152,
@@ -88870,9 +88870,9 @@
       "id": "SGC2026xuptti",
       "magnitud": 1.1,
       "profundidad": 12.0,
-      "latitud": 3.869958047021239,
-      "longitud": -75.5924633250196,
-      "distancia_km": 192.7837857353001,
+      "latitud": 3.8702224283120037,
+      "longitud": -75.59592494405247,
+      "distancia_km": 193.1052614278211,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-03 19:01:19",
       "candidato_acelerografico": false,
