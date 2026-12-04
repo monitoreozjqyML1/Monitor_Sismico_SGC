@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T06:20:30.700379-05:00",
+  "actualizado": "2026-12-04T06:30:28.099910-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3153,
@@ -3104,34 +3104,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-04T10:45:19.444158-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026vskthj": {
-      "id": "SGC2026vskthj",
-      "magnitud": 0.8,
-      "profundidad": 29.0,
-      "latitud": 4.6815,
-      "longitud": -74.8275,
-      "distancia_km": 83.77888616778826,
-      "lugar": "Venadillo - Tolima, Colombia",
-      "hora_local": "2026-11-04 06:28:15",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-04 06:28:15",
-      "lat": 4.6815,
-      "lon": -74.8275,
-      "distancia_bogota": 83.8,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-04T11:45:19.253501-05:00",
       "alerta_enviada": false
     },
     "SGC2026vspwzs": {
@@ -89648,6 +89620,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-04T06:10:16.581435-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xuzlnx": {
+      "id": "SGC2026xuzlnx",
+      "magnitud": 1.8,
+      "profundidad": 155.0,
+      "latitud": 6.851166666666667,
+      "longitud": -72.9935,
+      "distancia_km": 266.21257292008966,
+      "lugar": "Piedecuesta - Santander, Colombia",
+      "hora_local": "2026-12-03 23:53:31",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-03 23:53:31",
+      "lat": 6.851166666666667,
+      "lon": -72.9935,
+      "distancia_bogota": 266.2,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-04T06:30:15.592790-05:00",
       "alerta_enviada": false
     }
   }
