@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-04T06:00:31.482156-05:00",
+  "actualizado": "2026-12-04T06:10:28.309804-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3152,
+    "total_eventos": 3153,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3104,34 +3104,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-04T10:45:19.444158-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026vsjyaa": {
-      "id": "SGC2026vsjyaa",
-      "magnitud": 1.9,
-      "profundidad": 12.0,
-      "latitud": 8.546,
-      "longitud": -74.0845,
-      "distancia_km": 426.43474223773654,
-      "lugar": "Norosi - Bolívar, Colombia",
-      "hora_local": "2026-11-04 06:03:33",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-04 06:03:33",
-      "lat": 8.546,
-      "lon": -74.0845,
-      "distancia_bogota": 426.4,
-      "tipo_magnitud": "MLr_vmm",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-04T11:30:21.097355-05:00",
       "alerta_enviada": false
     },
     "SGC2026vskthj": {
@@ -89620,6 +89592,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-04T05:30:16.871846-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xuyaeo": {
+      "id": "SGC2026xuyaeo",
+      "magnitud": 1.9,
+      "profundidad": 140.0,
+      "latitud": 6.722632174376272,
+      "longitud": -73.11986827158637,
+      "distancia_km": 247.25103664429028,
+      "lugar": "Jordán - Santander, Colombia",
+      "hora_local": "2026-12-03 23:10:09",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-03 23:10:09",
+      "lat": 6.722632174376272,
+      "lon": -73.11986827158637,
+      "distancia_bogota": 247.3,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-04T06:10:16.581435-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xuyucj": {
+      "id": "SGC2026xuyucj",
+      "magnitud": 1.6,
+      "profundidad": 152.0,
+      "latitud": 6.856833333333333,
+      "longitud": -73.13983333333333,
+      "distancia_km": 259.9391883071988,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-12-03 23:33:17",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-03 23:33:17",
+      "lat": 6.856833333333333,
+      "lon": -73.13983333333333,
+      "distancia_bogota": 259.9,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-04T06:10:16.581435-05:00",
       "alerta_enviada": false
     }
   }
