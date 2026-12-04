@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-03T21:50:28.876353-05:00",
+  "actualizado": "2026-12-03T22:00:29.203968-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3145,
+    "total_eventos": 3144,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vrtqpd": {
-      "id": "SGC2026vrtqpd",
-      "magnitud": 1.6,
-      "profundidad": 24.0,
-      "latitud": 4.478166666666667,
-      "longitud": -76.70766666666667,
-      "distancia_km": 293.26454207258735,
-      "lugar": "Istmina - Chocó, Colombia",
-      "hora_local": "2026-11-03 21:52:12",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-03 21:52:12",
-      "lat": 4.478166666666667,
-      "lon": -76.70766666666667,
-      "distancia_bogota": 293.3,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-04T03:06:01.018584-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vrutsh": {
       "id": "SGC2026vrutsh",
