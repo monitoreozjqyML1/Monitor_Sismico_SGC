@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-05T03:50:26.184964-05:00",
+  "actualizado": "2026-12-05T04:00:29.926320-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3279,
+    "total_eventos": 3280,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vublwj": {
-      "id": "SGC2026vublwj",
-      "magnitud": 2.1,
-      "profundidad": 48.0,
-      "latitud": 10.916833333333333,
-      "longitud": -73.70683333333334,
-      "distancia_km": 691.2281772412543,
-      "lugar": "Santa Marta - Magdalena, Colombia",
-      "hora_local": "2026-11-05 03:57:02",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-05 03:57:02",
-      "lat": 10.916833333333333,
-      "lon": -73.70683333333334,
-      "distancia_bogota": 691.2,
-      "tipo_magnitud": "MLr_4",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-05T08:35:29.540796-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vubvpo": {
       "id": "SGC2026vubvpo",
@@ -93176,6 +93148,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-05T02:10:13.756971-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xwrtxh": {
+      "id": "SGC2026xwrtxh",
+      "magnitud": 1.7,
+      "profundidad": 122.0,
+      "latitud": 6.773166666666667,
+      "longitud": -73.112,
+      "distancia_km": 252.70852941268254,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-12-04 22:10:48",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-04 22:10:48",
+      "lat": 6.773166666666667,
+      "lon": -73.112,
+      "distancia_bogota": 252.7,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-05T04:00:16.369341-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xxdbnp": {
+      "id": "SGC2026xxdbnp",
+      "magnitud": 2.3,
+      "profundidad": 20.0,
+      "latitud": 6.745666666666667,
+      "longitud": -75.9115,
+      "distancia_km": 304.30028282476405,
+      "lugar": "Buriticá - Antioquia, Colombia",
+      "hora_local": "2026-12-05 03:51:34",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-05 03:51:34",
+      "lat": 6.745666666666667,
+      "lon": -75.9115,
+      "distancia_bogota": 304.3,
+      "tipo_magnitud": "MLr_1",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-05T04:00:16.369341-05:00",
       "alerta_enviada": false
     }
   }
