@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-05T01:00:30.286650-05:00",
+  "actualizado": "2026-12-05T01:10:33.383020-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3283,
+    "total_eventos": 3282,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3048,34 +3048,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-05T09:40:17.498438-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026vtvpwx": {
-      "id": "SGC2026vtvpwx",
-      "magnitud": 1.4,
-      "profundidad": 17.0,
-      "latitud": 5.961833333333333,
-      "longitud": -76.58883333333333,
-      "distancia_km": 311.4148802651595,
-      "lugar": "Medio Atrato (Beté) - Chocó, Colombia",
-      "hora_local": "2026-11-05 01:00:40",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-05 01:00:40",
-      "lat": 5.961833333333333,
-      "lon": -76.58883333333333,
-      "distancia_bogota": 311.4,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-05T10:20:29.281001-05:00",
       "alerta_enviada": false
     },
     "SGC2026vtwdkf": {
