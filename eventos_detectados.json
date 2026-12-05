@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-04T22:40:28.891307-05:00",
+  "actualizado": "2026-12-04T22:50:37.921871-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3266,
+    "total_eventos": 3265,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -10,7 +10,7 @@
     "eventos_mayor_igual_4": 58,
     "total_candidatos_acelerograficos": 58,
     "total_alertas": 8,
-    "porcentaje_alertas": 0.24
+    "porcentaje_alertas": 0.25
   },
   "eventos": {
     "SGC2026sdbqkz": {
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vtrhqe": {
-      "id": "SGC2026vtrhqe",
-      "magnitud": 2.4,
-      "profundidad": 19.0,
-      "latitud": 6.934137206988323,
-      "longitud": -76.03532169796685,
-      "distancia_km": 329.0395659837015,
-      "lugar": "Uramita - Antioquia, Colombia",
-      "hora_local": "2026-11-04 22:50:22",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-04 22:50:22",
-      "lat": 6.934137206988323,
-      "lon": -76.03532169796685,
-      "distancia_bogota": 329.0,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-05T04:20:19.464428-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vtsjtl": {
       "id": "SGC2026vtsjtl",
