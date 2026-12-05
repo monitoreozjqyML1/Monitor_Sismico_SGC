@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-05T03:10:26.882622-05:00",
+  "actualizado": "2026-12-05T03:20:29.006502-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3285,
+    "total_eventos": 3284,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2908,34 +2908,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-05T08:45:22.637493-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026vuadny": {
-      "id": "SGC2026vuadny",
-      "magnitud": 1.8,
-      "profundidad": 80.0,
-      "latitud": 5.578389947945078,
-      "longitud": -74.33441603386719,
-      "distancia_km": 100.72937175550285,
-      "lugar": "Yacopí - Cundinamarca, Colombia",
-      "hora_local": "2026-11-05 03:17:10",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-05 03:17:10",
-      "lat": 5.578389947945078,
-      "lon": -74.33441603386719,
-      "distancia_bogota": 100.7,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-05T09:10:17.831449-05:00",
       "alerta_enviada": false
     },
     "SGC2026vubvpo": {
