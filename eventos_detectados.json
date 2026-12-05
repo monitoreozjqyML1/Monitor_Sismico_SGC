@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T08:50:31.683064-05:00",
+  "actualizado": "2026-12-05T09:00:29.087081-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3288,
@@ -92789,12 +92789,12 @@
     "SGC2026xxdbnp": {
       "id": "SGC2026xxdbnp",
       "magnitud": 2.3,
-      "profundidad": 20.0,
-      "latitud": 6.745666666666667,
-      "longitud": -75.9115,
-      "distancia_km": 304.30028282476405,
+      "profundidad": 52.0,
+      "latitud": 6.742725152474417,
+      "longitud": -75.86186232272725,
+      "distancia_km": 300.4098335820541,
       "lugar": "Buriticá - Antioquia, Colombia",
-      "hora_local": "2026-12-05 03:51:34",
+      "hora_local": "2026-12-05 03:51:32",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -92803,7 +92803,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-05 03:51:34",
+      "fecha_local": "2026-12-05 03:51:32",
       "lat": 6.745666666666667,
       "lon": -75.9115,
       "distancia_bogota": 304.3,
