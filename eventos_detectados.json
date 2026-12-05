@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-05T17:10:28.188129-05:00",
+  "actualizado": "2026-12-05T17:20:30.386572-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3287,
+    "total_eventos": 3288,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -93400,6 +93400,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-05T17:00:16.484426-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xxnowk": {
+      "id": "SGC2026xxnowk",
+      "magnitud": 2.0,
+      "profundidad": 135.0,
+      "latitud": 5.259017348700881,
+      "longitud": -73.75116833005757,
+      "distancia_km": 70.54892193800202,
+      "lugar": "Cucunubá - Cundinamarca, Colombia",
+      "hora_local": "2026-12-05 09:08:44",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-05 09:08:44",
+      "lat": 5.259017348700881,
+      "lon": -73.75116833005757,
+      "distancia_bogota": 70.5,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-05T17:20:17.991633-05:00",
       "alerta_enviada": false
     }
   }
