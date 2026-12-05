@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-04T20:50:24.990264-05:00",
+  "actualizado": "2026-12-04T21:00:29.130955-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3262,
+    "total_eventos": 3263,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -92700,6 +92700,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-04T20:50:12.651104-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xwfiak": {
+      "id": "SGC2026xwfiak",
+      "magnitud": 1.7,
+      "profundidad": 10.0,
+      "latitud": 6.5065,
+      "longitud": -73.07666666666667,
+      "distancia_km": 228.02172468177073,
+      "lugar": "San Gil - Santander, Colombia",
+      "hora_local": "2026-12-04 15:54:57",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-04 15:54:57",
+      "lat": 6.5065,
+      "lon": -73.07666666666667,
+      "distancia_bogota": 228.0,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-04T21:00:15.869174-05:00",
       "alerta_enviada": false
     }
   }
