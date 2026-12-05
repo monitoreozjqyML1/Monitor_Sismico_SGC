@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-05T18:00:29.012238-05:00",
+  "actualizado": "2026-12-05T18:10:36.281920-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3290,
+    "total_eventos": 3289,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vvdkpe": {
-      "id": "SGC2026vvdkpe",
-      "magnitud": 1.1,
-      "profundidad": 73.0,
-      "latitud": 5.702120392023128,
-      "longitud": -74.36352908068318,
-      "distancia_km": 114.83529119655745,
-      "lugar": "Yacopí - Cundinamarca, Colombia",
-      "hora_local": "2026-11-05 18:00:22",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-05 18:00:22",
-      "lat": 5.702120392023128,
-      "lon": -74.36352908068318,
-      "distancia_bogota": 114.8,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-05T21:53:27.161266-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vvenaw": {
       "id": "SGC2026vvenaw",
