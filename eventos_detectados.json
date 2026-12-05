@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-05T18:40:27.801903-05:00",
+  "actualizado": "2026-12-05T18:50:28.587729-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3288,
+    "total_eventos": 3289,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -93428,6 +93428,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-05T17:50:14.424515-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xxuxjo": {
+      "id": "SGC2026xxuxjo",
+      "magnitud": 1.4,
+      "profundidad": 29.0,
+      "latitud": 4.689011285811405,
+      "longitud": -74.89220844469708,
+      "distancia_km": 90.91813146948353,
+      "lugar": "Venadillo - Tolima, Colombia",
+      "hora_local": "2026-12-05 12:49:47",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-05 12:49:47",
+      "lat": 4.689011285811405,
+      "lon": -74.89220844469708,
+      "distancia_bogota": 90.9,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-05T18:50:15.330549-05:00",
       "alerta_enviada": false
     }
   }
