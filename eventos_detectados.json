@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-05T14:10:25.468482-05:00",
+  "actualizado": "2026-12-05T14:20:26.076076-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3301,
+    "total_eventos": 3300,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2852,34 +2852,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-05T16:15:20.941677-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026vuwats": {
-      "id": "SGC2026vuwats",
-      "magnitud": 1.4,
-      "profundidad": 14.0,
-      "latitud": 3.804391486911503,
-      "longitud": -75.61462478402889,
-      "distancia_km": 198.5430708829593,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-05 14:17:45",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-05 14:17:45",
-      "lat": 3.804391486911503,
-      "lon": -75.61462478402889,
-      "distancia_bogota": 198.5,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-05T21:53:27.161266-05:00",
       "alerta_enviada": false
     },
     "SGC2026vuwrvp": {
@@ -91892,7 +91864,7 @@
     },
     "SGC2026xxdbnp": {
       "id": "SGC2026xxdbnp",
-      "magnitud": 2.3,
+      "magnitud": 2.1,
       "profundidad": 52.0,
       "latitud": 6.742725152474417,
       "longitud": -75.86186232272725,
@@ -93097,10 +93069,10 @@
     "SGC2026xxbslx": {
       "id": "SGC2026xxbslx",
       "magnitud": 2.0,
-      "profundidad": 99.0,
-      "latitud": 6.322887662739497,
-      "longitud": -73.59224347276006,
-      "distancia_km": 186.93650924815393,
+      "profundidad": 113.0,
+      "latitud": 6.371,
+      "longitud": -73.56483333333334,
+      "distancia_km": 192.93207435923287,
       "lugar": "Santa Helena del Opón - Santander, Colombia",
       "hora_local": "2026-12-05 03:11:34",
       "candidato_acelerografico": false,
