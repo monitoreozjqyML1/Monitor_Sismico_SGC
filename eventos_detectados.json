@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-05T14:00:31.403508-05:00",
+  "actualizado": "2026-12-05T14:10:25.468482-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3300,
+    "total_eventos": 3301,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -92844,13 +92844,13 @@
     },
     "SGC2026xxbkty": {
       "id": "SGC2026xxbkty",
-      "magnitud": 2.0,
-      "profundidad": 7.0,
-      "latitud": 5.847001339362382,
-      "longitud": -72.88470836191223,
-      "distancia_km": 182.31952659999152,
-      "lugar": "Busbanzá - Boyacá, Colombia",
-      "hora_local": "2026-12-05 03:01:52",
+      "magnitud": 1.8,
+      "profundidad": 10.0,
+      "latitud": 5.867094317460527,
+      "longitud": -72.91567710739635,
+      "distancia_km": 181.43720957558435,
+      "lugar": "Floresta - Boyacá, Colombia",
+      "hora_local": "2026-12-05 03:01:53",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -92859,7 +92859,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-05 03:01:52",
+      "fecha_local": "2026-12-05 03:01:53",
       "lat": 5.847001339362382,
       "lon": -72.88470836191223,
       "distancia_bogota": 182.3,
@@ -93516,7 +93516,7 @@
     },
     "SGC2026xxhwor": {
       "id": "SGC2026xxhwor",
-      "magnitud": 1.6,
+      "magnitud": 1.5,
       "profundidad": 22.0,
       "latitud": 2.771718165183165,
       "longitud": -74.39985485280178,
@@ -93764,6 +93764,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-05T14:00:17.926242-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xxbjzw": {
+      "id": "SGC2026xxbjzw",
+      "magnitud": 0.5,
+      "profundidad": 9.0,
+      "latitud": 3.9825844768871557,
+      "longitud": -75.2972734174056,
+      "distancia_km": 158.1548149676741,
+      "lugar": "Ortega - Tolima, Colombia",
+      "hora_local": "2026-12-05 03:01:01",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-05 03:01:01",
+      "lat": 3.9825844768871557,
+      "lon": -75.2972734174056,
+      "distancia_bogota": 158.2,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-05T14:10:12.894340-05:00",
       "alerta_enviada": false
     }
   }
