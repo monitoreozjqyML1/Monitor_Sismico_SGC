@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-05T16:10:32.104880-05:00",
+  "actualizado": "2026-12-05T16:20:26.608544-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3291,
+    "total_eventos": 3290,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vuzuzh": {
-      "id": "SGC2026vuzuzh",
-      "magnitud": 1.9,
-      "profundidad": 17.0,
-      "latitud": 6.824,
-      "longitud": -76.029,
-      "distancia_km": 319.481965074436,
-      "lugar": "Cañasgordas - Antioquia, Colombia",
-      "hora_local": "2026-11-05 16:11:39",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-05 16:11:39",
-      "lat": 6.824,
-      "lon": -76.029,
-      "distancia_bogota": 319.5,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-05T21:53:27.161266-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vvaiiz": {
       "id": "SGC2026vvaiiz",
