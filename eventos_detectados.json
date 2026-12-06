@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-06T01:00:28.073214-05:00",
+  "actualizado": "2026-12-06T01:10:34.405236-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3292,
+    "total_eventos": 3290,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2854,34 +2854,6 @@
       "fecha_deteccion": "2026-11-06T08:05:22.169846-05:00",
       "alerta_enviada": false
     },
-    "SGC2026vvrlxo": {
-      "id": "SGC2026vvrlxo",
-      "magnitud": 2.4,
-      "profundidad": 14.0,
-      "latitud": 3.8117941630529244,
-      "longitud": -75.59548101990262,
-      "distancia_km": 196.29599935685104,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-06 01:04:18",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-06 01:04:18",
-      "lat": 3.8117941630529244,
-      "lon": -75.59548101990262,
-      "distancia_bogota": 196.3,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-06T08:50:20.780773-05:00",
-      "alerta_enviada": false
-    },
     "SGC2026vvtbpb": {
       "id": "SGC2026vvtbpb",
       "magnitud": 2.7,
@@ -3328,34 +3300,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-06T11:55:19.887860-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026vvrnlv": {
-      "id": "SGC2026vvrnlv",
-      "magnitud": 2.0,
-      "profundidad": 0.0,
-      "latitud": 6.816166666666667,
-      "longitud": -77.4365,
-      "distancia_km": 439.68319820921226,
-      "lugar": "Riosucio - Chocó, Colombia",
-      "hora_local": "2026-11-06 01:06:09",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-06 01:06:09",
-      "lat": 6.816166666666667,
-      "lon": -77.4365,
-      "distancia_bogota": 439.7,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-06T12:15:17.870034-05:00",
       "alerta_enviada": false
     },
     "SGC2026vwgtsu": {
