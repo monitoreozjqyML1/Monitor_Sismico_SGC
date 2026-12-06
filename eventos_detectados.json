@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-06T17:30:39.500931-05:00",
+  "actualizado": "2026-12-06T17:40:30.584968-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3302,
+    "total_eventos": 3303,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vwyjil": {
-      "id": "SGC2026vwyjil",
-      "magnitud": 1.6,
-      "profundidad": 10.0,
-      "latitud": 3.8176105514497563,
-      "longitud": -75.65459492456674,
-      "distancia_km": 201.644462506015,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-06 17:37:00",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-06 17:37:00",
-      "lat": 3.8176105514497563,
-      "lon": -75.65459492456674,
-      "distancia_bogota": 201.6,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-08T10:00:18.457002-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vxamcf": {
       "id": "SGC2026vxamcf",
@@ -93820,6 +93792,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-06T17:30:26.411491-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xzmeob": {
+      "id": "SGC2026xzmeob",
+      "magnitud": 2.7,
+      "profundidad": 143.0,
+      "latitud": 6.768105756387863,
+      "longitud": -73.10597092944509,
+      "distancia_km": 252.479869538862,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-12-06 10:35:32",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-06 10:35:32",
+      "lat": 6.768105756387863,
+      "lon": -73.10597092944509,
+      "distancia_bogota": 252.5,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T17:40:17.623985-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xztmtj": {
+      "id": "SGC2026xztmtj",
+      "magnitud": 0.8,
+      "profundidad": 9.0,
+      "latitud": 3.7935518539901354,
+      "longitud": -75.64360689659654,
+      "distancia_km": 201.92560656860022,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-06 14:16:16",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-06 14:16:16",
+      "lat": 3.7935518539901354,
+      "lon": -75.64360689659654,
+      "distancia_bogota": 201.9,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T17:40:17.623985-05:00",
       "alerta_enviada": false
     }
   }
