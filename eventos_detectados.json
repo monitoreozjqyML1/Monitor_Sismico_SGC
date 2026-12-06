@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-06T11:30:28.105450-05:00",
+  "actualizado": "2026-12-06T11:39:26.679848-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3309,
+    "total_eventos": 3311,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -94016,6 +94016,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-06T11:30:15.283425-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xyxjhi": {
+      "id": "SGC2026xyxjhi",
+      "magnitud": 1.6,
+      "profundidad": 122.0,
+      "latitud": 6.415333333333334,
+      "longitud": -73.55083333333333,
+      "distancia_km": 198.0985916913369,
+      "lugar": "Santa Helena del Opón - Santander, Colombia",
+      "hora_local": "2026-12-06 03:08:27",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-06 03:08:27",
+      "lat": 6.415333333333334,
+      "lon": -73.55083333333333,
+      "distancia_bogota": 198.1,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T11:39:13.892793-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xyxsmb": {
+      "id": "SGC2026xyxsmb",
+      "magnitud": 1.8,
+      "profundidad": 156.0,
+      "latitud": 6.843666666666667,
+      "longitud": -72.975,
+      "distancia_km": 266.393828934873,
+      "lugar": "Piedecuesta - Santander, Colombia",
+      "hora_local": "2026-12-06 03:19:07",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-06 03:19:07",
+      "lat": 6.843666666666667,
+      "lon": -72.975,
+      "distancia_bogota": 266.4,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T11:39:13.892793-05:00",
       "alerta_enviada": false
     }
   }
