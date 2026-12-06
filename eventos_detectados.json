@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-06T16:40:36.198208-05:00",
+  "actualizado": "2026-12-06T16:50:28.267896-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3300,
+    "total_eventos": 3301,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vwwnnx": {
-      "id": "SGC2026vwwnnx",
-      "magnitud": 2.0,
-      "profundidad": 137.0,
-      "latitud": 6.748012778289718,
-      "longitud": -73.1369921018231,
-      "distancia_km": 249.01305690035014,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-11-06 16:41:33",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-06 16:41:33",
-      "lat": 6.748012778289718,
-      "lon": -73.1369921018231,
-      "distancia_bogota": 249.0,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-08T10:00:18.457002-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vwxhsh": {
       "id": "SGC2026vwxhsh",
@@ -93764,6 +93736,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-06T16:20:14.448079-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xzksfl": {
+      "id": "SGC2026xzksfl",
+      "magnitud": 2.3,
+      "profundidad": 43.0,
+      "latitud": 4.230045365043254,
+      "longitud": -76.78519792609643,
+      "distancia_km": 305.4814995986632,
+      "lugar": "El Litoral del San Juán (Docordó) - Chocó, Colombia",
+      "hora_local": "2026-12-06 09:51:04",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-06 09:51:04",
+      "lat": 4.230045365043254,
+      "lon": -76.78519792609643,
+      "distancia_bogota": 305.5,
+      "tipo_magnitud": "MLr_1",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T16:50:15.651852-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xzkwgd": {
+      "id": "SGC2026xzkwgd",
+      "magnitud": 1.7,
+      "profundidad": 113.0,
+      "latitud": 6.390166666666667,
+      "longitud": -73.645,
+      "distancia_km": 192.60473776608515,
+      "lugar": "Santa Helena del Opón - Santander, Colombia",
+      "hora_local": "2026-12-06 09:55:44",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-06 09:55:44",
+      "lat": 6.390166666666667,
+      "lon": -73.645,
+      "distancia_bogota": 192.6,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T16:50:15.651852-05:00",
       "alerta_enviada": false
     }
   }
