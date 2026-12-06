@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T07:40:27.388438-05:00",
+  "actualizado": "2026-12-06T07:50:28.110959-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3296,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vwexoh": {
-      "id": "SGC2026vwexoh",
-      "magnitud": 2.6,
-      "profundidad": 14.0,
-      "latitud": 3.8287145656618886,
-      "longitud": -75.64664320958012,
-      "distancia_km": 200.26883438079508,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-06 07:50:05",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-06 07:50:05",
-      "lat": 3.8287145656618886,
-      "lon": -75.64664320958012,
-      "distancia_bogota": 200.3,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-06T10:35:23.293009-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vweyps": {
       "id": "SGC2026vweyps",
@@ -87132,11 +87104,11 @@
     },
     "SGC2026xwdalm": {
       "id": "SGC2026xwdalm",
-      "magnitud": 3.5,
+      "magnitud": 3.4,
       "profundidad": 15.0,
-      "latitud": 3.821311889520467,
-      "longitud": -75.59550978213025,
-      "distancia_km": 195.76092225249138,
+      "latitud": 3.816024263705166,
+      "longitud": -75.59549379419408,
+      "distancia_km": 196.05766162276606,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-04 14:45:47",
       "candidato_acelerografico": false,
@@ -93652,6 +93624,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-06T07:00:16.114040-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xyznkd": {
+      "id": "SGC2026xyznkd",
+      "magnitud": 2.1,
+      "profundidad": 51.0,
+      "latitud": 5.600597976369343,
+      "longitud": -76.24428159745096,
+      "distancia_km": 260.09995469559715,
+      "lugar": "Lloró - Chocó, Colombia",
+      "hora_local": "2026-12-06 04:13:33",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-06 04:13:33",
+      "lat": 5.600597976369343,
+      "lon": -76.24428159745096,
+      "distancia_bogota": 260.1,
+      "tipo_magnitud": "MLr_1",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T07:50:14.850032-05:00",
       "alerta_enviada": false
     }
   }
