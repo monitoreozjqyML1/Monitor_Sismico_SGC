@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-06T14:20:29.700678-05:00",
+  "actualizado": "2026-12-06T14:30:39.105530-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3304,
+    "total_eventos": 3303,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vwrwho": {
-      "id": "SGC2026vwrwho",
-      "magnitud": 1.0,
-      "profundidad": 9.0,
-      "latitud": 3.787,
-      "longitud": -75.692,
-      "distancia_km": 206.93578169760593,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-06 14:20:51",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-06 14:20:51",
-      "lat": 3.787,
-      "lon": -75.692,
-      "distancia_bogota": 206.9,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-08T10:00:18.457002-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vwsosf": {
       "id": "SGC2026vwsosf",
