@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-06T06:50:28.222633-05:00",
+  "actualizado": "2026-12-06T07:00:29.183368-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3297,
+    "total_eventos": 3298,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -93680,6 +93680,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-06T06:50:15.391843-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xymldw": {
+      "id": "SGC2026xymldw",
+      "magnitud": 1.9,
+      "profundidad": 148.0,
+      "latitud": 6.809333333333333,
+      "longitud": -72.98416666666667,
+      "distancia_km": 262.53647171651795,
+      "lugar": "Piedecuesta - Santander, Colombia",
+      "hora_local": "2026-12-05 21:38:44",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-05 21:38:44",
+      "lat": 6.809333333333333,
+      "lon": -72.98416666666667,
+      "distancia_bogota": 262.5,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T07:00:16.114040-05:00",
       "alerta_enviada": false
     }
   }
