@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-06T06:00:33.274984-05:00",
+  "actualizado": "2026-12-06T06:10:25.589020-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3295,
+    "total_eventos": 3296,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -93624,6 +93624,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-06T06:00:19.457228-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xyoxjn": {
+      "id": "SGC2026xyoxjn",
+      "magnitud": 1.6,
+      "profundidad": 142.0,
+      "latitud": 6.305166666666667,
+      "longitud": -73.97366666666667,
+      "distancia_km": 177.59770808159004,
+      "lugar": "Cimitarra - Santander, Colombia",
+      "hora_local": "2026-12-05 22:53:15",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-05 22:53:15",
+      "lat": 6.305166666666667,
+      "lon": -73.97366666666667,
+      "distancia_bogota": 177.6,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T06:10:13.274857-05:00",
       "alerta_enviada": false
     }
   }
