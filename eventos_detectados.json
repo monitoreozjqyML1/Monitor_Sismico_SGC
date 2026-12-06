@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-06T15:50:26.293127-05:00",
+  "actualizado": "2026-12-06T16:00:29.494251-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3298,
+    "total_eventos": 3300,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -93684,13 +93684,13 @@
     },
     "SGC2026xzjdeh": {
       "id": "SGC2026xzjdeh",
-      "magnitud": 2.0,
-      "profundidad": 46.0,
-      "latitud": 3.3091666666666666,
-      "longitud": -76.48833333333333,
-      "distancia_km": 310.0418917252189,
-      "lugar": "Cali - Valle del Cauca, Colombia",
-      "hora_local": "2026-12-06 09:03:26",
+      "magnitud": 1.7,
+      "profundidad": 39.0,
+      "latitud": 3.2465469633972193,
+      "longitud": -76.37019533349915,
+      "distancia_km": 302.4858545330105,
+      "lugar": "Puerto Tejada - Cauca, Colombia",
+      "hora_local": "2026-12-06 09:03:25",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -93699,7 +93699,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-06 09:03:26",
+      "fecha_local": "2026-12-06 09:03:25",
       "lat": 3.3091666666666666,
       "lon": -76.48833333333333,
       "distancia_bogota": 310.0,
@@ -93708,6 +93708,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-06T15:50:13.533100-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xzjere": {
+      "id": "SGC2026xzjere",
+      "magnitud": 1.9,
+      "profundidad": 39.0,
+      "latitud": 3.257122215027821,
+      "longitud": -76.37023067605098,
+      "distancia_km": 301.85645445916526,
+      "lugar": "Puerto Tejada - Cauca, Colombia",
+      "hora_local": "2026-12-06 09:05:08",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-06 09:05:08",
+      "lat": 3.257122215027821,
+      "lon": -76.37023067605098,
+      "distancia_bogota": 301.9,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T16:00:16.602174-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xzvskj": {
+      "id": "SGC2026xzvskj",
+      "magnitud": 2.3,
+      "profundidad": 97.0,
+      "latitud": 4.825833333333334,
+      "longitud": -76.257,
+      "distancia_km": 242.44524630492097,
+      "lugar": "San José del Palmar - Chocó, Colombia",
+      "hora_local": "2026-12-06 15:23:06",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-06 15:23:06",
+      "lat": 4.825833333333334,
+      "lon": -76.257,
+      "distancia_bogota": 242.4,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T16:00:16.602174-05:00",
       "alerta_enviada": false
     }
   }
