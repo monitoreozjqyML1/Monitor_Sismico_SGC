@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-06T13:20:30.099305-05:00",
+  "actualizado": "2026-12-06T13:30:30.917446-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3306,
+    "total_eventos": 3307,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -93932,6 +93932,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-06T12:50:14.099304-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xzegvb": {
+      "id": "SGC2026xzegvb",
+      "magnitud": 1.7,
+      "profundidad": 124.0,
+      "latitud": 5.417646123159919,
+      "longitud": -73.80472285418806,
+      "distancia_km": 83.97103997560691,
+      "lugar": "Susa - Cundinamarca, Colombia",
+      "hora_local": "2026-12-06 06:36:48",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-06 06:36:48",
+      "lat": 5.417646123159919,
+      "lon": -73.80472285418806,
+      "distancia_bogota": 84.0,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T13:30:17.442846-05:00",
       "alerta_enviada": false
     }
   }
