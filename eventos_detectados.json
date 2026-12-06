@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-06T00:20:27.888491-05:00",
+  "actualizado": "2026-12-06T00:30:32.007452-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3286,
+    "total_eventos": 3287,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
-    "porcentaje_m4_o_mayores": 1.77,
+    "porcentaje_m4_o_mayores": 1.76,
     "eventos_mayor_igual_4": 58,
     "total_candidatos_acelerograficos": 58,
     "total_alertas": 8,
@@ -3048,34 +3048,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-06T09:40:19.322648-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026vvqfva": {
-      "id": "SGC2026vvqfva",
-      "magnitud": 1.7,
-      "profundidad": 8.0,
-      "latitud": 3.0021666666666667,
-      "longitud": -72.82183333333333,
-      "distancia_km": 235.25255568806634,
-      "lugar": "Mapiripán - Meta, Colombia",
-      "hora_local": "2026-11-06 00:27:05",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-06 00:27:05",
-      "lat": 3.0021666666666667,
-      "lon": -72.82183333333333,
-      "distancia_bogota": 235.3,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-06T09:45:19.096290-05:00",
       "alerta_enviada": false
     },
     "SGC2026vvsmcf": {
@@ -93320,7 +93292,7 @@
     },
     "SGC2026xyknfw": {
       "id": "SGC2026xyknfw",
-      "magnitud": 0.8,
+      "magnitud": 0.7,
       "profundidad": 15.0,
       "latitud": 3.789586134628659,
       "longitud": -75.63800475815844,
@@ -93372,6 +93344,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-06T00:20:14.727168-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xykulc": {
+      "id": "SGC2026xykulc",
+      "magnitud": 0.4,
+      "profundidad": 11.0,
+      "latitud": 3.7903792785009545,
+      "longitud": -75.62283427309214,
+      "distancia_km": 200.1216682661244,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-05 20:49:09",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-05 20:49:09",
+      "lat": 3.7903792785009545,
+      "lon": -75.62283427309214,
+      "distancia_bogota": 200.1,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T00:30:17.504244-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xykvub": {
+      "id": "SGC2026xykvub",
+      "magnitud": 0.7,
+      "profundidad": 11.0,
+      "latitud": 3.821047508229702,
+      "longitud": -75.61281203285444,
+      "distancia_km": 197.43361790787193,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-05 20:50:42",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-05 20:50:42",
+      "lat": 3.821047508229702,
+      "lon": -75.61281203285444,
+      "distancia_bogota": 197.4,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T00:30:17.504244-05:00",
       "alerta_enviada": false
     }
   }
