@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-06T06:30:29.400733-05:00",
+  "actualizado": "2026-12-06T06:40:29.798493-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3295,
+    "total_eventos": 3297,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -93624,6 +93624,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-06T06:10:13.274857-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xykfew": {
+      "id": "SGC2026xykfew",
+      "magnitud": 1.7,
+      "profundidad": 129.0,
+      "latitud": 6.9055,
+      "longitud": -72.90716666666667,
+      "distancia_km": 275.9523829047623,
+      "lugar": "Santa Bárbara - Santander, Colombia",
+      "hora_local": "2026-12-05 20:31:28",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-05 20:31:28",
+      "lat": 6.9055,
+      "lon": -72.90716666666667,
+      "distancia_bogota": 276.0,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T06:40:16.337693-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xylctg": {
+      "id": "SGC2026xylctg",
+      "magnitud": 1.3,
+      "profundidad": 44.0,
+      "latitud": 3.482,
+      "longitud": -74.407,
+      "distancia_km": 141.6163456156531,
+      "lugar": "Uribe - Meta, Colombia",
+      "hora_local": "2026-12-05 20:58:48",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-05 20:58:48",
+      "lat": 3.482,
+      "lon": -74.407,
+      "distancia_bogota": 141.6,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-06T06:40:16.337693-05:00",
       "alerta_enviada": false
     }
   }
