@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-07T13:50:31.897197-05:00",
+  "actualizado": "2026-12-07T14:00:36.379808-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3398,
+    "total_eventos": 3399,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -96508,6 +96508,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-07T13:50:18.596917-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yasjub": {
+      "id": "SGC2026yasjub",
+      "magnitud": 1.2,
+      "profundidad": 20.0,
+      "latitud": 5.934775927896383,
+      "longitud": -73.32584071342211,
+      "distancia_km": 159.1958838785424,
+      "lugar": "Gámbita - Santander, Colombia",
+      "hora_local": "2026-12-07 02:47:05",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-07 02:47:05",
+      "lat": 5.934775927896383,
+      "lon": -73.32584071342211,
+      "distancia_bogota": 159.2,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-07T14:00:23.336313-05:00",
       "alerta_enviada": false
     }
   }
