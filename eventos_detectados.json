@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T19:50:29.185388-05:00",
+  "actualizado": "2026-12-06T20:00:30.584545-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3317,
@@ -93545,10 +93545,10 @@
     "SGC2026xzwrbw": {
       "id": "SGC2026xzwrbw",
       "magnitud": 2.8,
-      "profundidad": 111.0,
-      "latitud": 6.3755,
-      "longitud": -73.63866666666667,
-      "distancia_km": 191.19896578659188,
+      "profundidad": 112.0,
+      "latitud": 6.39,
+      "longitud": -73.63733333333333,
+      "distancia_km": 192.79676897673158,
       "lugar": "Santa Helena del Opón - Santander, Colombia",
       "hora_local": "2026-12-06 15:51:49",
       "candidato_acelerografico": false,
