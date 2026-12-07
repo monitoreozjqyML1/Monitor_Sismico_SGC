@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T10:10:30.600594-05:00",
+  "actualizado": "2026-12-07T10:16:15.494078-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3371,
@@ -95224,13 +95224,13 @@
     },
     "SGC2026yayczi": {
       "id": "SGC2026yayczi",
-      "magnitud": 2.9,
-      "profundidad": 147.0,
-      "latitud": 2.966833333333333,
-      "longitud": -76.361,
-      "distancia_km": 319.5240931490812,
+      "magnitud": 2.8,
+      "profundidad": 143.0,
+      "latitud": 3.0329268804590477,
+      "longitud": -76.36950614779136,
+      "distancia_km": 315.87096674084233,
       "lugar": "Caloto - Cauca, Colombia",
-      "hora_local": "2026-12-07 05:40:16",
+      "hora_local": "2026-12-07 05:40:15",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -95239,7 +95239,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-07 05:40:16",
+      "fecha_local": "2026-12-07 05:40:15",
       "lat": 2.966833333333333,
       "lon": -76.361,
       "distancia_bogota": 319.5,
