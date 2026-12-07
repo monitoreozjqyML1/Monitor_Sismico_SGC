@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-07T13:30:30.636440-05:00",
+  "actualizado": "2026-12-07T13:40:30.904055-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3396,
+    "total_eventos": 3397,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vylzjm": {
-      "id": "SGC2026vylzjm",
-      "magnitud": 2.5,
-      "profundidad": 40.0,
-      "latitud": 4.335797881349279,
-      "longitud": -76.7431017645994,
-      "distancia_km": 299.0010502568125,
-      "lugar": "El Litoral del San Juán (Docordó) - Chocó, Colombia",
-      "hora_local": "2026-11-07 13:32:20",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-07 13:32:20",
-      "lat": 4.335797881349279,
-      "lon": -76.7431017645994,
-      "distancia_bogota": 299.0,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-08T10:00:18.457002-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vyojmo": {
       "id": "SGC2026vyojmo",
@@ -96452,6 +96424,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-07T13:30:17.437524-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yarrpw": {
+      "id": "SGC2026yarrpw",
+      "magnitud": 1.2,
+      "profundidad": 35.0,
+      "latitud": 1.9311666666666665,
+      "longitud": -75.91783333333333,
+      "distancia_km": 370.83296276731687,
+      "lugar": "Timaná - Huila, Colombia",
+      "hora_local": "2026-12-07 02:26:03",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-07 02:26:03",
+      "lat": 1.9311666666666665,
+      "lon": -75.91783333333333,
+      "distancia_bogota": 370.8,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-07T13:40:17.953992-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yayxik": {
+      "id": "SGC2026yayxik",
+      "magnitud": 1.5,
+      "profundidad": 108.0,
+      "latitud": 5.972833333333333,
+      "longitud": -73.71683333333333,
+      "distancia_km": 145.71791237826352,
+      "lugar": "Guavatá - Santander, Colombia",
+      "hora_local": "2026-12-07 06:03:53",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-07 06:03:53",
+      "lat": 5.972833333333333,
+      "lon": -73.71683333333333,
+      "distancia_bogota": 145.7,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-07T13:40:17.953992-05:00",
       "alerta_enviada": false
     }
   }
