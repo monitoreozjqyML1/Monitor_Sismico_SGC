@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-07T02:40:28.979543-05:00",
+  "actualizado": "2026-12-07T02:50:31.119012-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3367,
+    "total_eventos": 3366,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vxqozr": {
-      "id": "SGC2026vxqozr",
-      "magnitud": 1.7,
-      "profundidad": 103.0,
-      "latitud": 5.685199989414163,
-      "longitud": -73.87875864105821,
-      "distancia_km": 110.42158720802126,
-      "lugar": "Chiquinquirá - Boyacá, Colombia",
-      "hora_local": "2026-11-07 02:46:39",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-07 02:46:39",
-      "lat": 5.685199989414163,
-      "lon": -73.87875864105821,
-      "distancia_bogota": 110.4,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-08T10:00:18.457002-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vxrhog": {
       "id": "SGC2026vxrhog",
