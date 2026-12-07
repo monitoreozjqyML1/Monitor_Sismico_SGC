@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-07T05:00:32.212963-05:00",
+  "actualizado": "2026-12-07T05:10:31.407457-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3365,
+    "total_eventos": 3366,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -95584,6 +95584,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-07T05:00:18.824518-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yalbpf": {
+      "id": "SGC2026yalbpf",
+      "magnitud": 1.3,
+      "profundidad": 10.0,
+      "latitud": 4.369638686567208,
+      "longitud": -73.80026695859033,
+      "distancia_km": 48.463321379373056,
+      "lugar": "Quetame - Cundinamarca, Colombia",
+      "hora_local": "2026-12-06 23:06:24",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-06 23:06:24",
+      "lat": 4.369638686567208,
+      "lon": -73.80026695859033,
+      "distancia_bogota": 48.5,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-07T05:10:17.125100-05:00",
       "alerta_enviada": false
     }
   }
