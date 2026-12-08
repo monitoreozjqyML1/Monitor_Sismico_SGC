@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T15:40:28.590346-05:00",
+  "actualizado": "2026-12-08T15:50:30.605515-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3483,
@@ -94328,11 +94328,11 @@
     },
     "SGC2026ybghot": {
       "id": "SGC2026ybghot",
-      "magnitud": 2.3,
-      "profundidad": 114.0,
-      "latitud": 4.446838023470606,
-      "longitud": -76.27797244179779,
-      "distancia_km": 246.25675366210132,
+      "magnitud": 2.1,
+      "profundidad": 120.0,
+      "latitud": 4.298784500642171,
+      "longitud": -76.29863346008261,
+      "distancia_km": 251.0338179390942,
       "lugar": "Bolívar - Valle del Cauca, Colombia",
       "hora_local": "2026-12-07 09:46:57",
       "candidato_acelerografico": false,
