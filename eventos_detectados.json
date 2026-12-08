@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-08T07:40:31.838185-05:00",
+  "actualizado": "2026-12-08T07:50:26.460440-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3452,
+    "total_eventos": 3451,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,62 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vzwcvc": {
-      "id": "SGC2026vzwcvc",
-      "magnitud": 1.6,
-      "profundidad": 13.0,
-      "latitud": 3.8244844650096477,
-      "longitud": -75.58061208220802,
-      "distancia_km": 194.15760435233702,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-08 07:42:31",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-08 07:42:31",
-      "lat": 3.8244844650096477,
-      "lon": -75.58061208220802,
-      "distancia_bogota": 194.2,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-08T14:57:29.463257-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026vzwdgx": {
-      "id": "SGC2026vzwdgx",
-      "magnitud": 1.4,
-      "profundidad": 33.0,
-      "latitud": 1.9225254592457812,
-      "longitud": -75.96485450996738,
-      "distancia_km": 374.53721366743724,
-      "lugar": "Timaná - Huila, Colombia",
-      "hora_local": "2026-11-08 07:43:03",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-08 07:43:03",
-      "lat": 1.9225254592457812,
-      "lon": -75.96485450996738,
-      "distancia_bogota": 374.5,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-08T14:57:29.463257-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vzwspb": {
       "id": "SGC2026vzwspb",
@@ -98020,6 +97964,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-08T07:40:18.142834-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ycqptw": {
+      "id": "SGC2026ycqptw",
+      "magnitud": 2.1,
+      "profundidad": 152.0,
+      "latitud": 8.294166666666667,
+      "longitud": -73.2595,
+      "distancia_km": 408.4156895249918,
+      "lugar": "Ocaña - Norte de Santander, Colombia",
+      "hora_local": "2026-12-08 04:02:41",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-08 04:02:41",
+      "lat": 8.294166666666667,
+      "lon": -73.2595,
+      "distancia_bogota": 408.4,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-08T07:50:13.111552-05:00",
       "alerta_enviada": false
     }
   }
