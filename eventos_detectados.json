@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-08T05:10:34.999889-05:00",
+  "actualizado": "2026-12-08T05:20:33.193269-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3451,
+    "total_eventos": 3452,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -97992,6 +97992,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-08T05:00:18.111583-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yagszu": {
+      "id": "SGC2026yagszu",
+      "magnitud": 1.7,
+      "profundidad": 55.0,
+      "latitud": 6.392,
+      "longitud": -71.713,
+      "distancia_km": 321.09381624599024,
+      "lugar": "Tame - Arauca, Colombia",
+      "hora_local": "2026-12-06 20:55:45",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-06 20:55:45",
+      "lat": 6.392,
+      "lon": -71.713,
+      "distancia_bogota": 321.1,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-08T05:20:18.733362-05:00",
       "alerta_enviada": false
     }
   }
