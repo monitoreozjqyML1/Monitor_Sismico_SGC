@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-07T19:10:36.921475-05:00",
+  "actualizado": "2026-12-07T19:20:32.115848-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3415,
+    "total_eventos": 3413,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,62 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vyxero": {
-      "id": "SGC2026vyxero",
-      "magnitud": 2.1,
-      "profundidad": 141.0,
-      "latitud": 6.7564729795942,
-      "longitud": -73.12415610293003,
-      "distancia_km": 250.4600193997508,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-11-07 19:10:27",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-07 19:10:27",
-      "lat": 6.7564729795942,
-      "lon": -73.12415610293003,
-      "distancia_bogota": 250.5,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-08T10:00:18.457002-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026vyxhqf": {
-      "id": "SGC2026vyxhqf",
-      "magnitud": 1.8,
-      "profundidad": 146.0,
-      "latitud": 6.784666666666666,
-      "longitud": -73.156,
-      "distancia_km": 251.87114703330826,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-11-07 19:13:49",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-07 19:13:49",
-      "lat": 6.784666666666666,
-      "lon": -73.156,
-      "distancia_bogota": 251.9,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-08T10:00:18.457002-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vyyrqy": {
       "id": "SGC2026vyyrqy",
