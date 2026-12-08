@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-08T02:50:35.901123-05:00",
+  "actualizado": "2026-12-08T03:00:35.733557-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3459,
+    "total_eventos": 3460,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -98216,6 +98216,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-08T02:50:21.822999-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ycgjfs": {
+      "id": "SGC2026ycgjfs",
+      "magnitud": 1.5,
+      "profundidad": 141.0,
+      "latitud": 6.752242878941959,
+      "longitud": -73.23114069735506,
+      "distancia_km": 245.30404832974753,
+      "lugar": "Zapatoca - Santander, Colombia",
+      "hora_local": "2026-12-07 22:53:22",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-07 22:53:22",
+      "lat": 6.752242878941959,
+      "lon": -73.23114069735506,
+      "distancia_bogota": 245.3,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-08T03:00:22.573066-05:00",
       "alerta_enviada": false
     }
   }
