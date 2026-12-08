@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T16:00:32.994680-05:00",
+  "actualizado": "2026-12-08T16:10:30.113522-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3483,
@@ -92900,11 +92900,11 @@
     },
     "SGC2026ybhndk": {
       "id": "SGC2026ybhndk",
-      "magnitud": 2.9,
-      "profundidad": 13.0,
-      "latitud": 3.812851688215985,
-      "longitud": -75.65298303171214,
-      "distancia_km": 201.75081400303122,
+      "magnitud": 2.8,
+      "profundidad": 12.0,
+      "latitud": 3.8234269398465877,
+      "longitud": -75.65195090532858,
+      "distancia_km": 201.0705797330847,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-07 10:23:33",
       "candidato_acelerografico": false,
@@ -94805,11 +94805,11 @@
     "SGC2026ybigpe": {
       "id": "SGC2026ybigpe",
       "magnitud": 1.8,
-      "profundidad": 13.0,
-      "latitud": 4.839179858965961,
-      "longitud": -75.37882579936665,
-      "distancia_km": 145.496704120472,
-      "lugar": "Villamaria - Caldas, Colombia",
+      "profundidad": 7.0,
+      "latitud": 4.83759357122137,
+      "longitud": -75.3388364374639,
+      "distancia_km": 141.06995921895864,
+      "lugar": "Murillo - Tolima, Colombia",
       "hora_local": "2026-12-07 10:46:10",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
