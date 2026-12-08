@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-08T04:00:28.090529-05:00",
+  "actualizado": "2026-12-08T04:10:34.612195-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3456,
+    "total_eventos": 3454,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2826,34 +2826,6 @@
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
     },
-    "SGC2026vzoxys": {
-      "id": "SGC2026vzoxys",
-      "magnitud": 2.6,
-      "profundidad": 22.0,
-      "latitud": 6.841074992639021,
-      "longitud": -76.35146236621459,
-      "distancia_km": 345.94799589494335,
-      "lugar": "Dabeiba - Antioquia, Colombia",
-      "hora_local": "2026-11-08 04:05:40",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-08 04:05:40",
-      "lat": 6.841074992639021,
-      "lon": -76.35146236621459,
-      "distancia_bogota": 345.9,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-08T10:00:18.457002-05:00",
-      "alerta_enviada": false
-    },
     "SGC2026vzuysn": {
       "id": "SGC2026vzuysn",
       "magnitud": 2.1,
@@ -2992,34 +2964,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-08T10:38:57.762129-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026vzpbej": {
-      "id": "SGC2026vzpbej",
-      "magnitud": 1.7,
-      "profundidad": 145.0,
-      "latitud": 6.767333333333333,
-      "longitud": -73.13316666666667,
-      "distancia_km": 251.14279246503898,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-11-08 04:09:25",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-08 04:09:25",
-      "lat": 6.767333333333333,
-      "lon": -73.13316666666667,
-      "distancia_bogota": 251.1,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-08T14:57:29.463257-05:00",
       "alerta_enviada": false
     },
     "SGC2026vzpcjj": {
