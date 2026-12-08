@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-08T09:40:27.559120-05:00",
+  "actualizado": "2026-12-08T09:50:29.262034-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3459,
+    "total_eventos": 3460,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2908,34 +2908,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-08T14:57:29.463257-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026waaigu": {
-      "id": "SGC2026waaigu",
-      "magnitud": 1.2,
-      "profundidad": 11.0,
-      "latitud": 3.8098333333333336,
-      "longitud": -75.6825,
-      "distancia_km": 204.7654404959207,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-08 09:49:33",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-08 09:49:33",
-      "lat": 3.8098333333333336,
-      "lon": -75.6825,
-      "distancia_bogota": 204.8,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-08T18:30:18.051737-05:00",
       "alerta_enviada": false
     },
     "SGC2026wablkp": {
@@ -98216,6 +98188,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-08T09:40:13.805420-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ycqbvi": {
+      "id": "SGC2026ycqbvi",
+      "magnitud": 2.7,
+      "profundidad": 144.0,
+      "latitud": 6.8365,
+      "longitud": -73.17316666666666,
+      "distancia_km": 256.4136328013216,
+      "lugar": "Zapatoca - Santander, Colombia",
+      "hora_local": "2026-12-08 03:46:32",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-08 03:46:32",
+      "lat": 6.8365,
+      "lon": -73.17316666666666,
+      "distancia_bogota": 256.4,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-08T09:50:15.834659-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ycrkuy": {
+      "id": "SGC2026ycrkuy",
+      "magnitud": 1.5,
+      "profundidad": 16.0,
+      "latitud": 6.453333333333333,
+      "longitud": -74.19483333333334,
+      "distancia_km": 194.21412973546643,
+      "lugar": "Cimitarra - Santander, Colombia",
+      "hora_local": "2026-12-08 04:27:06",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-08 04:27:06",
+      "lat": 6.453333333333333,
+      "lon": -74.19483333333334,
+      "distancia_bogota": 194.2,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-08T09:50:15.834659-05:00",
       "alerta_enviada": false
     }
   }
