@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-08T11:00:31.700081-05:00",
+  "actualizado": "2026-12-08T11:10:31.815952-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3474,
+    "total_eventos": 3475,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -98636,6 +98636,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-08T11:00:17.535723-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yctpdq": {
+      "id": "SGC2026yctpdq",
+      "magnitud": 1.3,
+      "profundidad": 80.0,
+      "latitud": 6.7325,
+      "longitud": -74.4135,
+      "distancia_km": 227.9318450921201,
+      "lugar": "Yondó (Casabe) - Antioquia, Colombia",
+      "hora_local": "2026-12-08 05:32:28",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-08 05:32:28",
+      "lat": 6.7325,
+      "lon": -74.4135,
+      "distancia_bogota": 227.9,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-08T11:10:17.709460-05:00",
       "alerta_enviada": false
     }
   }
