@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-07T20:10:26.923333-05:00",
+  "actualizado": "2026-12-07T20:20:30.001944-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3418,
+    "total_eventos": 3417,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026vyzfwa": {
-      "id": "SGC2026vyzfwa",
-      "magnitud": 1.5,
-      "profundidad": 3.0,
-      "latitud": 7.5465,
-      "longitud": -72.8445,
-      "distancia_km": 343.2587465560072,
-      "lugar": "Arboledas - Norte de Santander, Colombia",
-      "hora_local": "2026-11-07 20:12:06",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-07 20:12:06",
-      "lat": 7.5465,
-      "lon": -72.8445,
-      "distancia_bogota": 343.3,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-08T10:00:18.457002-05:00",
-      "alerta_enviada": false
     },
     "SGC2026vzaokr": {
       "id": "SGC2026vzaokr",
@@ -92117,12 +92089,12 @@
     "SGC2026xzvkwl": {
       "id": "SGC2026xzvkwl",
       "magnitud": 1.9,
-      "profundidad": 138.0,
-      "latitud": 6.661295714918777,
-      "longitud": -73.11343527370572,
-      "distancia_km": 241.4128373053101,
-      "lugar": "Curití - Santander, Colombia",
-      "hora_local": "2026-12-06 15:14:25",
+      "profundidad": 133.0,
+      "latitud": 6.657065614266536,
+      "longitud": -73.01502668901641,
+      "distancia_km": 245.977263929883,
+      "lugar": "Aratoca - Santander, Colombia",
+      "hora_local": "2026-12-06 15:14:26",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -92131,7 +92103,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-06 15:14:25",
+      "fecha_local": "2026-12-06 15:14:26",
       "lat": 6.63380006067921,
       "lon": -73.09845456741205,
       "distancia_bogota": 239.4,
