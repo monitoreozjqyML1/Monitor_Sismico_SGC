@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-09T00:30:31.390305-05:00",
+  "actualizado": "2026-12-09T00:40:32.001071-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3525,
+    "total_eventos": 3527,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
-    "porcentaje_m4_o_mayores": 1.65,
+    "porcentaje_m4_o_mayores": 1.64,
     "eventos_mayor_igual_4": 58,
     "total_candidatos_acelerograficos": 58,
     "total_alertas": 8,
@@ -100064,6 +100064,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-09T00:30:17.723213-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ydystk": {
+      "id": "SGC2026ydystk",
+      "magnitud": 0.6,
+      "profundidad": 10.0,
+      "latitud": 3.8107366378898644,
+      "longitud": -75.64871734537172,
+      "distancia_km": 201.4569236899491,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-08 21:12:00",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-08 21:12:00",
+      "lat": 3.8107366378898644,
+      "lon": -75.64871734537172,
+      "distancia_bogota": 201.5,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-09T00:40:17.931051-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ydyzak": {
+      "id": "SGC2026ydyzak",
+      "magnitud": 1.7,
+      "profundidad": 118.0,
+      "latitud": 7.384642926451991,
+      "longitud": -73.27216749751372,
+      "distancia_km": 310.1727943010285,
+      "lugar": "Rionegro - Santander, Colombia",
+      "hora_local": "2026-12-08 21:19:16",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-08 21:19:16",
+      "lat": 7.384642926451991,
+      "lon": -73.27216749751372,
+      "distancia_bogota": 310.2,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-09T00:40:17.931051-05:00",
       "alerta_enviada": false
     }
   }
