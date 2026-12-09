@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-09T15:00:33.686510-05:00",
+  "actualizado": "2026-12-09T15:10:36.199871-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3590,
+    "total_eventos": 3592,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
-    "porcentaje_m4_o_mayores": 1.62,
+    "porcentaje_m4_o_mayores": 1.61,
     "eventos_mayor_igual_4": 58,
     "total_candidatos_acelerograficos": 58,
     "total_alertas": 8,
@@ -101884,6 +101884,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-09T15:00:19.259573-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xvpera": {
+      "id": "SGC2026xvpera",
+      "magnitud": 1.5,
+      "profundidad": 16.0,
+      "latitud": 3.871015572184299,
+      "longitud": -75.62654225984801,
+      "distancia_km": 196.04055698085978,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-04 07:48:16",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-04 07:48:16",
+      "lat": 3.871015572184299,
+      "lon": -75.62654225984801,
+      "distancia_bogota": 196.0,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-09T15:10:22.125706-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yfhvnr": {
+      "id": "SGC2026yfhvnr",
+      "magnitud": 2.4,
+      "profundidad": 110.0,
+      "latitud": 3.9254781180819016,
+      "longitud": -76.25981596835209,
+      "distancia_km": 257.8171772889452,
+      "lugar": "Buga - Valle del Cauca, Colombia",
+      "hora_local": "2026-12-09 14:51:13",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-09 14:51:13",
+      "lat": 3.9254781180819016,
+      "lon": -76.25981596835209,
+      "distancia_bogota": 257.8,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-09T15:10:22.125706-05:00",
       "alerta_enviada": false
     }
   }
