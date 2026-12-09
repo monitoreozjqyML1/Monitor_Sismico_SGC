@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-08T22:20:30.387332-05:00",
+  "actualizado": "2026-12-08T22:30:29.692275-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3501,
+    "total_eventos": 3503,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -99313,12 +99313,12 @@
     "SGC2026ydujxd": {
       "id": "SGC2026ydujxd",
       "magnitud": 0.4,
-      "profundidad": 11.0,
-      "latitud": 3.7975,
-      "longitud": -75.65933333333334,
-      "distancia_km": 203.2122866883144,
+      "profundidad": 10.0,
+      "latitud": 3.800161386259262,
+      "longitud": -75.63590750022428,
+      "distancia_km": 200.81698857714738,
       "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-12-08 19:01:02",
+      "hora_local": "2026-12-08 19:01:01",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -99327,7 +99327,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-08 19:01:02",
+      "fecha_local": "2026-12-08 19:01:01",
       "lat": 3.7975,
       "lon": -75.65933333333334,
       "distancia_bogota": 203.2,
@@ -99392,6 +99392,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-08T22:20:17.026712-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ydulji": {
+      "id": "SGC2026ydulji",
+      "magnitud": 0.5,
+      "profundidad": 13.0,
+      "latitud": 3.7868333333333335,
+      "longitud": -75.621,
+      "distancia_km": 200.14940343289757,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-08 19:02:44",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-08 19:02:44",
+      "lat": 3.7868333333333335,
+      "lon": -75.621,
+      "distancia_bogota": 200.1,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-08T22:30:16.868406-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ydumaq": {
+      "id": "SGC2026ydumaq",
+      "magnitud": 0.8,
+      "profundidad": 22.0,
+      "latitud": 5.491666666666666,
+      "longitud": -74.84166666666667,
+      "distancia_km": 121.65464596818279,
+      "lugar": "Victoria - Caldas, Colombia",
+      "hora_local": "2026-12-08 19:03:30",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-08 19:03:30",
+      "lat": 5.491666666666666,
+      "lon": -74.84166666666667,
+      "distancia_bogota": 121.7,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-08T22:30:16.868406-05:00",
       "alerta_enviada": false
     }
   }
