@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-09T09:20:28.911607-05:00",
+  "actualizado": "2026-12-09T09:30:31.799381-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3555,
+    "total_eventos": 3556,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -10,7 +10,7 @@
     "eventos_mayor_igual_4": 58,
     "total_candidatos_acelerograficos": 58,
     "total_alertas": 8,
-    "porcentaje_alertas": 0.23
+    "porcentaje_alertas": 0.22
   },
   "eventos": {
     "SGC2026sdbqkz": {
@@ -98024,11 +98024,11 @@
     },
     "SGC2026ydlacz": {
       "id": "SGC2026ydlacz",
-      "magnitud": 0.8,
-      "profundidad": 12.0,
-      "latitud": 3.7882642281748344,
-      "longitud": -75.64039644331174,
-      "distancia_km": 201.91708973364734,
+      "magnitud": 0.7,
+      "profundidad": 13.0,
+      "latitud": 3.799103861096201,
+      "longitud": -75.63377471717814,
+      "distancia_km": 200.67229841694913,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-08 14:18:08",
       "candidato_acelerografico": false,
@@ -100904,6 +100904,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-09T09:20:14.577436-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yermpj": {
+      "id": "SGC2026yermpj",
+      "magnitud": 1.8,
+      "profundidad": 142.0,
+      "latitud": 6.798666666666667,
+      "longitud": -73.13066666666667,
+      "distancia_km": 254.43083988362096,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-12-09 06:38:07",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-09 06:38:07",
+      "lat": 6.798666666666667,
+      "lon": -73.13066666666667,
+      "distancia_bogota": 254.4,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-09T09:30:18.338677-05:00",
       "alerta_enviada": false
     }
   }
