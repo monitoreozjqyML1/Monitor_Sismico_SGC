@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T05:50:30.601375-05:00",
+  "actualizado": "2026-12-09T06:00:28.503732-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3547,
@@ -99032,13 +99032,13 @@
     },
     "SGC2026ydvmmc": {
       "id": "SGC2026ydvmmc",
-      "magnitud": 0.4,
-      "profundidad": 11.0,
-      "latitud": 3.7973333333333334,
-      "longitud": -75.66983333333333,
-      "distancia_km": 204.2307759788585,
+      "magnitud": 0.2,
+      "profundidad": 7.0,
+      "latitud": 3.8065065372376234,
+      "longitud": -75.62421426988848,
+      "distancia_km": 199.34092141994336,
       "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-12-08 19:34:11",
+      "hora_local": "2026-12-08 19:34:12",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -99047,7 +99047,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-08 19:34:11",
+      "fecha_local": "2026-12-08 19:34:12",
       "lat": 3.7973333333333334,
       "lon": -75.66983333333333,
       "distancia_bogota": 204.2,
@@ -99088,13 +99088,13 @@
     },
     "SGC2026ydvjun": {
       "id": "SGC2026ydvjun",
-      "magnitud": 1.8,
-      "profundidad": 106.0,
-      "latitud": 6.803004086768851,
-      "longitud": -73.45799856019863,
-      "distancia_km": 242.33771147097684,
+      "magnitud": 1.9,
+      "profundidad": 112.0,
+      "latitud": 6.859,
+      "longitud": -73.45483333333334,
+      "distancia_km": 248.41567530488112,
       "lugar": "San Vicente de Chucurí - Santander, Colombia",
-      "hora_local": "2026-12-08 19:31:04",
+      "hora_local": "2026-12-08 19:31:05",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -99103,7 +99103,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-08 19:31:04",
+      "fecha_local": "2026-12-08 19:31:05",
       "lat": 6.803004086768851,
       "lon": -73.45799856019863,
       "distancia_bogota": 242.3,
