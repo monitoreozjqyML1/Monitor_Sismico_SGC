@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T05:30:31.906668-05:00",
+  "actualizado": "2026-12-09T05:40:30.206589-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3547,
@@ -99005,12 +99005,12 @@
     "SGC2026ydvgir": {
       "id": "SGC2026ydvgir",
       "magnitud": 1.8,
-      "profundidad": 147.0,
-      "latitud": 5.982166666666666,
-      "longitud": -73.15783333333333,
-      "distancia_km": 173.85054250763636,
-      "lugar": "Charalá - Santander, Colombia",
-      "hora_local": "2026-12-08 19:27:04",
+      "profundidad": 144.0,
+      "latitud": 6.0085,
+      "longitud": -73.32516666666666,
+      "distancia_km": 166.29213146999857,
+      "lugar": "Gámbita - Santander, Colombia",
+      "hora_local": "2026-12-08 19:27:05",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -99019,7 +99019,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-08 19:27:04",
+      "fecha_local": "2026-12-08 19:27:05",
       "lat": 5.982166666666666,
       "lon": -73.15783333333333,
       "distancia_bogota": 173.9,
