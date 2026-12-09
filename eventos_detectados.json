@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-09T14:10:36.281898-05:00",
+  "actualizado": "2026-12-09T14:20:29.792362-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3590,
+    "total_eventos": 3589,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2852,34 +2852,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-09T14:35:20.225594-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wcessv": {
-      "id": "SGC2026wcessv",
-      "magnitud": 1.7,
-      "profundidad": 113.0,
-      "latitud": 6.083833333333334,
-      "longitud": -73.729,
-      "distancia_km": 157.30611039220835,
-      "lugar": "Vélez - Santander, Colombia",
-      "hora_local": "2026-11-09 14:11:19",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-09 14:11:19",
-      "lat": 6.083833333333334,
-      "lon": -73.729,
-      "distancia_bogota": 157.3,
-      "tipo_magnitud": "MLr_vmm",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-09T17:40:19.714319-05:00",
       "alerta_enviada": false
     },
     "SGC2026wcffof": {
@@ -100685,12 +100657,12 @@
     "SGC2026yegfqo": {
       "id": "SGC2026yegfqo",
       "magnitud": 0.7,
-      "profundidad": 13.0,
-      "latitud": 5.346791937234881,
-      "longitud": -74.95387324365659,
-      "distancia_km": 120.57205724904453,
+      "profundidad": 7.0,
+      "latitud": 5.371333333333333,
+      "longitud": -74.97416666666666,
+      "distancia_km": 123.99465976381263,
       "lugar": "Samaná - Caldas, Colombia",
-      "hora_local": "2026-12-09 00:58:08",
+      "hora_local": "2026-12-09 00:58:10",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -100699,7 +100671,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-09 00:58:08",
+      "fecha_local": "2026-12-09 00:58:10",
       "lat": 5.346791937234881,
       "lon": -74.95387324365659,
       "distancia_bogota": 120.6,
@@ -101469,12 +101441,12 @@
     "SGC2026yekcgi": {
       "id": "SGC2026yekcgi",
       "magnitud": 1.8,
-      "profundidad": 107.0,
-      "latitud": 6.142050859856193,
-      "longitud": -73.62089076297708,
-      "distancia_km": 166.77996477163964,
+      "profundidad": 116.0,
+      "latitud": 6.166166666666666,
+      "longitud": -73.62666666666667,
+      "distancia_km": 169.15258233953173,
       "lugar": "La Paz - Santander, Colombia",
-      "hora_local": "2026-12-09 02:54:53",
+      "hora_local": "2026-12-09 02:54:55",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -101483,7 +101455,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-09 02:54:53",
+      "fecha_local": "2026-12-09 02:54:55",
       "lat": 6.142050859856193,
       "lon": -73.62089076297708,
       "distancia_bogota": 166.8,
