@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T13:30:30.993262-05:00",
+  "actualizado": "2026-12-09T13:40:27.591941-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3585,
@@ -101720,11 +101720,11 @@
     },
     "SGC2026yfezvd": {
       "id": "SGC2026yfezvd",
-      "magnitud": 2.7,
-      "profundidad": 5.0,
-      "latitud": 6.037166666666667,
-      "longitud": -72.35466666666667,
-      "distancia_km": 240.61015410060904,
+      "magnitud": 2.5,
+      "profundidad": 4.0,
+      "latitud": 6.040166666666667,
+      "longitud": -72.35766666666666,
+      "distancia_km": 240.55223959012224,
       "lugar": "Sácama - Casanare, Colombia",
       "hora_local": "2026-12-09 13:25:42",
       "candidato_acelerografico": false,
