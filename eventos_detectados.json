@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-09T21:30:32.417097-05:00",
+  "actualizado": "2026-12-09T21:40:29.405713-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3626,
+    "total_eventos": 3625,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2852,34 +2852,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-09T22:38:56.139938-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wctnjs": {
-      "id": "SGC2026wctnjs",
-      "magnitud": 2.2,
-      "profundidad": 136.0,
-      "latitud": 6.726862275028513,
-      "longitud": -73.14126533102258,
-      "distancia_km": 246.67884159189106,
-      "lugar": "Jordán - Santander, Colombia",
-      "hora_local": "2026-11-09 21:37:42",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-09 21:37:42",
-      "lat": 6.726862275028513,
-      "lon": -73.14126533102258,
-      "distancia_bogota": 246.7,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-10T06:45:23.642008-05:00",
       "alerta_enviada": false
     },
     "SGC2026wctwql": {
