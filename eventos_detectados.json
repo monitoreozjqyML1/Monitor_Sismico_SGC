@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T22:10:35.743514-05:00",
+  "actualizado": "2026-12-09T22:20:26.894623-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3623,
@@ -102785,12 +102785,12 @@
     "SGC2026yfqjnh": {
       "id": "SGC2026yfqjnh",
       "magnitud": 2.3,
-      "profundidad": 135.0,
-      "latitud": 7.370833333333334,
-      "longitud": -73.25766666666667,
-      "distancia_km": 309.164830036833,
-      "lugar": "Rionegro - Santander, Colombia",
-      "hora_local": "2026-12-09 19:08:51",
+      "profundidad": 141.0,
+      "latitud": 7.451333333333333,
+      "longitud": -73.20333333333333,
+      "distancia_km": 319.49080504470237,
+      "lugar": "El Playón - Santander, Colombia",
+      "hora_local": "2026-12-09 19:08:50",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -102799,7 +102799,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-09 19:08:51",
+      "fecha_local": "2026-12-09 19:08:50",
       "lat": 7.370833333333334,
       "lon": -73.25766666666667,
       "distancia_bogota": 309.2,
