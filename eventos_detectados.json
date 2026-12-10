@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-10T17:30:33.698267-05:00",
+  "actualizado": "2026-12-10T17:40:36.106541-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3652,
+    "total_eventos": 3653,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3244,34 +3244,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-11T03:20:46.988685-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wehbgs": {
-      "id": "SGC2026wehbgs",
-      "magnitud": 1.7,
-      "profundidad": 153.0,
-      "latitud": 6.711,
-      "longitud": -72.87483333333333,
-      "distancia_km": 258.85032454407,
-      "lugar": "San Andrés - Santander, Colombia",
-      "hora_local": "2026-11-10 17:30:32",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-10 17:30:32",
-      "lat": 6.711,
-      "lon": -72.87483333333333,
-      "distancia_bogota": 258.9,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-11T08:25:21.479862-05:00",
       "alerta_enviada": false
     },
     "SGC2026weyavu": {
@@ -103620,6 +103592,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-10T17:30:19.363800-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ygxdvl": {
+      "id": "SGC2026ygxdvl",
+      "magnitud": 1.8,
+      "profundidad": 140.0,
+      "latitud": 7.061040226555553,
+      "longitud": -73.23557386649091,
+      "distancia_km": 277.2079835158251,
+      "lugar": "Lebrija - Santander, Colombia",
+      "hora_local": "2026-12-10 11:37:57",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-10 11:37:57",
+      "lat": 7.061040226555553,
+      "lon": -73.23557386649091,
+      "distancia_bogota": 277.2,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-10T17:40:21.103818-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yhgldv": {
+      "id": "SGC2026yhgldv",
+      "magnitud": 0.9,
+      "profundidad": 0.0,
+      "latitud": 5.874666666666666,
+      "longitud": -74.88383333333333,
+      "distancia_km": 157.54406643556806,
+      "lugar": "San Francisco - Antioquia, Colombia",
+      "hora_local": "2026-12-10 16:18:00",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-10 16:18:00",
+      "lat": 5.874666666666666,
+      "lon": -74.88383333333333,
+      "distancia_bogota": 157.5,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-10T17:40:21.103818-05:00",
       "alerta_enviada": false
     }
   }
