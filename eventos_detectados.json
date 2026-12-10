@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T06:30:34.608519-05:00",
+  "actualizado": "2026-12-10T06:40:33.198916-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3625,
@@ -102840,13 +102840,13 @@
     },
     "SGC2026yfxgsh": {
       "id": "SGC2026yfxgsh",
-      "magnitud": 0.6,
-      "profundidad": 15.0,
-      "latitud": 6.175166666666667,
-      "longitud": -75.55816666666666,
-      "distancia_km": 231.4399984247901,
-      "lugar": "Envigado - Antioquia, Colombia",
-      "hora_local": "2026-12-09 22:36:48",
+      "magnitud": 1.7,
+      "profundidad": 13.0,
+      "latitud": 3.8191968391943467,
+      "longitud": -75.64661382365998,
+      "distancia_km": 200.78746925917824,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-09 22:37:15",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -102855,7 +102855,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-09 22:36:48",
+      "fecha_local": "2026-12-09 22:37:15",
       "lat": 6.175166666666667,
       "lon": -75.55816666666666,
       "distancia_bogota": 231.4,
