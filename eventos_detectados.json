@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-10T09:50:40.496202-05:00",
+  "actualizado": "2026-12-10T10:00:40.307356-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3636,
+    "total_eventos": 3635,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2936,34 +2936,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-10T15:00:22.326237-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wdsasx": {
-      "id": "SGC2026wdsasx",
-      "magnitud": 1.6,
-      "profundidad": 13.0,
-      "latitud": 3.822369414683527,
-      "longitud": -75.61893868707058,
-      "distancia_km": 197.94823371536432,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-10 09:57:18",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-10 09:57:18",
-      "lat": 3.822369414683527,
-      "lon": -75.61893868707058,
-      "distancia_bogota": 197.9,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-10T15:50:19.746176-05:00",
       "alerta_enviada": false
     },
     "SGC2026wdsfue": {
@@ -103150,9 +103122,9 @@
       "id": "SGC2026ygbykh",
       "magnitud": 2.2,
       "profundidad": 22.0,
-      "latitud": 2.0150589110135537,
-      "longitud": -75.93684713564748,
-      "distancia_km": 364.28460864390576,
+      "latitud": 2.0161164361766133,
+      "longitud": -75.93684904333759,
+      "distancia_km": 364.18791221567324,
       "lugar": "Elías - Huila, Colombia",
       "hora_local": "2026-12-10 00:58:00",
       "candidato_acelerografico": false,
