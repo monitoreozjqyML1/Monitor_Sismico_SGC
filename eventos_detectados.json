@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-10T01:00:31.188017-05:00",
+  "actualizado": "2026-12-10T01:10:31.192671-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3625,
+    "total_eventos": 3626,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -102864,6 +102864,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-10T00:50:16.175360-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yfspjv": {
+      "id": "SGC2026yfspjv",
+      "magnitud": 1.9,
+      "profundidad": 109.0,
+      "latitud": 8.105833333333333,
+      "longitud": -75.22583333333333,
+      "distancia_km": 398.428840464494,
+      "lugar": "La Apartada - Córdoba, Colombia",
+      "hora_local": "2026-12-09 20:16:00",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-09 20:16:00",
+      "lat": 8.105833333333333,
+      "lon": -75.22583333333333,
+      "distancia_bogota": 398.4,
+      "tipo_magnitud": "MLr_4",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-10T01:10:17.365253-05:00",
       "alerta_enviada": false
     }
   }
