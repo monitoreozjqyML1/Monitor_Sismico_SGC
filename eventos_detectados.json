@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T01:40:32.910160-05:00",
+  "actualizado": "2026-12-10T01:50:30.589623-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3624,
@@ -2936,34 +2936,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-10T08:50:19.322209-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wdbpif": {
-      "id": "SGC2026wdbpif",
-      "magnitud": 1.8,
-      "profundidad": 14.0,
-      "latitud": 3.796988810770081,
-      "longitud": -75.65293418314596,
-      "distancia_km": 202.62657253710125,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-10 01:41:19",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-10 01:41:19",
-      "lat": 3.781833333333333,
-      "lon": -75.66833333333334,
-      "distancia_bogota": 205.0,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-10T09:40:32.811933-05:00",
       "alerta_enviada": false
     },
     "SGC2026wdnhos": {
@@ -102812,13 +102784,13 @@
     },
     "SGC2026yftefi": {
       "id": "SGC2026yftefi",
-      "magnitud": 1.7,
-      "profundidad": 14.0,
-      "latitud": 3.7876666666666665,
-      "longitud": -75.67066666666666,
-      "distancia_km": 204.84848637626598,
+      "magnitud": 1.4,
+      "profundidad": 19.0,
+      "latitud": 3.802276436585382,
+      "longitud": -75.66040390233516,
+      "distancia_km": 203.04983170884935,
       "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-12-09 20:33:13",
+      "hora_local": "2026-12-09 20:33:11",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -102827,7 +102799,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-09 20:33:13",
+      "fecha_local": "2026-12-09 20:33:11",
       "lat": 3.7876666666666665,
       "lon": -75.67066666666666,
       "distancia_bogota": 204.8,
@@ -102836,6 +102808,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-10T01:40:18.828846-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yftgul": {
+      "id": "SGC2026yftgul",
+      "magnitud": 2.1,
+      "profundidad": 68.0,
+      "latitud": 2.5313333333333334,
+      "longitud": -77.42666666666666,
+      "distancia_km": 444.19267946376834,
+      "lugar": "Timbiquí - Cauca, Colombia",
+      "hora_local": "2026-12-09 20:36:12",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-09 20:36:12",
+      "lat": 2.5313333333333334,
+      "lon": -77.42666666666666,
+      "distancia_bogota": 444.2,
+      "tipo_magnitud": "MLr_1",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-10T01:50:16.336498-05:00",
       "alerta_enviada": false
     }
   }
