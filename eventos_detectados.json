@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-09T20:10:33.928773-05:00",
+  "actualizado": "2026-12-09T20:20:28.503950-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3629,
+    "total_eventos": 3630,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -101720,13 +101720,13 @@
     },
     "SGC2026yewspe": {
       "id": "SGC2026yewspe",
-      "magnitud": 2.3,
-      "profundidad": 18.0,
-      "latitud": 3.3184586744853157,
-      "longitud": -74.39950142271715,
-      "distancia_km": 159.0449870918918,
+      "magnitud": 2.4,
+      "profundidad": 19.0,
+      "latitud": 3.322688775137557,
+      "longitud": -74.41014966899625,
+      "distancia_km": 158.86168330118144,
       "lugar": "Uribe - Meta, Colombia",
-      "hora_local": "2026-12-09 09:15:55",
+      "hora_local": "2026-12-09 09:15:54",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -101735,7 +101735,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-09 09:15:55",
+      "fecha_local": "2026-12-09 09:15:54",
       "lat": 3.3184586744853157,
       "lon": -74.39950142271715,
       "distancia_bogota": 159.0,
@@ -102976,6 +102976,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-09T20:00:17.486140-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yfaoky": {
+      "id": "SGC2026yfaoky",
+      "magnitud": 1.6,
+      "profundidad": 145.0,
+      "latitud": 6.793833333333334,
+      "longitud": -73.14766666666667,
+      "distancia_km": 253.17525393168737,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-12-09 11:11:48",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-09 11:11:48",
+      "lat": 6.793833333333334,
+      "lon": -73.14766666666667,
+      "distancia_bogota": 253.2,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-09T20:20:14.852188-05:00",
       "alerta_enviada": false
     }
   }
