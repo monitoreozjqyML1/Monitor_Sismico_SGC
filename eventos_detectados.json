@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-09T19:30:33.536287-05:00",
+  "actualizado": "2026-12-09T19:40:40.092266-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3629,
+    "total_eventos": 3628,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2852,34 +2852,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-09T22:38:56.139938-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wcplum": {
-      "id": "SGC2026wcplum",
-      "magnitud": 1.4,
-      "profundidad": 13.0,
-      "latitud": 3.7562740919922613,
-      "longitud": -75.64588904196239,
-      "distancia_km": 204.2707476965638,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-09 19:35:09",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-09 19:35:09",
-      "lat": 3.7562740919922613,
-      "lon": -75.64588904196239,
-      "distancia_bogota": 204.3,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-10T06:45:23.642008-05:00",
       "alerta_enviada": false
     },
     "SGC2026wcqiqq": {
@@ -100853,12 +100825,12 @@
     "SGC2026yfezvd": {
       "id": "SGC2026yfezvd",
       "magnitud": 2.5,
-      "profundidad": 4.0,
-      "latitud": 6.040166666666667,
-      "longitud": -72.35766666666666,
-      "distancia_km": 240.55223959012224,
-      "lugar": "Sácama - Casanare, Colombia",
-      "hora_local": "2026-12-09 13:25:42",
+      "profundidad": 21.0,
+      "latitud": 5.993997337027757,
+      "longitud": -72.37297321360404,
+      "distancia_km": 236.08616458094218,
+      "lugar": "Chita - Boyacá, Colombia",
+      "hora_local": "2026-12-09 13:25:40",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -100867,7 +100839,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-09 13:25:42",
+      "fecha_local": "2026-12-09 13:25:40",
       "lat": 6.037166666666667,
       "lon": -72.35466666666667,
       "distancia_bogota": 240.6,
