@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T22:30:41.916797-05:00",
+  "actualizado": "2026-12-09T22:40:32.615970-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3624,
@@ -102813,12 +102813,12 @@
     "SGC2026yfwpuj": {
       "id": "SGC2026yfwpuj",
       "magnitud": 2.0,
-      "profundidad": 4.0,
-      "latitud": 6.430666666666666,
-      "longitud": -74.81833333333333,
-      "distancia_km": 208.2888213824222,
-      "lugar": "Caracolí - Antioquia, Colombia",
-      "hora_local": "2026-12-09 22:17:09",
+      "profundidad": 48.0,
+      "latitud": 6.402202049969016,
+      "longitud": -74.84425502363781,
+      "distancia_km": 206.5579614498136,
+      "lugar": "San Roque - Antioquia, Colombia",
+      "hora_local": "2026-12-09 22:17:08",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -102827,7 +102827,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-09 22:17:09",
+      "fecha_local": "2026-12-09 22:17:08",
       "lat": 6.430666666666666,
       "lon": -74.81833333333333,
       "distancia_bogota": 208.3,
