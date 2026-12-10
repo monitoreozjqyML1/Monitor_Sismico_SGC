@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-10T13:50:36.279321-05:00",
+  "actualizado": "2026-12-10T14:00:30.573045-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3643,
+    "total_eventos": 3642,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,62 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026wdzzug": {
-      "id": "SGC2026wdzzug",
-      "magnitud": 1.2,
-      "profundidad": 3.0,
-      "latitud": 5.995833333333334,
-      "longitud": -74.73683333333334,
-      "distancia_km": 160.7065571800752,
-      "lugar": "Puerto Nare - Antioquia, Colombia",
-      "hora_local": "2026-11-10 13:57:37",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-10 13:57:37",
-      "lat": 6.000833333333333,
-      "lon": -74.7475,
-      "distancia_bogota": 161.7,
-      "tipo_magnitud": "MLr_vmm",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-10T18:05:19.829876-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026weabqf": {
-      "id": "SGC2026weabqf",
-      "magnitud": 1.3,
-      "profundidad": 18.0,
-      "latitud": 3.720318236448213,
-      "longitud": -75.62235760048881,
-      "distancia_km": 204.17825014324234,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-10 13:59:45",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-10 13:59:45",
-      "lat": 3.720318236448213,
-      "lon": -75.62235760048881,
-      "distancia_bogota": 204.2,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-10T20:31:00.600562-05:00",
-      "alerta_enviada": false
     },
     "SGC2026weblym": {
       "id": "SGC2026weblym",
@@ -101665,10 +101609,10 @@
     "SGC2026ygfdat": {
       "id": "SGC2026ygfdat",
       "magnitud": 2.4,
-      "profundidad": 118.0,
-      "latitud": 6.552370623123571,
-      "longitud": -73.42033430192363,
-      "distancia_km": 217.0813223428571,
+      "profundidad": 131.0,
+      "latitud": 6.619333333333334,
+      "longitud": -73.39483333333334,
+      "distancia_km": 225.0403245701643,
       "lugar": "Hato - Santander, Colombia",
       "hora_local": "2026-12-10 02:33:53",
       "candidato_acelerografico": false,
@@ -103368,6 +103312,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-10T13:50:22.172174-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ygjrzu": {
+      "id": "SGC2026ygjrzu",
+      "magnitud": 1.6,
+      "profundidad": 13.0,
+      "latitud": 3.812851688215985,
+      "longitud": -75.64978865284687,
+      "distancia_km": 201.44312032824598,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-10 04:51:57",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-10 04:51:57",
+      "lat": 3.812851688215985,
+      "lon": -75.64978865284687,
+      "distancia_bogota": 201.4,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-10T14:00:16.684716-05:00",
       "alerta_enviada": false
     }
   }
