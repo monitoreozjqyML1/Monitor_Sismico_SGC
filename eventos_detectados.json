@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-10T03:30:34.984847-05:00",
+  "actualizado": "2026-12-10T03:40:39.499112-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3625,
+    "total_eventos": 3626,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -102864,6 +102864,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-10T03:30:21.350363-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yfwaxq": {
+      "id": "SGC2026yfwaxq",
+      "magnitud": 1.4,
+      "profundidad": 19.0,
+      "latitud": 7.082833333333333,
+      "longitud": -74.388,
+      "distancia_km": 266.0399508751872,
+      "lugar": "Remedios - Antioquia, Colombia",
+      "hora_local": "2026-12-09 21:59:54",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-09 21:59:54",
+      "lat": 7.082833333333333,
+      "lon": -74.388,
+      "distancia_bogota": 266.0,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-10T03:40:24.792393-05:00",
       "alerta_enviada": false
     }
   }
