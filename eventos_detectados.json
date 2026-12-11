@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-10T23:00:36.925987-05:00",
+  "actualizado": "2026-12-10T23:10:35.785387-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3656,
+    "total_eventos": 3654,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2826,34 +2826,6 @@
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
     },
-    "SGC2026wescxu": {
-      "id": "SGC2026wescxu",
-      "magnitud": 2.1,
-      "profundidad": 138.0,
-      "latitud": 5.233636744787434,
-      "longitud": -73.72126502661952,
-      "distancia_km": 69.9122398253739,
-      "lugar": "Cucunubá - Cundinamarca, Colombia",
-      "hora_local": "2026-11-10 23:04:20",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-10 23:04:20",
-      "lat": 5.226666666666667,
-      "lon": -73.738,
-      "distancia_bogota": 68.2,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-11T01:38:56.907807-05:00",
-      "alerta_enviada": false
-    },
     "SGC2026weurwn": {
       "id": "SGC2026weurwn",
       "magnitud": 2.7,
@@ -2936,34 +2908,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-11T01:50:18.313456-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wesghc": {
-      "id": "SGC2026wesghc",
-      "magnitud": 1.7,
-      "profundidad": 26.0,
-      "latitud": 2.0071274722906014,
-      "longitud": -75.09752461012687,
-      "distancia_km": 321.47866257363864,
-      "lugar": "Puerto Rico - Caquetá, Colombia",
-      "hora_local": "2026-11-10 23:08:13",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-10 23:08:13",
-      "lat": 2.0071274722906014,
-      "lon": -75.09752461012687,
-      "distancia_bogota": 321.5,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-11T03:20:46.988685-05:00",
       "alerta_enviada": false
     },
     "SGC2026weyavu": {
