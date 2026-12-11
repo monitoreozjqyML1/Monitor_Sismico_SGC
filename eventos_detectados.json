@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-11T17:40:31.476264-05:00",
+  "actualizado": "2026-12-11T17:50:40.104102-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3686,
+    "total_eventos": 3687,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026wgdgoc": {
-      "id": "SGC2026wgdgoc",
-      "magnitud": 1.8,
-      "profundidad": 4.0,
-      "latitud": 3.807,
-      "longitud": -75.61366666666666,
-      "distancia_km": 198.30412376307044,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-11 17:44:55",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-11 17:44:55",
-      "lat": 3.807,
-      "lon": -75.61366666666666,
-      "distancia_bogota": 198.3,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-11T18:05:19.608371-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wgdtsx": {
       "id": "SGC2026wgdtsx",
@@ -104572,6 +104544,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-11T17:20:18.926338-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yiqucq": {
+      "id": "SGC2026yiqucq",
+      "magnitud": 1.7,
+      "profundidad": 28.0,
+      "latitud": 4.916379195869359,
+      "longitud": -74.63371410409854,
+      "distancia_km": 66.28650064543919,
+      "lugar": "Chaguaní - Cundinamarca, Colombia",
+      "hora_local": "2026-12-11 10:34:32",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-11 10:34:32",
+      "lat": 4.916379195869359,
+      "lon": -74.63371410409854,
+      "distancia_bogota": 66.3,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-11T17:50:25.600945-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yjdbxa": {
+      "id": "SGC2026yjdbxa",
+      "magnitud": 1.5,
+      "profundidad": 108.0,
+      "latitud": 6.241166666666667,
+      "longitud": -73.81233333333333,
+      "distancia_km": 172.55898323915025,
+      "lugar": "Landázuri - Santander, Colombia",
+      "hora_local": "2026-12-11 16:45:39",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-11 16:45:39",
+      "lat": 6.241166666666667,
+      "lon": -73.81233333333333,
+      "distancia_bogota": 172.6,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-11T17:50:25.600945-05:00",
       "alerta_enviada": false
     }
   }
