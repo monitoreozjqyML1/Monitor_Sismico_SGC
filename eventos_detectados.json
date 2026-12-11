@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T21:10:44.110747-05:00",
+  "actualizado": "2026-12-10T21:20:33.227209-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3660,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026weopgl": {
-      "id": "SGC2026weopgl",
-      "magnitud": 2.1,
-      "profundidad": 136.0,
-      "latitud": 6.710999397582609,
-      "longitud": -73.1080979804971,
-      "distancia_km": 246.64224713447646,
-      "lugar": "Jordán - Santander, Colombia",
-      "hora_local": "2026-11-10 21:17:57",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-10 21:17:57",
-      "lat": 6.710999397582609,
-      "lon": -73.1080979804971,
-      "distancia_bogota": 246.6,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-11T01:38:56.907807-05:00",
-      "alerta_enviada": false
     },
     "SGC2026weqoao": {
       "id": "SGC2026weqoao",
@@ -103844,6 +103816,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-10T20:40:19.339249-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yfdsvr": {
+      "id": "SGC2026yfdsvr",
+      "magnitud": 1.1,
+      "profundidad": 3.0,
+      "latitud": 3.61,
+      "longitud": -75.64266666666667,
+      "distancia_km": 212.89747652288634,
+      "lugar": "Rioblanco - Tolima, Colombia",
+      "hora_local": "2026-12-09 12:47:26",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-09 12:47:26",
+      "lat": 3.61,
+      "lon": -75.64266666666667,
+      "distancia_bogota": 212.9,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-10T21:20:18.885512-05:00",
       "alerta_enviada": false
     }
   }
