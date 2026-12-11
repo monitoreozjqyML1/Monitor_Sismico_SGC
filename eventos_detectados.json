@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-11T02:20:28.077837-05:00",
+  "actualizado": "2026-12-11T02:30:33.328703-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3661,
+    "total_eventos": 3663,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -103872,6 +103872,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-11T02:20:14.233597-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yhrlza": {
+      "id": "SGC2026yhrlza",
+      "magnitud": 1.6,
+      "profundidad": 115.0,
+      "latitud": 6.911166666666666,
+      "longitud": -72.86433333333333,
+      "distancia_km": 278.748995131124,
+      "lugar": "Guaca - Santander, Colombia",
+      "hora_local": "2026-12-10 21:50:49",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-10 21:50:49",
+      "lat": 6.911166666666666,
+      "lon": -72.86433333333333,
+      "distancia_bogota": 278.7,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-11T02:30:18.875492-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yiacej": {
+      "id": "SGC2026yiacej",
+      "magnitud": 1.9,
+      "profundidad": 137.0,
+      "latitud": 5.242333333333334,
+      "longitud": -73.6735,
+      "distancia_km": 73.75838960734116,
+      "lugar": "Lenguazaque - Cundinamarca, Colombia",
+      "hora_local": "2026-12-11 02:10:51",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-11 02:10:51",
+      "lat": 5.242333333333334,
+      "lon": -73.6735,
+      "distancia_bogota": 73.8,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-11T02:30:18.875492-05:00",
       "alerta_enviada": false
     }
   }
