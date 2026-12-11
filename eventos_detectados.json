@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T04:40:30.282094-05:00",
+  "actualizado": "2026-12-11T04:50:31.312118-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3659,
@@ -100068,13 +100068,13 @@
     },
     "SGC2026yftefi": {
       "id": "SGC2026yftefi",
-      "magnitud": 1.4,
-      "profundidad": 19.0,
-      "latitud": 3.802276436585382,
-      "longitud": -75.66040390233516,
-      "distancia_km": 203.04983170884935,
+      "magnitud": 1.3,
+      "profundidad": 10.0,
+      "latitud": 3.797253192060846,
+      "longitud": -75.63510003654356,
+      "distancia_km": 200.90329942922602,
       "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-12-09 20:33:11",
+      "hora_local": "2026-12-09 20:33:13",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -100083,7 +100083,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-09 20:33:11",
+      "fecha_local": "2026-12-09 20:33:13",
       "lat": 3.7876666666666665,
       "lon": -75.67066666666666,
       "distancia_bogota": 204.8,
@@ -100096,13 +100096,13 @@
     },
     "SGC2026yftgul": {
       "id": "SGC2026yftgul",
-      "magnitud": 2.1,
-      "profundidad": 68.0,
-      "latitud": 2.5313333333333334,
-      "longitud": -77.42666666666666,
-      "distancia_km": 444.19267946376834,
+      "magnitud": 1.9,
+      "profundidad": 58.0,
+      "latitud": 2.5365,
+      "longitud": -77.409,
+      "distancia_km": 442.2359457893262,
       "lugar": "Timbiquí - Cauca, Colombia",
-      "hora_local": "2026-12-09 20:36:12",
+      "hora_local": "2026-12-09 20:36:13",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -100111,7 +100111,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-09 20:36:12",
+      "fecha_local": "2026-12-09 20:36:13",
       "lat": 2.5313333333333334,
       "lon": -77.42666666666666,
       "distancia_bogota": 444.2,
