@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-11T02:10:33.383619-05:00",
+  "actualizado": "2026-12-11T02:20:28.077837-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3660,
+    "total_eventos": 3661,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -103844,6 +103844,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-11T01:50:20.470408-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yhrequ": {
+      "id": "SGC2026yhrequ",
+      "magnitud": 0.7,
+      "profundidad": 1.0,
+      "latitud": 4.812212967307924,
+      "longitud": -75.27477731912087,
+      "distancia_km": 133.74439422140287,
+      "lugar": "Murillo - Tolima, Colombia",
+      "hora_local": "2026-12-10 21:42:20",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-10 21:42:20",
+      "lat": 4.812212967307924,
+      "lon": -75.27477731912087,
+      "distancia_bogota": 133.7,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-11T02:20:14.233597-05:00",
       "alerta_enviada": false
     }
   }
