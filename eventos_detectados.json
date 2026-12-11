@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T20:50:32.898232-05:00",
+  "actualizado": "2026-12-10T21:00:36.535661-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3660,
@@ -100295,8 +100295,8 @@
       "magnitud": 1.7,
       "profundidad": 13.0,
       "latitud": 4.028586821480276,
-      "longitud": -75.28728443535277,
-      "distancia_km": 154.6277408655343,
+      "longitud": -75.30858579077052,
+      "distancia_km": 156.68980236282877,
       "lugar": "Ortega - Tolima, Colombia",
       "hora_local": "2026-12-09 11:34:33",
       "candidato_acelerografico": false,
