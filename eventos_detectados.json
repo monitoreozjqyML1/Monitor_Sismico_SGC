@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-10T22:50:32.715149-05:00",
+  "actualizado": "2026-12-10T23:00:36.925987-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3657,
+    "total_eventos": 3656,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026werxcm": {
-      "id": "SGC2026werxcm",
-      "magnitud": 1.8,
-      "profundidad": 82.0,
-      "latitud": 4.531440036515427,
-      "longitud": -76.19735413753992,
-      "distancia_km": 236.39374367974918,
-      "lugar": "El Dovio - Valle del Cauca, Colombia",
-      "hora_local": "2026-11-10 22:57:36",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-10 22:57:36",
-      "lat": 4.531440036515427,
-      "lon": -76.19735413753992,
-      "distancia_bogota": 236.4,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-11T01:38:56.907807-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wescxu": {
       "id": "SGC2026wescxu",
