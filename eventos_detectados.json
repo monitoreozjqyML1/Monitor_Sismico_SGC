@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T14:00:36.297744-05:00",
+  "actualizado": "2026-12-11T14:10:31.296157-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3684,
@@ -99509,10 +99509,10 @@
     "SGC2026ygfdat": {
       "id": "SGC2026ygfdat",
       "magnitud": 2.4,
-      "profundidad": 131.0,
-      "latitud": 6.619333333333334,
-      "longitud": -73.39483333333334,
-      "distancia_km": 225.0403245701643,
+      "profundidad": 117.0,
+      "latitud": 6.551313097960511,
+      "longitud": -73.42140283022114,
+      "distancia_km": 216.93116406801394,
       "lugar": "Hato - Santander, Colombia",
       "hora_local": "2026-12-10 02:33:53",
       "candidato_acelerografico": false,
