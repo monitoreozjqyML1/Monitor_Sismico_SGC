@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-10T23:30:31.714192-05:00",
+  "actualizado": "2026-12-10T23:40:37.605962-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3653,
+    "total_eventos": 3652,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2852,34 +2852,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-11T01:38:56.907807-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wetema": {
-      "id": "SGC2026wetema",
-      "magnitud": 1.7,
-      "profundidad": 115.0,
-      "latitud": 4.627333333333334,
-      "longitud": -76.5915,
-      "distancia_km": 279.3695667571145,
-      "lugar": "Sipí - Chocó, Colombia",
-      "hora_local": "2026-11-10 23:36:19",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-10 23:36:19",
-      "lat": 4.627333333333334,
-      "lon": -76.5915,
-      "distancia_bogota": 279.4,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-11T01:50:18.313456-05:00",
       "alerta_enviada": false
     },
     "SGC2026weyavu": {
@@ -103596,11 +103568,11 @@
     },
     "SGC2026yhotxp": {
       "id": "SGC2026yhotxp",
-      "magnitud": 2.6,
-      "profundidad": 145.0,
-      "latitud": 7.146699764763434,
-      "longitud": -73.12533000194452,
-      "distancia_km": 290.3721926023548,
+      "magnitud": 2.5,
+      "profundidad": 144.0,
+      "latitud": 7.099111132425723,
+      "longitud": -73.09855089873787,
+      "distancia_km": 286.5443948476583,
       "lugar": "Bucaramanga - Santander, Colombia",
       "hora_local": "2026-12-10 20:29:28",
       "candidato_acelerografico": false,
