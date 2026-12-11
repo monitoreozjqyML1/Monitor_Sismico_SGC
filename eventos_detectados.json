@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T05:00:32.479187-05:00",
+  "actualizado": "2026-12-11T05:10:29.791866-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3659,
@@ -100237,10 +100237,10 @@
     "SGC2026yfuyqi": {
       "id": "SGC2026yfuyqi",
       "magnitud": 1.6,
-      "profundidad": 17.0,
-      "latitud": 3.812851688215985,
-      "longitud": -75.58377148963142,
-      "distancia_km": 195.11945197972256,
+      "profundidad": 16.0,
+      "latitud": 3.808621587563744,
+      "longitud": -75.60186017486373,
+      "distancia_km": 197.08470840033456,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-09 21:27:04",
       "candidato_acelerografico": false,
@@ -100264,13 +100264,13 @@
     },
     "SGC2026yfvijb": {
       "id": "SGC2026yfvijb",
-      "magnitud": 1.7,
-      "profundidad": 19.0,
-      "latitud": 4.50500190743892,
-      "longitud": -76.18977745302867,
-      "distancia_km": 235.82869939353392,
+      "magnitud": 1.6,
+      "profundidad": 38.0,
+      "latitud": 4.484908929340776,
+      "longitud": -76.11189346520528,
+      "distancia_km": 227.4779865076352,
       "lugar": "Roldanillo - Valle del Cauca, Colombia",
-      "hora_local": "2026-12-09 21:38:22",
+      "hora_local": "2026-12-09 21:38:23",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -100279,7 +100279,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-09 21:38:22",
+      "fecha_local": "2026-12-09 21:38:23",
       "lat": 4.50500190743892,
       "lon": -76.18977745302867,
       "distancia_bogota": 235.8,
@@ -100292,7 +100292,7 @@
     },
     "SGC2026yfvmix": {
       "id": "SGC2026yfvmix",
-      "magnitud": 1.0,
+      "magnitud": 0.9,
       "profundidad": 10.0,
       "latitud": 3.787735465593304,
       "longitud": -75.63347387728483,
