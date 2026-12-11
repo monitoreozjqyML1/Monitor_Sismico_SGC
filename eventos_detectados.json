@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T19:00:38.001990-05:00",
+  "actualizado": "2026-12-10T19:10:36.603127-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3655,
@@ -102869,12 +102869,12 @@
     "SGC2026yhaqzl": {
       "id": "SGC2026yhaqzl",
       "magnitud": 2.5,
-      "profundidad": 0.0,
-      "latitud": 5.046,
-      "longitud": -73.21533333333333,
-      "distancia_km": 101.97023568852507,
+      "profundidad": 22.0,
+      "latitud": 5.068662819350036,
+      "longitud": -73.22617216562557,
+      "distancia_km": 101.80955062088366,
       "lugar": "Campohermoso - Boyacá, Colombia",
-      "hora_local": "2026-12-10 13:23:43",
+      "hora_local": "2026-12-10 13:23:40",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -102883,7 +102883,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-10 13:23:43",
+      "fecha_local": "2026-12-10 13:23:40",
       "lat": 5.046,
       "lon": -73.21533333333333,
       "distancia_bogota": 102.0,
