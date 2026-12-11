@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T20:20:32.754700-05:00",
+  "actualizado": "2026-12-10T20:30:35.570191-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3660,
@@ -3076,34 +3076,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-11T01:50:18.313456-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wemwex": {
-      "id": "SGC2026wemwex",
-      "magnitud": 1.5,
-      "profundidad": 15.0,
-      "latitud": 3.8387610547109614,
-      "longitud": -75.66104944758271,
-      "distancia_km": 201.12092446291214,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-10 20:25:40",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-10 20:25:40",
-      "lat": 3.8387610547109614,
-      "lon": -75.66104944758271,
-      "distancia_bogota": 201.1,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-11T03:20:46.988685-05:00",
       "alerta_enviada": false
     },
     "SGC2026weptdt": {
@@ -100628,11 +100600,11 @@
     },
     "SGC2026yfaoky": {
       "id": "SGC2026yfaoky",
-      "magnitud": 1.6,
-      "profundidad": 145.0,
-      "latitud": 6.793833333333334,
-      "longitud": -73.14766666666667,
-      "distancia_km": 253.17525393168737,
+      "magnitud": 1.8,
+      "profundidad": 146.0,
+      "latitud": 6.784833333333333,
+      "longitud": -73.16516666666666,
+      "distancia_km": 251.48179299907778,
       "lugar": "Los Santos - Santander, Colombia",
       "hora_local": "2026-12-09 11:11:48",
       "candidato_acelerografico": false,
@@ -103844,6 +103816,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-10T20:10:22.553952-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yhomtl": {
+      "id": "SGC2026yhomtl",
+      "magnitud": 2.3,
+      "profundidad": 86.0,
+      "latitud": 4.477333333333333,
+      "longitud": -76.61383333333333,
+      "distancia_km": 282.9150598385821,
+      "lugar": "Sipí - Chocó, Colombia",
+      "hora_local": "2026-12-10 20:21:13",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-10 20:21:13",
+      "lat": 4.477333333333333,
+      "lon": -76.61383333333333,
+      "distancia_bogota": 282.9,
+      "tipo_magnitud": "MLr_1",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-10T20:30:20.737406-05:00",
       "alerta_enviada": false
     }
   }
