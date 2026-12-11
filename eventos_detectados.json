@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-11T05:10:29.791866-05:00",
+  "actualizado": "2026-12-11T05:20:31.710324-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3659,
+    "total_eventos": 3658,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2964,34 +2964,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-11T12:00:25.444244-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wfemem": {
-      "id": "SGC2026wfemem",
-      "magnitud": 1.9,
-      "profundidad": 142.0,
-      "latitud": 6.7615,
-      "longitud": -73.11216666666667,
-      "distancia_km": 251.52470228653868,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-11-11 05:17:09",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-11 05:17:09",
-      "lat": 6.7615,
-      "lon": -73.11216666666667,
-      "distancia_bogota": 251.5,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-11T12:30:18.912304-05:00",
       "alerta_enviada": false
     },
     "SGC2026wfexyk": {
@@ -100348,11 +100320,11 @@
     },
     "SGC2026yfwauo": {
       "id": "SGC2026yfwauo",
-      "magnitud": 1.8,
-      "profundidad": 13.0,
-      "latitud": 3.8614978457167566,
-      "longitud": -75.65739352772455,
-      "distancia_km": 199.55458043873605,
+      "magnitud": 1.9,
+      "profundidad": 12.0,
+      "latitud": 3.866785471532058,
+      "longitud": -75.64569662993875,
+      "distancia_km": 198.133299856622,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-09 21:59:46",
       "candidato_acelerografico": false,
