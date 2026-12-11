@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T04:50:31.312118-05:00",
+  "actualizado": "2026-12-11T05:00:32.479187-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3659,
@@ -100153,12 +100153,12 @@
     "SGC2026yfuazd": {
       "id": "SGC2026yfuazd",
       "magnitud": 2.0,
-      "profundidad": 146.0,
-      "latitud": 6.768105756387863,
-      "longitud": -73.13806768680035,
-      "distancia_km": 250.9972552155744,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-12-09 20:59:37",
+      "profundidad": 142.0,
+      "latitud": 6.722632174376272,
+      "longitud": -73.1583807650271,
+      "distancia_km": 245.46579318152942,
+      "lugar": "Villanueva - Santander, Colombia",
+      "hora_local": "2026-12-09 20:59:38",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -100167,7 +100167,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-09 20:59:37",
+      "fecha_local": "2026-12-09 20:59:38",
       "lat": 6.768105756387863,
       "lon": -73.13806768680035,
       "distancia_bogota": 251.0,
@@ -100181,10 +100181,10 @@
     "SGC2026yfuurc": {
       "id": "SGC2026yfuurc",
       "magnitud": 1.8,
-      "profundidad": 131.0,
-      "latitud": 6.821,
-      "longitud": -73.30766666666666,
-      "distancia_km": 249.39643093558678,
+      "profundidad": 130.0,
+      "latitud": 6.817,
+      "longitud": -73.31283333333333,
+      "distancia_km": 248.78459992391655,
       "lugar": "Zapatoca - Santander, Colombia",
       "hora_local": "2026-12-09 21:22:29",
       "candidato_acelerografico": false,
