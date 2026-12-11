@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-11T18:00:30.204386-05:00",
+  "actualizado": "2026-12-11T18:10:30.909541-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3687,
+    "total_eventos": 3686,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026wgdujz": {
-      "id": "SGC2026wgdujz",
-      "magnitud": 2.3,
-      "profundidad": 131.0,
-      "latitud": 6.693021469810585,
-      "longitud": -73.09846645671469,
-      "distancia_km": 245.3081327394319,
-      "lugar": "Jordán - Santander, Colombia",
-      "hora_local": "2026-11-11 18:00:59",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-11 18:00:59",
-      "lat": 6.693021469810585,
-      "lon": -73.09846645671469,
-      "distancia_bogota": 245.3,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-11T21:30:41.393274-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wgeeip": {
       "id": "SGC2026wgeeip",
@@ -104464,11 +104436,11 @@
     },
     "SGC2026yjatvq": {
       "id": "SGC2026yjatvq",
-      "magnitud": 2.2,
-      "profundidad": 3.0,
+      "magnitud": 2.1,
+      "profundidad": 4.0,
       "latitud": 3.804,
-      "longitud": -75.60133333333333,
-      "distancia_km": 197.29704928843984,
+      "longitud": -75.60533333333333,
+      "distancia_km": 197.6783973097122,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-11 15:35:59",
       "candidato_acelerografico": false,
