@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-11T06:00:34.580746-05:00",
+  "actualizado": "2026-12-11T06:10:33.385124-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3656,
+    "total_eventos": 3657,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -103732,6 +103732,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-11T04:10:17.143378-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yhsabd": {
+      "id": "SGC2026yhsabd",
+      "magnitud": 1.7,
+      "profundidad": 3.0,
+      "latitud": 2.4836666666666667,
+      "longitud": -76.41133333333333,
+      "distancia_km": 358.7787748705229,
+      "lugar": "Totoró - Cauca, Colombia",
+      "hora_local": "2026-12-10 22:07:10",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-10 22:07:10",
+      "lat": 2.4836666666666667,
+      "lon": -76.41133333333333,
+      "distancia_bogota": 358.8,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-11T06:10:19.086598-05:00",
       "alerta_enviada": false
     }
   }
