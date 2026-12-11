@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T08:10:35.701793-05:00",
+  "actualizado": "2026-12-11T08:20:34.798264-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3652,
@@ -100545,10 +100545,10 @@
     "SGC2026ygaevr": {
       "id": "SGC2026ygaevr",
       "magnitud": 0.7,
-      "profundidad": 8.0,
-      "latitud": 3.7938162352809,
-      "longitud": -75.60075073558248,
-      "distancia_km": 197.8238587347586,
+      "profundidad": 9.0,
+      "latitud": 3.7946093791531954,
+      "longitud": -75.59835738975413,
+      "distancia_km": 197.55092354305978,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-10 00:05:09",
       "candidato_acelerografico": false,
@@ -100741,11 +100741,11 @@
     "SGC2026ygaubc": {
       "id": "SGC2026ygaubc",
       "magnitud": 2.0,
-      "profundidad": 28.0,
-      "latitud": 5.279110326799025,
-      "longitud": -76.6501279442584,
-      "distancia_km": 292.4770640165383,
-      "lugar": "Unión Panamericana ( Animas) - Chocó, Colombia",
+      "profundidad": 24.0,
+      "latitud": 5.272765175820664,
+      "longitud": -76.66716183134419,
+      "distancia_km": 294.17044402996845,
+      "lugar": "El Cantón del San Pablo (Managrú) - Chocó, Colombia",
       "hora_local": "2026-12-10 00:22:45",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
