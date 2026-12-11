@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-11T13:10:32.572248-05:00",
+  "actualizado": "2026-12-11T13:20:30.807594-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3682,
+    "total_eventos": 3683,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
-    "porcentaje_m4_o_mayores": 1.58,
+    "porcentaje_m4_o_mayores": 1.57,
     "eventos_mayor_igual_4": 58,
     "total_candidatos_acelerograficos": 58,
     "total_alertas": 8,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026wfuetg": {
-      "id": "SGC2026wfuetg",
-      "magnitud": 2.6,
-      "profundidad": 19.0,
-      "latitud": 4.993578532772758,
-      "longitud": -76.27095789801372,
-      "distancia_km": 245.6431150914493,
-      "lugar": "San José del Palmar - Chocó, Colombia",
-      "hora_local": "2026-11-11 13:11:15",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-11 13:11:15",
-      "lat": 5.006166666666667,
-      "lon": -76.26816666666667,
-      "distancia_bogota": 245.5,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-11T13:15:22.045505-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wgcfhc": {
       "id": "SGC2026wgcfhc",
@@ -104460,6 +104432,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-11T13:10:18.417132-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yiefhg": {
+      "id": "SGC2026yiefhg",
+      "magnitud": 0.4,
+      "profundidad": 8.0,
+      "latitud": 3.7935518539901354,
+      "longitud": -75.606339977665,
+      "distancia_km": 198.37032273942893,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-11 04:15:18",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-11 04:15:18",
+      "lat": 3.7935518539901354,
+      "lon": -75.606339977665,
+      "distancia_bogota": 198.4,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-11T13:20:16.219741-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yiegka": {
+      "id": "SGC2026yiegka",
+      "magnitud": 0.2,
+      "profundidad": 8.0,
+      "latitud": 3.794080616571665,
+      "longitud": -75.6047444180103,
+      "distancia_km": 198.18830351092055,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-11 04:16:35",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-11 04:16:35",
+      "lat": 3.794080616571665,
+      "lon": -75.6047444180103,
+      "distancia_bogota": 198.2,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-11T13:20:16.219741-05:00",
       "alerta_enviada": false
     }
   }
