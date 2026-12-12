@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-12T03:00:30.495861-05:00",
+  "actualizado": "2026-12-12T03:10:33.427833-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3706,
+    "total_eventos": 3705,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2852,34 +2852,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-12T07:10:21.216389-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wgvrnc": {
-      "id": "SGC2026wgvrnc",
-      "magnitud": 2.5,
-      "profundidad": 133.0,
-      "latitud": 6.237833333333334,
-      "longitud": -73.43733333333333,
-      "distancia_km": 183.7395551491809,
-      "lugar": "Guadalupe - Santander, Colombia",
-      "hora_local": "2026-11-12 03:00:44",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-12 03:00:44",
-      "lat": 6.239666666666666,
-      "lon": -73.443,
-      "distancia_bogota": 183.7,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-12T07:55:24.232074-05:00",
       "alerta_enviada": false
     },
     "SGC2026whfggp": {
