@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T11:50:30.708309-05:00",
+  "actualizado": "2026-12-12T12:00:35.499556-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3708,
@@ -103960,13 +103960,13 @@
     },
     "SGC2026yjvuuv": {
       "id": "SGC2026yjvuuv",
-      "magnitud": 2.0,
-      "profundidad": 14.0,
-      "latitud": 5.335166666666667,
-      "longitud": -74.73533333333333,
-      "distancia_km": 101.06424932548853,
+      "magnitud": 2.1,
+      "profundidad": 30.0,
+      "latitud": 5.29814577973411,
+      "longitud": -74.73605179198516,
+      "distancia_km": 98.34394312170922,
       "lugar": "La Dorada - Caldas, Colombia",
-      "hora_local": "2026-12-12 02:10:43",
+      "hora_local": "2026-12-12 02:10:42",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -103975,7 +103975,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-12 02:10:43",
+      "fecha_local": "2026-12-12 02:10:42",
       "lat": 5.335166666666667,
       "lon": -74.73533333333333,
       "distancia_bogota": 101.1,
