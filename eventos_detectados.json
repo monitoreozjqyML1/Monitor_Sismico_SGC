@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-11T23:00:26.278485-05:00",
+  "actualizado": "2026-12-11T23:10:30.716881-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3684,
+    "total_eventos": 3683,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026wgnwna": {
-      "id": "SGC2026wgnwna",
-      "magnitud": 2.0,
-      "profundidad": 23.0,
-      "latitud": 4.945989900435046,
-      "longitud": -73.29011415989122,
-      "distancia_km": 90.49850207722685,
-      "lugar": "Macanal - Boyacá, Colombia",
-      "hora_local": "2026-11-11 23:05:07",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-11 23:05:07",
-      "lat": 4.945989900435046,
-      "lon": -73.29011415989122,
-      "distancia_bogota": 90.5,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-12T05:13:24.622890-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wgoudv": {
       "id": "SGC2026wgoudv",
