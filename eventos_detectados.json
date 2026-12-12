@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-12T02:00:32.405427-05:00",
+  "actualizado": "2026-12-12T02:10:37.115382-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3706,
+    "total_eventos": 3707,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
-    "porcentaje_m4_o_mayores": 1.57,
+    "porcentaje_m4_o_mayores": 1.56,
     "eventos_mayor_igual_4": 58,
     "total_candidatos_acelerograficos": 58,
     "total_alertas": 8,
@@ -105132,6 +105132,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-12T02:00:17.223327-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yjqtmj": {
+      "id": "SGC2026yjqtmj",
+      "magnitud": 1.6,
+      "profundidad": 120.0,
+      "latitud": 6.384666666666667,
+      "longitud": -73.12616666666666,
+      "distancia_km": 213.52674423492417,
+      "lugar": "Ocamonte - Santander, Colombia",
+      "hora_local": "2026-12-11 23:38:19",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-11 23:38:19",
+      "lat": 6.384666666666667,
+      "lon": -73.12616666666666,
+      "distancia_bogota": 213.5,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-12T02:10:23.472299-05:00",
       "alerta_enviada": false
     }
   }
