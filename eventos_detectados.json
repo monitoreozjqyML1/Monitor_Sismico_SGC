@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-11T19:30:32.686625-05:00",
+  "actualizado": "2026-12-11T19:40:27.584931-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3692,
+    "total_eventos": 3693,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -104740,6 +104740,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-11T19:30:18.579575-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yixsus": {
+      "id": "SGC2026yixsus",
+      "magnitud": 1.2,
+      "profundidad": 37.0,
+      "latitud": 2.5591556074080546,
+      "longitud": -75.30464887207344,
+      "distancia_km": 275.60474149052106,
+      "lugar": "Algeciras - Huila, Colombia",
+      "hora_local": "2026-12-11 14:04:14",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-11 14:04:14",
+      "lat": 2.5591556074080546,
+      "lon": -75.30464887207344,
+      "distancia_bogota": 275.6,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-11T19:40:14.062303-05:00",
       "alerta_enviada": false
     }
   }
