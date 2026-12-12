@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T20:40:29.300447-05:00",
+  "actualizado": "2026-12-11T20:50:33.407845-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3692,
@@ -100826,9 +100826,9 @@
       "id": "SGC2026ygwdrc",
       "magnitud": 1.5,
       "profundidad": 16.0,
-      "latitud": 2.50099172343974,
-      "longitud": -76.33077386770812,
-      "distancia_km": 351.01199023198035,
+      "latitud": 2.504164298928921,
+      "longitud": -76.32971847681071,
+      "distancia_km": 350.68115016625075,
       "lugar": "Totoró - Cauca, Colombia",
       "hora_local": "2026-12-10 11:07:34",
       "candidato_acelerografico": false,
@@ -101273,11 +101273,11 @@
     "SGC2026ygvcmu": {
       "id": "SGC2026ygvcmu",
       "magnitud": 1.9,
-      "profundidad": 119.0,
-      "latitud": 6.233166666666667,
-      "longitud": -73.48966666666666,
-      "distancia_km": 181.1185746090578,
-      "lugar": "El Guacamayo - Santander, Colombia",
+      "profundidad": 98.0,
+      "latitud": 6.189639492193905,
+      "longitud": -73.60705382012192,
+      "distancia_km": 172.28681887616233,
+      "lugar": "La Paz - Santander, Colombia",
       "hora_local": "2026-12-10 10:36:03",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
