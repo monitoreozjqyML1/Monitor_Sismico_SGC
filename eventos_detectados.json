@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-12T13:20:32.918184-05:00",
+  "actualizado": "2026-12-12T13:30:31.198405-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3717,
+    "total_eventos": 3718,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -105389,10 +105389,10 @@
     "SGC2026ykdfuq": {
       "id": "SGC2026ykdfuq",
       "magnitud": 0.6,
-      "profundidad": -5.0,
-      "latitud": 3.8147023572513405,
-      "longitud": -75.57658968504659,
-      "distancia_km": 194.32995283886137,
+      "profundidad": 0.0,
+      "latitud": 3.822898177265057,
+      "longitud": -75.64715764546939,
+      "distancia_km": 200.63666069352175,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-12 05:54:41",
       "candidato_acelerografico": false,
@@ -105440,6 +105440,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-12T13:20:18.564459-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ygfgmy": {
+      "id": "SGC2026ygfgmy",
+      "magnitud": 1.7,
+      "profundidad": 135.0,
+      "latitud": 6.8375,
+      "longitud": -73.34883333333333,
+      "distancia_km": 249.62606018749142,
+      "lugar": "San Vicente de Chucurí - Santander, Colombia",
+      "hora_local": "2026-12-10 02:37:56",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-10 02:37:56",
+      "lat": 6.8375,
+      "lon": -73.34883333333333,
+      "distancia_bogota": 249.6,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-12T13:30:16.662799-05:00",
       "alerta_enviada": false
     }
   }
