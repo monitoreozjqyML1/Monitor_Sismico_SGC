@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T13:50:31.677011-05:00",
+  "actualizado": "2026-12-12T13:57:27.580847-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3716,
@@ -98136,12 +98136,12 @@
     },
     "SGC2026ygiyhd": {
       "id": "SGC2026ygiyhd",
-      "magnitud": 1.9,
-      "profundidad": 127.0,
-      "latitud": 6.512166666666666,
-      "longitud": -73.56666666666666,
-      "distancia_km": 207.94343474815608,
-      "lugar": "Santa Helena del Opón - Santander, Colombia",
+      "magnitud": 1.8,
+      "profundidad": 123.0,
+      "latitud": 6.531833333333333,
+      "longitud": -73.59416666666667,
+      "distancia_km": 209.26054947681953,
+      "lugar": "Simacota - Santander, Colombia",
       "hora_local": "2026-12-10 04:29:05",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
