@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-12T01:40:31.084888-05:00",
+  "actualizado": "2026-12-12T01:50:35.296937-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3705,
+    "total_eventos": 3706,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -105104,6 +105104,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-12T01:40:17.367256-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yjpvtc": {
+      "id": "SGC2026yjpvtc",
+      "magnitud": 1.9,
+      "profundidad": 120.0,
+      "latitud": 6.608419456765764,
+      "longitud": -72.94443541360586,
+      "distancia_km": 245.1171392255916,
+      "lugar": "Curití - Santander, Colombia",
+      "hora_local": "2026-12-11 23:10:46",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-11 23:10:46",
+      "lat": 6.608419456765764,
+      "lon": -72.94443541360586,
+      "distancia_bogota": 245.1,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-12T01:50:21.015413-05:00",
       "alerta_enviada": false
     }
   }
