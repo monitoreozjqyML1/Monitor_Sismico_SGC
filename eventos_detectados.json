@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-12T16:00:36.411451-05:00",
+  "actualizado": "2026-12-12T16:10:32.325414-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3717,
+    "total_eventos": 3718,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2852,34 +2852,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-12T18:48:22.899878-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026whvshx": {
-      "id": "SGC2026whvshx",
-      "magnitud": 1.4,
-      "profundidad": 13.0,
-      "latitud": 3.771079444275105,
-      "longitud": -75.68213522966904,
-      "distancia_km": 206.87718645889404,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-12 16:06:07",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-12 16:06:07",
-      "lat": 3.771079444275105,
-      "lon": -75.68213522966904,
-      "distancia_bogota": 206.9,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-12T22:40:08.056598-05:00",
       "alerta_enviada": false
     },
     "SGC2026whvxuz": {
@@ -105440,6 +105412,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-12T15:50:17.840342-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ykupor": {
+      "id": "SGC2026ykupor",
+      "magnitud": 1.9,
+      "profundidad": 27.0,
+      "latitud": 2.315924819904196,
+      "longitud": -75.38291697330745,
+      "distancia_km": 303.46073017362875,
+      "lugar": "El Doncello - Caquetá, Colombia",
+      "hora_local": "2026-12-12 14:38:55",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-12 14:38:55",
+      "lat": 2.315924819904196,
+      "lon": -75.38291697330745,
+      "distancia_bogota": 303.5,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-12T16:10:18.399321-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ykxjuf": {
+      "id": "SGC2026ykxjuf",
+      "magnitud": 1.7,
+      "profundidad": 47.0,
+      "latitud": 7.4163686813438,
+      "longitud": -75.47284081057164,
+      "distancia_km": 338.34748749444327,
+      "lugar": "Tarazá - Antioquia, Colombia",
+      "hora_local": "2026-12-12 16:02:45",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-12 16:02:45",
+      "lat": 7.4163686813438,
+      "lon": -75.47284081057164,
+      "distancia_bogota": 338.3,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-12T16:10:18.399321-05:00",
       "alerta_enviada": false
     }
   }
