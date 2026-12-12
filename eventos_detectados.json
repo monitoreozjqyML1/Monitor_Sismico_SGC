@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-12T12:50:30.978179-05:00",
+  "actualizado": "2026-12-12T13:00:40.797686-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3717,
+    "total_eventos": 3716,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026whpgbm": {
-      "id": "SGC2026whpgbm",
-      "magnitud": 2.7,
-      "profundidad": 15.0,
-      "latitud": 3.836646004384841,
-      "longitud": -75.665302148201,
-      "distancia_km": 201.64764983095765,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-12 12:50:54",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-12 12:50:54",
-      "lat": 3.836646004384841,
-      "lon": -75.665302148201,
-      "distancia_bogota": 201.6,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-12T18:00:27.443552-05:00",
-      "alerta_enviada": false
     },
     "SGC2026whpues": {
       "id": "SGC2026whpues",
@@ -104352,11 +104324,11 @@
     },
     "SGC2026ykiwdg": {
       "id": "SGC2026ykiwdg",
-      "magnitud": 2.6,
-      "profundidad": 14.0,
-      "latitud": 3.8276570404988286,
-      "longitud": -75.65409362013538,
-      "distancia_km": 201.0469927095135,
+      "magnitud": 2.7,
+      "profundidad": 15.0,
+      "latitud": 3.825541990172708,
+      "longitud": -75.65621668437666,
+      "distancia_km": 201.36752538571326,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-12 08:44:28",
       "candidato_acelerografico": false,
