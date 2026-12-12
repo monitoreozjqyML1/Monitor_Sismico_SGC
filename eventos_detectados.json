@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-12T10:20:39.595953-05:00",
+  "actualizado": "2026-12-12T10:30:32.272672-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3698,
+    "total_eventos": 3700,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -104884,12 +104884,12 @@
     },
     "SGC2026yjvqgo": {
       "id": "SGC2026yjvqgo",
-      "magnitud": 2.1,
-      "profundidad": 117.0,
-      "latitud": 7.4545,
-      "longitud": -73.4495,
-      "distancia_km": 312.7325380275647,
-      "lugar": "Rionegro - Santander, Colombia",
+      "magnitud": 2.0,
+      "profundidad": 120.0,
+      "latitud": 7.445,
+      "longitud": -73.46183333333333,
+      "distancia_km": 311.4040439883785,
+      "lugar": "Sabana de Torres - Santander, Colombia",
       "hora_local": "2026-12-12 02:05:26",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -104908,6 +104908,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-12T10:20:25.100253-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yjvpxn": {
+      "id": "SGC2026yjvpxn",
+      "magnitud": 1.2,
+      "profundidad": 24.0,
+      "latitud": 2.1710438725649412,
+      "longitud": -75.5985103829627,
+      "distancia_km": 329.34216607295997,
+      "lugar": "Garzón - Huila, Colombia",
+      "hora_local": "2026-12-12 02:05:02",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-12 02:05:02",
+      "lat": 2.1710438725649412,
+      "lon": -75.5985103829627,
+      "distancia_bogota": 329.3,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-12T10:30:17.988811-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yjvpya": {
+      "id": "SGC2026yjvpya",
+      "magnitud": 1.3,
+      "profundidad": 12.0,
+      "latitud": 2.1605,
+      "longitud": -75.64733333333334,
+      "distancia_km": 333.15984111013046,
+      "lugar": "Garzón - Huila, Colombia",
+      "hora_local": "2026-12-12 02:05:03",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-12 02:05:03",
+      "lat": 2.1605,
+      "lon": -75.64733333333334,
+      "distancia_bogota": 333.2,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-12T10:30:17.988811-05:00",
       "alerta_enviada": false
     }
   }
