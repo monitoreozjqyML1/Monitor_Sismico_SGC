@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T08:30:36.206109-05:00",
+  "actualizado": "2026-12-12T08:40:35.368450-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3686,
@@ -103793,10 +103793,10 @@
     "SGC2026yjsjdz": {
       "id": "SGC2026yjsjdz",
       "magnitud": 2.5,
-      "profundidad": 138.0,
-      "latitud": 6.731092375680754,
-      "longitud": -73.2097344089963,
-      "distancia_km": 244.0463659052064,
+      "profundidad": 137.0,
+      "latitud": 6.709941872419549,
+      "longitud": -73.17549285140213,
+      "distancia_km": 243.40339735166887,
       "lugar": "Villanueva - Santander, Colombia",
       "hora_local": "2026-12-12 00:26:40",
       "candidato_acelerografico": false,
