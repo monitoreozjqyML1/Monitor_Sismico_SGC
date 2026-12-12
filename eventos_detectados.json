@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-12T13:40:30.090286-05:00",
+  "actualizado": "2026-12-12T13:50:31.677011-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3717,
+    "total_eventos": 3716,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026whrelx": {
-      "id": "SGC2026whrelx",
-      "magnitud": 1.7,
-      "profundidad": 16.0,
-      "latitud": 3.8207831269389367,
-      "longitud": -75.61094782277091,
-      "distancia_km": 197.2695459317053,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-12 13:49:22",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-12 13:49:22",
-      "lat": 3.8207831269389367,
-      "lon": -75.61094782277091,
-      "distancia_bogota": 197.3,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-12T18:48:22.899878-05:00",
-      "alerta_enviada": false
     },
     "SGC2026whxxrt": {
       "id": "SGC2026whxxrt",
@@ -96653,11 +96625,11 @@
     "SGC2026ygfdat": {
       "id": "SGC2026ygfdat",
       "magnitud": 2.4,
-      "profundidad": 117.0,
-      "latitud": 6.551313097960511,
-      "longitud": -73.42140283022114,
-      "distancia_km": 216.93116406801394,
-      "lugar": "Hato - Santander, Colombia",
+      "profundidad": 130.0,
+      "latitud": 6.626666666666667,
+      "longitud": -73.408,
+      "distancia_km": 225.32993986682845,
+      "lugar": "El Carmen - Santander, Colombia",
       "hora_local": "2026-12-10 02:33:53",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
