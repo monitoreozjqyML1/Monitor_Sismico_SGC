@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-12T21:00:34.396257-05:00",
+  "actualizado": "2026-12-12T21:10:30.194591-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3721,
+    "total_eventos": 3720,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -10,7 +10,7 @@
     "eventos_mayor_igual_4": 58,
     "total_candidatos_acelerograficos": 58,
     "total_alertas": 8,
-    "porcentaje_alertas": 0.21
+    "porcentaje_alertas": 0.22
   },
   "eventos": {
     "SGC2026sdbqkz": {
@@ -2825,34 +2825,6 @@
       "categoria": "ALERTA ESTRUCTURAL PGA - AMARILLA",
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
-    },
-    "SGC2026wifrio": {
-      "id": "SGC2026wifrio",
-      "magnitud": 1.7,
-      "profundidad": 2.0,
-      "latitud": 3.6696666666666666,
-      "longitud": -75.929,
-      "distancia_km": 236.24526451149205,
-      "lugar": "Rioblanco - Tolima, Colombia",
-      "hora_local": "2026-11-12 21:06:44",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-12 21:06:44",
-      "lat": 3.6696666666666666,
-      "lon": -75.929,
-      "distancia_bogota": 236.2,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-13T01:55:45.014635-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wightb": {
       "id": "SGC2026wightb",
@@ -105528,13 +105500,13 @@
     },
     "SGC2026yksjuz": {
       "id": "SGC2026yksjuz",
-      "magnitud": 1.9,
-      "profundidad": 12.0,
-      "latitud": 3.821840652101997,
-      "longitud": -75.62266388673974,
-      "distancia_km": 198.33561939160194,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-12-12 13:31:55",
+      "magnitud": 2.3,
+      "profundidad": 3.0,
+      "latitud": 8.409666666666666,
+      "longitud": -74.662,
+      "distancia_km": 416.40163074322936,
+      "lugar": "Guaranda - Sucre, Colombia",
+      "hora_local": "2026-12-12 13:32:07",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -105543,7 +105515,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-12 13:31:55",
+      "fecha_local": "2026-12-12 13:32:07",
       "lat": 3.821840652101997,
       "lon": -75.62266388673974,
       "distancia_bogota": 198.3,
