@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-13T04:30:32.105753-05:00",
+  "actualizado": "2026-12-13T04:40:29.108289-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3743,
+    "total_eventos": 3741,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2826,34 +2826,6 @@
       "fecha_deteccion": "2026-11-03T15:20:19.240606-05:00",
       "alerta_enviada": true
     },
-    "SGC2026wiuqoy": {
-      "id": "SGC2026wiuqoy",
-      "magnitud": 2.5,
-      "profundidad": 4.0,
-      "latitud": 7.0185,
-      "longitud": -76.2725,
-      "distancia_km": 353.64689365550817,
-      "lugar": "Dabeiba - Antioquia, Colombia",
-      "hora_local": "2026-11-13 04:38:26",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-13 04:38:26",
-      "lat": 7.0185,
-      "lon": -76.2725,
-      "distancia_bogota": 353.6,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-13T08:30:18.599718-05:00",
-      "alerta_enviada": false
-    },
     "SGC2026wixdih": {
       "id": "SGC2026wixdih",
       "magnitud": 2.3,
@@ -2936,34 +2908,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-13T11:50:15.323600-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wiuotc": {
-      "id": "SGC2026wiuotc",
-      "magnitud": 1.9,
-      "profundidad": 133.0,
-      "latitud": 6.777623482855405,
-      "longitud": -73.19263597464847,
-      "distancia_km": 249.54667369363,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-11-13 04:36:18",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-13 04:36:18",
-      "lat": 6.777623482855405,
-      "lon": -73.19263597464847,
-      "distancia_bogota": 249.5,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-13T12:25:17.328678-05:00",
       "alerta_enviada": false
     },
     "SGC2026wivohn": {
