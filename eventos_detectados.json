@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-13T05:10:32.006995-05:00",
+  "actualizado": "2026-12-13T05:20:29.578579-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3740,
+    "total_eventos": 3739,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2908,34 +2908,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-13T11:50:15.323600-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wivsnz": {
-      "id": "SGC2026wivsnz",
-      "magnitud": 2.2,
-      "profundidad": 80.0,
-      "latitud": 4.676320983854682,
-      "longitud": -76.14790398154516,
-      "distancia_km": 230.07703723661308,
-      "lugar": "Argelia - Valle del Cauca, Colombia",
-      "hora_local": "2026-11-13 05:10:53",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-13 05:10:53",
-      "lat": 4.676320983854682,
-      "lon": -76.14790398154516,
-      "distancia_bogota": 230.1,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-13T12:45:16.749584-05:00",
       "alerta_enviada": false
     },
     "SGC2026wiwryz": {
