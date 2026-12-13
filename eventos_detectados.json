@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-12T22:00:32.095419-05:00",
+  "actualizado": "2026-12-12T22:10:33.603219-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3724,
+    "total_eventos": 3725,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -105636,6 +105636,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-12T21:50:16.257916-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yleftx": {
+      "id": "SGC2026yleftx",
+      "magnitud": 2.0,
+      "profundidad": 118.0,
+      "latitud": 7.542666666666666,
+      "longitud": -73.4165,
+      "distancia_km": 323.1004255230553,
+      "lugar": "Rionegro - Santander, Colombia",
+      "hora_local": "2026-12-12 19:29:17",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-12 19:29:17",
+      "lat": 7.542666666666666,
+      "lon": -73.4165,
+      "distancia_bogota": 323.1,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-12T22:10:19.156791-05:00",
       "alerta_enviada": false
     }
   }
