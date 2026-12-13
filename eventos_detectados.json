@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-13T05:00:32.708367-05:00",
+  "actualizado": "2026-12-13T05:10:32.006995-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3741,
+    "total_eventos": 3740,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2908,34 +2908,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-13T11:50:15.323600-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wivohn": {
-      "id": "SGC2026wivohn",
-      "magnitud": 1.8,
-      "profundidad": 95.0,
-      "latitud": 4.941759799782806,
-      "longitud": -76.143799154341,
-      "distancia_km": 230.9750638280423,
-      "lugar": "San José del Palmar - Chocó, Colombia",
-      "hora_local": "2026-11-13 05:05:57",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-13 05:05:57",
-      "lat": 4.941759799782806,
-      "lon": -76.143799154341,
-      "distancia_bogota": 231.0,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-13T12:30:17.323998-05:00",
       "alerta_enviada": false
     },
     "SGC2026wivsnz": {
