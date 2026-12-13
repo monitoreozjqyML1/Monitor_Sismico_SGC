@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-13T02:20:30.179089-05:00",
+  "actualizado": "2026-12-13T02:30:28.692128-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3749,
+    "total_eventos": 3750,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2908,34 +2908,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-13T10:00:17.890536-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wiqctp": {
-      "id": "SGC2026wiqctp",
-      "magnitud": 1.9,
-      "profundidad": 135.0,
-      "latitud": 6.726862275028513,
-      "longitud": -73.089914892751,
-      "distancia_km": 249.10411992235487,
-      "lugar": "Jordán - Santander, Colombia",
-      "hora_local": "2026-11-13 02:21:43",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-13 02:21:43",
-      "lat": 6.763833333333333,
-      "lon": -73.06166666666667,
-      "distancia_bogota": 254.2,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-13T11:00:22.043077-05:00",
       "alerta_enviada": false
     },
     "SGC2026wiqvig": {
@@ -106336,6 +106308,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-13T02:20:16.293784-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yjkazk": {
+      "id": "SGC2026yjkazk",
+      "magnitud": 1.6,
+      "profundidad": 46.0,
+      "latitud": 6.663410765244898,
+      "longitud": -76.71391715810984,
+      "distancia_km": 364.0995829274151,
+      "lugar": "Murindó - Antioquia, Colombia",
+      "hora_local": "2026-12-11 20:15:49",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-11 20:15:49",
+      "lat": 6.663410765244898,
+      "lon": -76.71391715810984,
+      "distancia_bogota": 364.1,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-13T02:30:14.843827-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yjkazu": {
+      "id": "SGC2026yjkazu",
+      "magnitud": 1.8,
+      "profundidad": 62.0,
+      "latitud": 6.709333333333333,
+      "longitud": -76.6995,
+      "distancia_km": 365.8888059269697,
+      "lugar": "Murindó - Antioquia, Colombia",
+      "hora_local": "2026-12-11 20:15:50",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-11 20:15:50",
+      "lat": 6.709333333333333,
+      "lon": -76.6995,
+      "distancia_bogota": 365.9,
+      "tipo_magnitud": "MLr_1",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-13T02:30:14.843827-05:00",
       "alerta_enviada": false
     }
   }
