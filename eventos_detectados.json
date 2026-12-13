@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T02:30:28.692128-05:00",
+  "actualizado": "2026-12-13T02:40:28.686453-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3750,
@@ -101496,12 +101496,12 @@
     },
     "SGC2026yjhtao": {
       "id": "SGC2026yjhtao",
-      "magnitud": 1.6,
-      "profundidad": 136.0,
-      "latitud": 6.669755916223259,
-      "longitud": -73.07920761260196,
-      "distancia_km": 243.93972042622997,
-      "lugar": "Curití - Santander, Colombia",
+      "magnitud": 1.8,
+      "profundidad": 147.0,
+      "latitud": 6.744666666666666,
+      "longitud": -73.04866666666666,
+      "distancia_km": 252.89624468209456,
+      "lugar": "Aratoca - Santander, Colombia",
       "hora_local": "2026-12-11 19:06:14",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -101944,11 +101944,11 @@
     },
     "SGC2026yjlmjl": {
       "id": "SGC2026yjlmjl",
-      "magnitud": 1.3,
-      "profundidad": 29.0,
-      "latitud": 3.782712221068768,
-      "longitud": -75.56824231074926,
-      "distancia_km": 195.39433381174806,
+      "magnitud": 0.8,
+      "profundidad": 12.0,
+      "latitud": 3.805184630783798,
+      "longitud": -75.60211598532524,
+      "distancia_km": 197.30425940349855,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-11 20:59:14",
       "candidato_acelerografico": false,
