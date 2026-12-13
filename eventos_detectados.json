@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T15:20:29.612853-05:00",
+  "actualizado": "2026-12-13T15:30:40.195316-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3752,
@@ -101917,10 +101917,10 @@
     "SGC2026yjsqgf": {
       "id": "SGC2026yjsqgf",
       "magnitud": 2.9,
-      "profundidad": 140.0,
-      "latitud": 6.746955253126658,
-      "longitud": -73.1530394793968,
-      "distancia_km": 248.1734843101421,
+      "profundidad": 142.0,
+      "latitud": 6.734264951169934,
+      "longitud": -73.1337787652193,
+      "distancia_km": 247.77264691876397,
       "lugar": "Los Santos - Santander, Colombia",
       "hora_local": "2026-12-12 00:34:54",
       "candidato_acelerografico": false,
@@ -105445,12 +105445,12 @@
     "SGC2026ymfdjs": {
       "id": "SGC2026ymfdjs",
       "magnitud": 2.3,
-      "profundidad": 4.0,
-      "latitud": 3.5423333333333336,
-      "longitud": -74.41166666666666,
-      "distancia_km": 135.2966823320764,
+      "profundidad": 29.0,
+      "latitud": 3.5363088580757283,
+      "longitud": -74.43814081470781,
+      "distancia_km": 136.7827581196048,
       "lugar": "Uribe - Meta, Colombia",
-      "hora_local": "2026-12-13 09:01:10",
+      "hora_local": "2026-12-13 09:01:09",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -105459,7 +105459,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-13 09:01:10",
+      "fecha_local": "2026-12-13 09:01:09",
       "lat": 3.5423333333333336,
       "lon": -74.41166666666666,
       "distancia_bogota": 135.3,
