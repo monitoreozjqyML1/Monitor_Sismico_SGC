@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-13T06:20:28.156551-05:00",
+  "actualizado": "2026-12-13T06:30:32.084966-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3736,
+    "total_eventos": 3735,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2880,34 +2880,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-13T11:50:15.323600-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wiyakn": {
-      "id": "SGC2026wiyakn",
-      "magnitud": 1.4,
-      "profundidad": 56.0,
-      "latitud": 5.316166666666667,
-      "longitud": -76.49566666666666,
-      "distancia_km": 276.7610386947196,
-      "lugar": "Tadó - Chocó, Colombia",
-      "hora_local": "2026-11-13 06:20:22",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-13 06:20:22",
-      "lat": 5.316166666666667,
-      "lon": -76.49566666666666,
-      "distancia_bogota": 276.8,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-13T13:00:18.300976-05:00",
       "alerta_enviada": false
     },
     "SGC2026wiylqr": {
