@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T08:20:32.090770-05:00",
+  "actualizado": "2026-12-13T08:30:31.078286-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3733,
@@ -105837,11 +105837,11 @@
     "SGC2026ylnsbs": {
       "id": "SGC2026ylnsbs",
       "magnitud": 1.4,
-      "profundidad": 34.0,
-      "latitud": 5.824793310938117,
-      "longitud": -75.81196406132581,
-      "distancia_km": 229.01961078208703,
-      "lugar": "Tarso - Antioquia, Colombia",
+      "profundidad": 33.0,
+      "latitud": 5.803642807676912,
+      "longitud": -75.8033150849265,
+      "distancia_km": 226.94981157512254,
+      "lugar": "Jericó - Antioquia, Colombia",
       "hora_local": "2026-12-13 00:15:06",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
