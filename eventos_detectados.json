@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-13T15:50:28.575764-05:00",
+  "actualizado": "2026-12-13T16:00:39.202614-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3753,
+    "total_eventos": 3754,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -101693,10 +101693,10 @@
     "SGC2026yjyoff": {
       "id": "SGC2026yjyoff",
       "magnitud": 3.2,
-      "profundidad": 86.0,
-      "latitud": 5.141632055601193,
-      "longitud": -76.19703652002282,
-      "distancia_km": 240.22931445283788,
+      "profundidad": 89.0,
+      "latitud": 5.139517005275072,
+      "longitud": -76.1991593527646,
+      "distancia_km": 240.41342526951783,
       "lugar": "San José del Palmar - Chocó, Colombia",
       "hora_local": "2026-12-12 03:33:32",
       "candidato_acelerografico": false,
@@ -102449,10 +102449,10 @@
     "SGC2026yjwmnb": {
       "id": "SGC2026yjwmnb",
       "magnitud": 1.9,
-      "profundidad": 73.0,
-      "latitud": 7.688166666666667,
-      "longitud": -74.0345,
-      "distancia_km": 331.0719155343954,
+      "profundidad": 72.0,
+      "latitud": 7.685,
+      "longitud": -74.03216666666667,
+      "distancia_km": 330.72316777451346,
       "lugar": "Simití - Bolívar, Colombia",
       "hora_local": "2026-12-12 02:31:15",
       "candidato_acelerografico": false,
@@ -106448,6 +106448,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-13T15:40:17.383112-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ymgngx": {
+      "id": "SGC2026ymgngx",
+      "magnitud": 2.0,
+      "profundidad": 136.0,
+      "latitud": 6.701481671115067,
+      "longitud": -73.13697898437105,
+      "distancia_km": 244.3186591328083,
+      "lugar": "Jordán - Santander, Colombia",
+      "hora_local": "2026-12-13 09:42:49",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-13 09:42:49",
+      "lat": 6.701481671115067,
+      "lon": -73.13697898437105,
+      "distancia_bogota": 244.3,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-13T16:00:24.068107-05:00",
       "alerta_enviada": false
     }
   }
