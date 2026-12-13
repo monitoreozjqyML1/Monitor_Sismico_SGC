@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T07:30:32.981069-05:00",
+  "actualizado": "2026-12-13T07:40:30.140981-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3730,
@@ -105249,12 +105249,12 @@
     "SGC2026ylpavx": {
       "id": "SGC2026ylpavx",
       "magnitud": 2.3,
-      "profundidad": 21.0,
-      "latitud": 4.4945,
-      "longitud": -76.44466666666666,
-      "distancia_km": 264.0659273845619,
+      "profundidad": 52.0,
+      "latitud": 4.483851404177715,
+      "longitud": -76.41348143377463,
+      "distancia_km": 260.73801475960533,
       "lugar": "Sipí - Chocó, Colombia",
-      "hora_local": "2026-12-13 00:55:28",
+      "hora_local": "2026-12-13 00:55:27",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -105263,7 +105263,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-13 00:55:28",
+      "fecha_local": "2026-12-13 00:55:27",
       "lat": 4.4945,
       "lon": -76.44466666666666,
       "distancia_bogota": 264.1,
