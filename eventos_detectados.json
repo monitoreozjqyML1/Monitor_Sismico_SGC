@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-13T20:50:31.696292-05:00",
+  "actualizado": "2026-12-13T21:00:36.597600-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3749,
+    "total_eventos": 3750,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -106060,11 +106060,11 @@
     },
     "SGC2026ymkgaj": {
       "id": "SGC2026ymkgaj",
-      "magnitud": 2.2,
-      "profundidad": 90.0,
-      "latitud": 4.609696898581886,
-      "longitud": -76.20409856903778,
-      "distancia_km": 236.5518758885388,
+      "magnitud": 2.1,
+      "profundidad": 84.0,
+      "latitud": 4.672090883202441,
+      "longitud": -76.25874670934489,
+      "distancia_km": 242.3678742913379,
       "lugar": "Versalles - Valle del Cauca, Colombia",
       "hora_local": "2026-12-13 11:35:05",
       "candidato_acelerografico": false,
@@ -106336,6 +106336,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-13T20:50:17.388641-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ygzbgg": {
+      "id": "SGC2026ygzbgg",
+      "magnitud": 1.9,
+      "profundidad": 146.0,
+      "latitud": 7.42271383232216,
+      "longitud": -73.1564782271847,
+      "distancia_km": 318.0686185224974,
+      "lugar": "Rionegro - Santander, Colombia",
+      "hora_local": "2026-12-10 12:35:17",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-10 12:35:17",
+      "lat": 7.42271383232216,
+      "lon": -73.1564782271847,
+      "distancia_bogota": 318.1,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-13T21:00:22.718725-05:00",
       "alerta_enviada": false
     }
   }
