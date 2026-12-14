@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-14T13:30:32.136841-05:00",
+  "actualizado": "2026-12-14T13:40:32.743703-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3763,
+    "total_eventos": 3762,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2936,34 +2936,6 @@
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
     },
-    "SGC2026wlifei": {
-      "id": "SGC2026wlifei",
-      "magnitud": 2.1,
-      "profundidad": 18.0,
-      "latitud": 6.997588716771938,
-      "longitud": -71.95961381734047,
-      "distancia_km": 345.3143722325553,
-      "lugar": "Cubará - Boyacá, Colombia",
-      "hora_local": "2026-11-14 13:36:33",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-14 13:36:33",
-      "lat": 6.997588716771938,
-      "lon": -71.95961381734047,
-      "distancia_bogota": 345.3,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-14T18:10:14.977661-05:00",
-      "alerta_enviada": false
-    },
     "SGC2026wlroap": {
       "id": "SGC2026wlroap",
       "magnitud": 2.0,
@@ -3018,34 +2990,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-14T18:40:16.082504-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wlihfg": {
-      "id": "SGC2026wlihfg",
-      "magnitud": 2.1,
-      "profundidad": 132.0,
-      "latitud": 6.709941872419549,
-      "longitud": -73.11986514514626,
-      "distancia_km": 245.97585711439712,
-      "lugar": "Jordán - Santander, Colombia",
-      "hora_local": "2026-11-14 13:38:56",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-14 13:38:56",
-      "lat": 6.709941872419549,
-      "lon": -73.11986514514626,
-      "distancia_bogota": 246.0,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-14T18:45:17.143981-05:00",
       "alerta_enviada": false
     },
     "SGC2026wliuas": {
@@ -106728,6 +106672,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-14T13:20:17.951013-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yntnkh": {
+      "id": "SGC2026yntnkh",
+      "magnitud": 2.3,
+      "profundidad": 133.0,
+      "latitud": 6.680331167853861,
+      "longitud": -73.08562751568408,
+      "distancia_km": 244.67206164825595,
+      "lugar": "Curití - Santander, Colombia",
+      "hora_local": "2026-12-14 05:19:42",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-14 05:19:42",
+      "lat": 6.680331167853861,
+      "lon": -73.08562751568408,
+      "distancia_bogota": 244.7,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-14T13:40:18.096643-05:00",
       "alerta_enviada": false
     }
   }
