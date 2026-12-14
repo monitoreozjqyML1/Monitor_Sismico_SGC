@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T15:10:31.631372-05:00",
+  "actualizado": "2026-12-14T15:20:30.542036-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3763,
@@ -2990,34 +2990,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-14T18:40:16.082504-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wllixe": {
-      "id": "SGC2026wllixe",
-      "magnitud": 1.5,
-      "profundidad": 33.0,
-      "latitud": 3.013891427523963,
-      "longitud": -74.7565629510687,
-      "distancia_km": 203.4139902064296,
-      "lugar": "Uribe - Meta, Colombia",
-      "hora_local": "2026-11-14 15:11:23",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-14 15:11:23",
-      "lat": 2.9725,
-      "lon": -74.7515,
-      "distancia_bogota": 207.5,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-14T19:30:14.818090-05:00",
       "alerta_enviada": false
     },
     "SGC2026wlluxz": {
@@ -41718,11 +41690,11 @@
     },
     "SGC2026xhvcnb": {
       "id": "SGC2026xhvcnb",
-      "magnitud": 1.5,
+      "magnitud": 1.7,
       "profundidad": 38.0,
       "latitud": 4.361178485262726,
-      "longitud": -73.61911931193136,
-      "distancia_km": 63.515815332328295,
+      "longitud": -73.62125035459115,
+      "distancia_km": 63.329242195951274,
       "lugar": "El Calvario - Meta, Colombia",
       "hora_local": "2026-11-26 19:44:09",
       "candidato_acelerografico": false,
@@ -93824,11 +93796,11 @@
     },
     "SGC2026yhblca": {
       "id": "SGC2026yhblca",
-      "magnitud": 2.3,
+      "magnitud": 2.5,
       "profundidad": 137.0,
-      "latitud": 6.763875655735622,
-      "longitud": -73.20867872512483,
-      "distancia_km": 247.44963287952453,
+      "latitud": 6.746955253126658,
+      "longitud": -73.21295080585143,
+      "distancia_km": 245.53230984397987,
       "lugar": "Villanueva - Santander, Colombia",
       "hora_local": "2026-12-10 13:45:53",
       "candidato_acelerografico": false,
@@ -106728,6 +106700,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-14T15:10:16.226035-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026xzfzxu": {
+      "id": "SGC2026xzfzxu",
+      "magnitud": 1.7,
+      "profundidad": 145.0,
+      "latitud": 6.740333333333333,
+      "longitud": -73.135,
+      "distancia_km": 248.3288177276651,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-12-06 07:29:08",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-06 07:29:08",
+      "lat": 6.740333333333333,
+      "lon": -73.135,
+      "distancia_bogota": 248.3,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-14T15:20:15.800609-05:00",
       "alerta_enviada": false
     }
   }
