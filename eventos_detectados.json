@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-13T22:50:36.078846-05:00",
+  "actualizado": "2026-12-13T23:00:34.470017-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3747,
+    "total_eventos": 3748,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -106257,10 +106257,10 @@
     "SGC2026ynacql": {
       "id": "SGC2026ynacql",
       "magnitud": 2.0,
-      "profundidad": 102.0,
-      "latitud": 5.931603352407203,
-      "longitud": -73.70076126293128,
-      "distancia_km": 141.81489431223804,
+      "profundidad": 101.0,
+      "latitud": 5.932660877570263,
+      "longitud": -73.7018307639836,
+      "distancia_km": 141.89317534405646,
       "lugar": "Guavatá - Santander, Colombia",
       "hora_local": "2026-12-13 19:33:55",
       "candidato_acelerografico": false,
@@ -106280,6 +106280,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-13T22:50:22.542582-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ynagyc": {
+      "id": "SGC2026ynagyc",
+      "magnitud": 1.4,
+      "profundidad": 16.0,
+      "latitud": 5.279110326799025,
+      "longitud": -76.07183462684479,
+      "distancia_km": 230.34627093250793,
+      "lugar": "Pueblo Rico - Risaralda, Colombia",
+      "hora_local": "2026-12-13 19:38:54",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-13 19:38:54",
+      "lat": 5.279110326799025,
+      "lon": -76.07183462684479,
+      "distancia_bogota": 230.3,
+      "tipo_magnitud": "MLr_1",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-13T23:00:20.209921-05:00",
       "alerta_enviada": false
     }
   }
