@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-14T05:10:29.376118-05:00",
+  "actualizado": "2026-12-14T05:20:30.689546-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3744,
+    "total_eventos": 3745,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -106196,6 +106196,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-14T03:10:12.783637-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ynfrpp": {
+      "id": "SGC2026ynfrpp",
+      "magnitud": 1.4,
+      "profundidad": 3.0,
+      "latitud": 2.3488333333333333,
+      "longitud": -75.64866666666667,
+      "distancia_km": 315.59808133589775,
+      "lugar": "Gigante - Huila, Colombia",
+      "hora_local": "2026-12-13 22:22:09",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-13 22:22:09",
+      "lat": 2.3488333333333333,
+      "lon": -75.64866666666667,
+      "distancia_bogota": 315.6,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-14T05:20:16.716954-05:00",
       "alerta_enviada": false
     }
   }
