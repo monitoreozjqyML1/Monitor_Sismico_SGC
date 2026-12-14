@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-14T04:10:32.313600-05:00",
+  "actualizado": "2026-12-14T04:20:32.200528-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3749,
+    "total_eventos": 3747,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3048,34 +3048,6 @@
       "fecha_deteccion": "2026-11-14T09:20:15.336426-05:00",
       "alerta_enviada": false
     },
-    "SGC2026wkpqtu": {
-      "id": "SGC2026wkpqtu",
-      "magnitud": 2.0,
-      "profundidad": 13.0,
-      "latitud": 3.8329446663141296,
-      "longitud": -75.6573044727133,
-      "distancia_km": 201.07105601903896,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-14 04:17:24",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-14 04:17:24",
-      "lat": 3.8329446663141296,
-      "lon": -75.6573044727133,
-      "distancia_bogota": 201.1,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-14T09:25:14.693843-05:00",
-      "alerta_enviada": false
-    },
     "SGC2026wkxdrm": {
       "id": "SGC2026wkxdrm",
       "magnitud": 1.1,
@@ -3214,34 +3186,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-14T10:05:13.658724-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wkpprs": {
-      "id": "SGC2026wkpprs",
-      "magnitud": 1.7,
-      "profundidad": 2.0,
-      "latitud": 3.376166666666667,
-      "longitud": -71.85483333333333,
-      "distancia_km": 287.2485476923141,
-      "lugar": "Mapiripán - Meta, Colombia",
-      "hora_local": "2026-11-14 04:15:30",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-14 04:15:30",
-      "lat": 3.376166666666667,
-      "lon": -71.85483333333333,
-      "distancia_bogota": 287.2,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-14T11:30:14.845093-05:00",
       "alerta_enviada": false
     },
     "SGC2026wkptvv": {
