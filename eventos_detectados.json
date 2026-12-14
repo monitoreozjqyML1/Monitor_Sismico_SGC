@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-14T14:30:33.460490-05:00",
+  "actualizado": "2026-12-14T14:40:31.931566-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3761,
+    "total_eventos": 3760,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3018,34 +3018,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-14T19:10:18.111243-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wlkeqt": {
-      "id": "SGC2026wlkeqt",
-      "magnitud": 1.5,
-      "profundidad": 141.0,
-      "latitud": 6.767,
-      "longitud": -73.2885,
-      "distancia_km": 244.50137934634586,
-      "lugar": "Zapatoca - Santander, Colombia",
-      "hora_local": "2026-11-14 14:36:09",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-14 14:36:09",
-      "lat": 6.767,
-      "lon": -73.2885,
-      "distancia_bogota": 244.5,
-      "tipo_magnitud": "MLr_vmm",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-14T19:15:14.302357-05:00",
       "alerta_enviada": false
     },
     "SGC2026wlklue": {
@@ -93013,11 +92985,11 @@
     "SGC2026yhaqzl": {
       "id": "SGC2026yhaqzl",
       "magnitud": 2.5,
-      "profundidad": 18.0,
-      "latitud": 5.082410646469819,
-      "longitud": -73.24430969191397,
-      "distancia_km": 100.57993393800751,
-      "lugar": "Miraflores - Boyacá, Colombia",
+      "profundidad": 19.0,
+      "latitud": 5.069720344513096,
+      "longitud": -73.25070453817723,
+      "distancia_km": 99.36031697419985,
+      "lugar": "Garagoa - Boyacá, Colombia",
       "hora_local": "2026-12-10 13:23:40",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
