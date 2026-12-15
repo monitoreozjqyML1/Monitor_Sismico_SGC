@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T14:50:33.706443-05:00",
+  "actualizado": "2026-12-15T15:00:47.638409-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3816,
@@ -107153,12 +107153,12 @@
     "SGC2026ypykwk": {
       "id": "SGC2026ypykwk",
       "magnitud": 2.6,
-      "profundidad": 10.0,
-      "latitud": 7.871,
-      "longitud": -76.97733333333333,
-      "distancia_km": 475.9665205395577,
+      "profundidad": 58.0,
+      "latitud": 8.019158024288144,
+      "longitud": -76.6286934825183,
+      "distancia_km": 463.8024518493939,
       "lugar": "Turbo - Antioquia, Colombia",
-      "hora_local": "2026-12-15 09:56:33",
+      "hora_local": "2026-12-15 09:56:34",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -107167,7 +107167,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-15 09:56:33",
+      "fecha_local": "2026-12-15 09:56:34",
       "lat": 7.871,
       "lon": -76.97733333333333,
       "distancia_bogota": 476.0,
