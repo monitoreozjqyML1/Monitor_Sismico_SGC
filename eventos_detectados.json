@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T21:00:33.050622-05:00",
+  "actualizado": "2026-12-14T21:10:31.643554-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3798,
@@ -106089,11 +106089,11 @@
     "SGC2026yomfzj": {
       "id": "SGC2026yomfzj",
       "magnitud": 3.5,
-      "profundidad": 146.0,
-      "latitud": 6.833666666666667,
-      "longitud": -73.16533333333334,
-      "distancia_km": 256.4610696708259,
-      "lugar": "Los Santos - Santander, Colombia",
+      "profundidad": 140.0,
+      "latitud": 6.717344548560971,
+      "longitud": -73.15089058387127,
+      "distancia_km": 245.2735229959185,
+      "lugar": "Villanueva - Santander, Colombia",
       "hora_local": "2026-12-14 14:44:21",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -106117,11 +106117,11 @@
     "SGC2026yommhi": {
       "id": "SGC2026yommhi",
       "magnitud": 3.5,
-      "profundidad": 149.0,
-      "latitud": 6.818833333333333,
-      "longitud": -73.183,
-      "distancia_km": 254.1818062694063,
-      "lugar": "Zapatoca - Santander, Colombia",
+      "profundidad": 144.0,
+      "latitud": 6.75541545443114,
+      "longitud": -73.19583670712801,
+      "distancia_km": 247.1362262562809,
+      "lugar": "Villanueva - Santander, Colombia",
       "hora_local": "2026-12-14 14:51:41",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
