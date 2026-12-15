@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T03:10:30.632870-05:00",
+  "actualizado": "2026-12-15T03:20:31.948811-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3817,
@@ -107377,11 +107377,11 @@
     "SGC2026yowdxh": {
       "id": "SGC2026yowdxh",
       "magnitud": 1.9,
-      "profundidad": 120.0,
-      "latitud": 6.932166666666666,
-      "longitud": -73.10933333333334,
-      "distancia_km": 268.9640920080251,
-      "lugar": "Girón - Santander, Colombia",
+      "profundidad": 114.0,
+      "latitud": 6.803004086768851,
+      "longitud": -73.21404552470156,
+      "distancia_km": 251.24263627730994,
+      "lugar": "Zapatoca - Santander, Colombia",
       "hora_local": "2026-12-14 19:43:39",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -107432,13 +107432,13 @@
     },
     "SGC2026yowhke": {
       "id": "SGC2026yowhke",
-      "magnitud": 1.3,
-      "profundidad": 41.0,
-      "latitud": 2.732589734149935,
-      "longitud": -75.38793563208782,
-      "distancia_km": 264.0279299832492,
-      "lugar": "Palermo - Huila, Colombia",
-      "hora_local": "2026-12-14 19:47:41",
+      "magnitud": 1.5,
+      "profundidad": 32.0,
+      "latitud": 2.4734960692001735,
+      "longitud": -75.44380638439202,
+      "distancia_km": 291.66949305390546,
+      "lugar": "Hobo - Huila, Colombia",
+      "hora_local": "2026-12-14 19:47:39",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -107447,7 +107447,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-14 19:47:41",
+      "fecha_local": "2026-12-14 19:47:39",
       "lat": 2.732589734149935,
       "lon": -75.38793563208782,
       "distancia_bogota": 264.0,
