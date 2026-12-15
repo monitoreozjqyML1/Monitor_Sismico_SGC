@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T23:30:31.223496-05:00",
+  "actualizado": "2026-12-14T23:40:32.713256-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3806,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wmcahm": {
-      "id": "SGC2026wmcahm",
-      "magnitud": 1.6,
-      "profundidad": 15.0,
-      "latitud": 3.821840652101997,
-      "longitud": -75.66099683439516,
-      "distancia_km": 202.03151208110665,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-14 23:34:19",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-14 23:34:19",
-      "lat": 3.8048333333333333,
-      "lon": -75.668,
-      "distancia_bogota": 203.6,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-15T01:45:15.480538-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wmcjxk": {
       "id": "SGC2026wmcjxk",
@@ -49307,12 +49279,12 @@
     "SGC2026xnovfd": {
       "id": "SGC2026xnovfd",
       "magnitud": 3.2,
-      "profundidad": 134.0,
-      "latitud": 6.788666666666667,
-      "longitud": -73.2365,
-      "distancia_km": 248.8342669745701,
-      "lugar": "Zapatoca - Santander, Colombia",
-      "hora_local": "2026-11-29 23:01:31",
+      "profundidad": 131.0,
+      "latitud": 6.773393382203164,
+      "longitud": -73.1712362122437,
+      "distancia_km": 250.0479058169277,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-11-29 23:01:29",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -49321,7 +49293,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-11-29 23:01:31",
+      "fecha_local": "2026-11-29 23:01:29",
       "lat": 6.788666666666667,
       "lon": -73.2365,
       "distancia_bogota": 248.8,
@@ -107932,6 +107904,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-14T23:20:22.262626-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yowolf": {
+      "id": "SGC2026yowolf",
+      "magnitud": 1.5,
+      "profundidad": 13.0,
+      "latitud": 3.4390165430741853,
+      "longitud": -74.19957696127693,
+      "distancia_km": 142.14302619801853,
+      "lugar": "Mesetas - Meta, Colombia",
+      "hora_local": "2026-12-14 19:55:52",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-14 19:55:52",
+      "lat": 3.4390165430741853,
+      "lon": -74.19957696127693,
+      "distancia_bogota": 142.1,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-14T23:40:18.035377-05:00",
       "alerta_enviada": false
     }
   }
