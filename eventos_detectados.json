@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T04:50:33.151190-05:00",
+  "actualizado": "2026-12-15T05:00:35.829480-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3812,
@@ -54037,10 +54037,10 @@
     "SGC2026xqsqdy": {
       "id": "SGC2026xqsqdy",
       "magnitud": 0.8,
-      "profundidad": -0.0,
-      "latitud": 5.8805,
-      "longitud": -74.89033333333333,
-      "distancia_km": 158.48725629518626,
+      "profundidad": 0.0,
+      "latitud": 5.880333333333334,
+      "longitud": -74.8905,
+      "distancia_km": 158.48260730514926,
       "lugar": "San Francisco - Antioquia, Colombia",
       "hora_local": "2026-12-01 16:09:46",
       "candidato_acelerografico": false,
