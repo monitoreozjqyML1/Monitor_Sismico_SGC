@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-15T07:30:33.529883-05:00",
+  "actualizado": "2026-12-15T07:40:41.433608-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3807,
+    "total_eventos": 3806,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2962,34 +2962,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-15T09:20:14.813123-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wmsbjz": {
-      "id": "SGC2026wmsbjz",
-      "magnitud": 1.6,
-      "profundidad": 16.0,
-      "latitud": 3.8191968391943467,
-      "longitud": -75.61573459986761,
-      "distancia_km": 197.81735915390536,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-15 07:38:21",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-15 07:38:21",
-      "lat": 3.8191968391943467,
-      "lon": -75.61573459986761,
-      "distancia_bogota": 197.8,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-15T10:05:16.288511-05:00",
       "alerta_enviada": false
     },
     "SGC2026wmsdip": {
@@ -107908,13 +107880,13 @@
     },
     "SGC2026ypfdmu": {
       "id": "SGC2026ypfdmu",
-      "magnitud": 1.6,
-      "profundidad": 10.0,
-      "latitud": 3.7928333333333333,
-      "longitud": -75.60466666666667,
-      "distancia_km": 198.2524112698796,
+      "magnitud": 1.4,
+      "profundidad": 12.0,
+      "latitud": 3.808621587563744,
+      "longitud": -75.59547144855064,
+      "distancia_km": 196.47530262163002,
       "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-12-15 00:14:44",
+      "hora_local": "2026-12-15 00:14:43",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -107923,7 +107895,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-15 00:14:44",
+      "fecha_local": "2026-12-15 00:14:43",
       "lat": 3.7928333333333333,
       "lon": -75.60466666666667,
       "distancia_bogota": 198.3,
