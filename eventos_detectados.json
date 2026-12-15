@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T22:20:32.638047-05:00",
+  "actualizado": "2026-12-14T22:30:32.860483-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3801,
@@ -43006,13 +43006,13 @@
     },
     "SGC2026xjhunk": {
       "id": "SGC2026xjhunk",
-      "magnitud": 1.8,
-      "profundidad": 41.0,
-      "latitud": 4.46375842607957,
-      "longitud": -76.79383144471488,
-      "distancia_km": 302.9229073715087,
+      "magnitud": 1.7,
+      "profundidad": 21.0,
+      "latitud": 4.481833333333333,
+      "longitud": -76.774,
+      "distancia_km": 300.5531425374937,
       "lugar": "Istmina - Chocó, Colombia",
-      "hora_local": "2026-11-27 15:11:35",
+      "hora_local": "2026-11-27 15:11:37",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -43021,7 +43021,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-11-27 15:11:35",
+      "fecha_local": "2026-11-27 15:11:37",
       "lat": 3.735666666666667,
       "lon": -75.60916666666667,
       "distancia_bogota": 202.0,
