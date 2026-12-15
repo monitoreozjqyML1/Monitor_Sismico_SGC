@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T14:10:43.958567-05:00",
+  "actualizado": "2026-12-15T14:20:34.839666-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3818,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wnfcpz": {
-      "id": "SGC2026wnfcpz",
-      "magnitud": 2.4,
-      "profundidad": 40.0,
-      "latitud": 4.485966454503836,
-      "longitud": -76.77156681000157,
-      "distancia_km": 300.2449182102778,
-      "lugar": "Istmina - Chocó, Colombia",
-      "hora_local": "2026-11-15 14:12:02",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-15 14:12:02",
-      "lat": 4.473276152547113,
-      "lon": -76.7565818123407,
-      "distancia_bogota": 298.7,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-15T14:20:16.330442-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wnfudd": {
       "id": "SGC2026wnfudd",
@@ -104156,11 +104128,11 @@
     },
     "SGC2026yokvoj": {
       "id": "SGC2026yokvoj",
-      "magnitud": 2.3,
+      "magnitud": 2.4,
       "profundidad": 15.0,
-      "latitud": 3.805449012074563,
-      "longitud": -75.59972102040906,
-      "distancia_km": 197.0608997421662,
+      "latitud": 3.8028051991669125,
+      "longitud": -75.59705109271623,
+      "distancia_km": 196.95727739771544,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-14 14:02:00",
       "candidato_acelerografico": false,
@@ -108268,6 +108240,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-15T14:00:26.584965-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ybepax": {
+      "id": "SGC2026ybepax",
+      "magnitud": 2.0,
+      "profundidad": 135.0,
+      "latitud": 6.688791369158344,
+      "longitud": -73.07707125994843,
+      "distancia_km": 245.93628673243373,
+      "lugar": "Aratoca - Santander, Colombia",
+      "hora_local": "2026-12-07 08:55:17",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-07 08:55:17",
+      "lat": 6.688791369158344,
+      "lon": -73.07707125994843,
+      "distancia_bogota": 245.9,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-15T14:20:18.560750-05:00",
       "alerta_enviada": false
     }
   }
