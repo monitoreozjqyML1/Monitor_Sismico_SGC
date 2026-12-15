@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T21:20:33.966955-05:00",
+  "actualizado": "2026-12-14T21:30:31.349321-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3797,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wlxtgq": {
-      "id": "SGC2026wlxtgq",
-      "magnitud": 1.4,
-      "profundidad": 13.0,
-      "latitud": 3.836646004384841,
-      "longitud": -75.62270924747925,
-      "distancia_km": 197.5230918656875,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-14 21:25:29",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-14 21:25:29",
-      "lat": 3.836646004384841,
-      "lon": -75.62270924747925,
-      "distancia_bogota": 197.5,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-14T23:10:15.158967-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wlzdzk": {
       "id": "SGC2026wlzdzk",
@@ -11758,11 +11730,11 @@
     },
     "SGC2026wrgdwe": {
       "id": "SGC2026wrgdwe",
-      "magnitud": 0.7,
-      "profundidad": 19.0,
-      "latitud": 5.25478724804864,
-      "longitud": -74.58762857503605,
-      "distancia_km": 83.17106833870783,
+      "magnitud": 0.8,
+      "profundidad": 21.0,
+      "latitud": 5.225176543482952,
+      "longitud": -74.60462324105555,
+      "distancia_km": 82.15113969001216,
       "lugar": "Caparrapí - Cundinamarca, Colombia",
       "hora_local": "2026-11-17 19:01:31",
       "candidato_acelerografico": false,
@@ -107349,10 +107321,10 @@
     "SGC2026yovwkt": {
       "id": "SGC2026yovwkt",
       "magnitud": 2.4,
-      "profundidad": 68.0,
-      "latitud": 7.142166666666666,
-      "longitud": -77.26616666666666,
-      "distancia_km": 444.8113078429849,
+      "profundidad": 79.0,
+      "latitud": 6.9995,
+      "longitud": -77.361,
+      "distancia_km": 443.9452906868318,
       "lugar": "Riosucio - Chocó, Colombia",
       "hora_local": "2026-12-14 19:34:58",
       "candidato_acelerografico": false,
@@ -107680,6 +107652,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-14T20:50:23.734900-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026youwno": {
+      "id": "SGC2026youwno",
+      "magnitud": 0.8,
+      "profundidad": 7.0,
+      "latitud": 3.804920249493033,
+      "longitud": -75.64177835879475,
+      "distancia_km": 201.1133368474888,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-14 19:04:55",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-14 19:04:55",
+      "lat": 3.804920249493033,
+      "lon": -75.64177835879475,
+      "distancia_bogota": 201.1,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-14T21:30:16.442665-05:00",
       "alerta_enviada": false
     }
   }
