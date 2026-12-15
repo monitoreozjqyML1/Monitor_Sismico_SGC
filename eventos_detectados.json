@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-15T17:00:42.030177-05:00",
+  "actualizado": "2026-12-15T17:10:37.437610-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3823,
+    "total_eventos": 3824,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -107825,10 +107825,10 @@
     "SGC2026yqeuog": {
       "id": "SGC2026yqeuog",
       "magnitud": 3.2,
-      "profundidad": 150.0,
-      "latitud": 6.82,
-      "longitud": -73.10783333333333,
-      "distancia_km": 257.63172362343175,
+      "profundidad": 138.0,
+      "latitud": 6.751185353778899,
+      "longitud": -73.10810692908679,
+      "distancia_km": 250.67666920570562,
       "lugar": "Los Santos - Santander, Colombia",
       "hora_local": "2026-12-15 13:08:48",
       "candidato_acelerografico": false,
@@ -108384,6 +108384,34 @@
     },
     "SGC2026yqlmhu": {
       "id": "SGC2026yqlmhu",
+      "magnitud": 1.4,
+      "profundidad": 22.0,
+      "latitud": 3.665326927969079,
+      "longitud": -74.37020933481577,
+      "distancia_km": 120.88197086376861,
+      "lugar": "Uribe - Meta, Colombia",
+      "hora_local": "2026-12-15 16:29:40",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-15 16:29:40",
+      "lat": 6.8195,
+      "lon": -73.17333333333333,
+      "distancia_bogota": 254.7,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-15T17:00:27.676539-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yqlmhv": {
+      "id": "SGC2026yqlmhv",
       "magnitud": 1.9,
       "profundidad": 139.0,
       "latitud": 6.8195,
@@ -108407,7 +108435,7 @@
       "agencia": "SGC",
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-12-15T17:00:27.676539-05:00",
+      "fecha_deteccion": "2026-12-15T17:10:23.116001-05:00",
       "alerta_enviada": false
     }
   }
