@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T23:20:36.515790-05:00",
+  "actualizado": "2026-12-14T23:30:31.223496-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3806,
@@ -47430,11 +47430,11 @@
     },
     "SGC2026xmfsmv": {
       "id": "SGC2026xmfsmv",
-      "magnitud": 1.7,
-      "profundidad": 48.0,
+      "magnitud": 1.6,
+      "profundidad": 49.0,
       "latitud": 7.902830256351516,
-      "longitud": -74.48885272468902,
-      "distancia_km": 357.8908723875653,
+      "longitud": -74.49743371006488,
+      "distancia_km": 358.01413147546117,
       "lugar": "Montecristo - Bolívar, Colombia",
       "hora_local": "2026-11-29 05:22:21",
       "candidato_acelerografico": false,
