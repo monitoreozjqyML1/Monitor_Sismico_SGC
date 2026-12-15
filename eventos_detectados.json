@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T06:20:31.244532-05:00",
+  "actualizado": "2026-12-15T06:30:39.948164-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3807,
@@ -107378,9 +107378,9 @@
       "id": "SGC2026yoysmu",
       "magnitud": 1.3,
       "profundidad": 18.0,
-      "latitud": 5.304666666666667,
-      "longitud": -76.02316666666667,
-      "distancia_km": 225.97636889243537,
+      "latitud": 5.3055,
+      "longitud": -76.02416666666667,
+      "distancia_km": 226.10924837109073,
       "lugar": "Pueblo Rico - Risaralda, Colombia",
       "hora_local": "2026-12-14 21:00:56",
       "candidato_acelerografico": false,
