@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-15T12:00:31.622712-05:00",
+  "actualizado": "2026-12-15T12:10:35.536236-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3808,
+    "total_eventos": 3809,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3102,34 +3102,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-15T16:30:14.614850-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wnazic": {
-      "id": "SGC2026wnazic",
-      "magnitud": 2.0,
-      "profundidad": 136.0,
-      "latitud": 6.735322476332994,
-      "longitud": -73.08135790419333,
-      "distancia_km": 250.36361400411013,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-11-15 12:07:31",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-15 12:07:31",
-      "lat": 6.768,
-      "lon": -73.04716666666667,
-      "distancia_bogota": 255.3,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-15T16:35:13.351968-05:00",
       "alerta_enviada": false
     },
     "SGC2026wnbctr": {
@@ -107988,6 +107960,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-15T12:00:17.033994-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ybdrdk": {
+      "id": "SGC2026ybdrdk",
+      "magnitud": 1.7,
+      "profundidad": 143.0,
+      "latitud": 5.433,
+      "longitud": -73.6585,
+      "distancia_km": 92.43299444511696,
+      "lugar": "Ráquira - Boyacá, Colombia",
+      "hora_local": "2026-12-07 08:27:33",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-07 08:27:33",
+      "lat": 5.433,
+      "lon": -73.6585,
+      "distancia_bogota": 92.4,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-15T12:10:20.294645-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ypmoyc": {
+      "id": "SGC2026ypmoyc",
+      "magnitud": 1.2,
+      "profundidad": 28.0,
+      "latitud": 2.400526832949016,
+      "longitud": -75.4043292656418,
+      "distancia_km": 296.41429836341723,
+      "lugar": "Algeciras - Huila, Colombia",
+      "hora_local": "2026-12-15 03:59:10",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-15 03:59:10",
+      "lat": 2.400526832949016,
+      "lon": -75.4043292656418,
+      "distancia_bogota": 296.4,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-15T12:10:20.294645-05:00",
       "alerta_enviada": false
     }
   }
