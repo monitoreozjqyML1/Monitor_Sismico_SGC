@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T04:40:36.247297-05:00",
+  "actualizado": "2026-12-15T04:50:33.151190-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3812,
@@ -107629,11 +107629,11 @@
     "SGC2026ypacik": {
       "id": "SGC2026ypacik",
       "magnitud": 1.9,
-      "profundidad": 121.0,
-      "latitud": 6.533333333333333,
-      "longitud": -73.47983333333333,
-      "distancia_km": 212.96896192165124,
-      "lugar": "Simacota - Santander, Colombia",
+      "profundidad": 119.0,
+      "latitud": 6.544166666666666,
+      "longitud": -73.495,
+      "distancia_km": 213.60753342968434,
+      "lugar": "El Carmen - Santander, Colombia",
       "hora_local": "2026-12-14 21:42:31",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
