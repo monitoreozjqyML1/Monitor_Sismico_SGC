@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-15T15:30:32.821555-05:00",
+  "actualizado": "2026-12-15T15:40:30.431812-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3817,
+    "total_eventos": 3818,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108240,6 +108240,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-15T15:10:26.321357-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ycwnjn": {
+      "id": "SGC2026ycwnjn",
+      "magnitud": 1.2,
+      "profundidad": 16.0,
+      "latitud": 4.186158070776253,
+      "longitud": -75.42941818267788,
+      "distancia_km": 161.3926224172233,
+      "lugar": "Rovira - Tolima, Colombia",
+      "hora_local": "2026-12-08 07:00:55",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-08 07:00:55",
+      "lat": 4.186158070776253,
+      "lon": -75.42941818267788,
+      "distancia_bogota": 161.4,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-15T15:40:15.879407-05:00",
       "alerta_enviada": false
     }
   }
