@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T09:30:35.939925-05:00",
+  "actualizado": "2026-12-15T09:40:31.327671-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3810,
@@ -104829,12 +104829,12 @@
     "SGC2026ynudqg": {
       "id": "SGC2026ynudqg",
       "magnitud": 2.5,
-      "profundidad": 141.0,
-      "latitud": 5.262189924190062,
-      "longitud": -73.73303430260047,
-      "distancia_km": 71.88271257529964,
-      "lugar": "Cucunubá - Cundinamarca, Colombia",
-      "hora_local": "2026-12-14 05:38:30",
+      "profundidad": 139.0,
+      "latitud": 5.250557147396399,
+      "longitud": -73.72128456935712,
+      "distancia_km": 71.48240435033556,
+      "lugar": "Lenguazaque - Cundinamarca, Colombia",
+      "hora_local": "2026-12-14 05:38:31",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -104843,7 +104843,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-14 05:38:30",
+      "fecha_local": "2026-12-14 05:38:31",
       "lat": 5.262189924190062,
       "lon": -73.73303430260047,
       "distancia_bogota": 71.9,
@@ -107908,13 +107908,13 @@
     },
     "SGC2026ypggeb": {
       "id": "SGC2026ypggeb",
-      "magnitud": 1.5,
-      "profundidad": 16.0,
-      "latitud": 3.692822582208646,
-      "longitud": -74.34682938982326,
-      "distancia_km": 117.24366244911172,
-      "lugar": "Uribe - Meta, Colombia",
-      "hora_local": "2026-12-15 00:48:00",
+      "magnitud": 1.6,
+      "profundidad": 51.0,
+      "latitud": 3.5345,
+      "longitud": -74.25033333333333,
+      "distancia_km": 132.30579871410205,
+      "lugar": "Mesetas - Meta, Colombia",
+      "hora_local": "2026-12-15 00:47:59",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -107923,7 +107923,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-15 00:48:00",
+      "fecha_local": "2026-12-15 00:47:59",
       "lat": 3.692822582208646,
       "lon": -74.34682938982326,
       "distancia_bogota": 117.2,
