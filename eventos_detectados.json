@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-15T02:00:35.562410-05:00",
+  "actualizado": "2026-12-15T02:10:31.543729-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3822,
+    "total_eventos": 3820,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2936,34 +2936,6 @@
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
     },
-    "SGC2026wmheey": {
-      "id": "SGC2026wmheey",
-      "magnitud": 2.4,
-      "profundidad": 28.0,
-      "latitud": 6.025723091919565,
-      "longitud": -75.8193977353226,
-      "distancia_km": 242.46317935974167,
-      "lugar": "Titiribí - Antioquia, Colombia",
-      "hora_local": "2026-11-15 02:09:43",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-15 02:09:43",
-      "lat": 6.006,
-      "lon": -75.79283333333333,
-      "distancia_bogota": 238.8,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-15T02:15:21.214293-05:00",
-      "alerta_enviada": false
-    },
     "SGC2026wmnaca": {
       "id": "SGC2026wmnaca",
       "magnitud": 2.7,
@@ -2990,34 +2962,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-15T07:45:16.240905-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wmhdzh": {
-      "id": "SGC2026wmhdzh",
-      "magnitud": 1.9,
-      "profundidad": 107.0,
-      "latitud": 7.662333333333334,
-      "longitud": -73.53483333333334,
-      "distancia_km": 333.50334106707504,
-      "lugar": "La Esperanza - Norte de Santander, Colombia",
-      "hora_local": "2026-11-15 02:09:29",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-15 02:09:29",
-      "lat": 7.662333333333334,
-      "lon": -73.53483333333334,
-      "distancia_bogota": 333.5,
-      "tipo_magnitud": "MLr_vmm",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-15T09:05:15.726984-05:00",
       "alerta_enviada": false
     },
     "SGC2026wmuznd": {
@@ -108272,11 +108216,11 @@
     },
     "SGC2026ypdteb": {
       "id": "SGC2026ypdteb",
-      "magnitud": 0.9,
-      "profundidad": -5.0,
-      "latitud": 3.8696936657304737,
-      "longitud": -75.5932611637434,
-      "distancia_km": 192.87543206396387,
+      "magnitud": 0.8,
+      "profundidad": 0.0,
+      "latitud": 3.867,
+      "longitud": -75.6035,
+      "distancia_km": 194.01400143349025,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-14 23:32:34",
       "candidato_acelerografico": false,
