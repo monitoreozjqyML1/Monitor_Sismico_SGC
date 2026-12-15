@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-15T16:40:33.648087-05:00",
+  "actualizado": "2026-12-15T16:50:33.250382-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3823,
+    "total_eventos": 3822,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3130,34 +3130,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-15T18:55:16.369330-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wnkfse": {
-      "id": "SGC2026wnkfse",
-      "magnitud": 1.4,
-      "profundidad": 27.0,
-      "latitud": 2.4428278394714265,
-      "longitud": -75.49373014702996,
-      "distancia_km": 297.4854865457232,
-      "lugar": "Gigante - Huila, Colombia",
-      "hora_local": "2026-11-15 16:46:27",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-15 16:46:27",
-      "lat": 2.4428278394714265,
-      "lon": -75.49373014702996,
-      "distancia_bogota": 297.5,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-15T19:10:15.556315-05:00",
       "alerta_enviada": false
     },
     "SGC2026wnnogs": {
@@ -107209,12 +107181,12 @@
     "SGC2026yqaccy": {
       "id": "SGC2026yqaccy",
       "magnitud": 3.6,
-      "profundidad": 157.0,
-      "latitud": 6.815833333333334,
-      "longitud": -73.11483333333334,
-      "distancia_km": 256.890040517322,
+      "profundidad": 144.0,
+      "latitud": 6.761760605409501,
+      "longitud": -73.14662489592128,
+      "distancia_km": 249.96542920326527,
       "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-12-15 10:46:44",
+      "hora_local": "2026-12-15 10:46:45",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -107223,7 +107195,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-15 10:46:44",
+      "fecha_local": "2026-12-15 10:46:45",
       "lat": 6.815833333333334,
       "lon": -73.11483333333334,
       "distancia_bogota": 256.9,
@@ -108273,10 +108245,10 @@
     "SGC2026ypyrzd": {
       "id": "SGC2026ypyrzd",
       "magnitud": 2.2,
-      "profundidad": 137.0,
-      "latitud": 6.75435792926808,
-      "longitud": -73.18192807979665,
-      "distancia_km": 247.63601092709249,
+      "profundidad": 133.0,
+      "latitud": 6.752242878941959,
+      "longitud": -73.19262585254226,
+      "distancia_km": 246.9516205001422,
       "lugar": "Villanueva - Santander, Colombia",
       "hora_local": "2026-12-15 10:04:48",
       "candidato_acelerografico": false,
