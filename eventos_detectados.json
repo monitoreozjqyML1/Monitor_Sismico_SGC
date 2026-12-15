@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-15T00:30:32.021738-05:00",
+  "actualizado": "2026-12-15T00:40:32.137495-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3803,
+    "total_eventos": 3804,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
-    "porcentaje_m4_o_mayores": 1.53,
+    "porcentaje_m4_o_mayores": 1.52,
     "eventos_mayor_igual_4": 58,
     "total_candidatos_acelerograficos": 58,
     "total_alertas": 8,
@@ -107848,6 +107848,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-15T00:30:17.985103-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yoysmu": {
+      "id": "SGC2026yoysmu",
+      "magnitud": 1.3,
+      "profundidad": 18.0,
+      "latitud": 5.304666666666667,
+      "longitud": -76.02316666666667,
+      "distancia_km": 225.97636889243537,
+      "lugar": "Pueblo Rico - Risaralda, Colombia",
+      "hora_local": "2026-12-14 21:00:56",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-14 21:00:56",
+      "lat": 5.304666666666667,
+      "lon": -76.02316666666667,
+      "distancia_bogota": 226.0,
+      "tipo_magnitud": "MLr_1",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-15T00:40:18.037942-05:00",
       "alerta_enviada": false
     }
   }
