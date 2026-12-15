@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T19:50:33.987509-05:00",
+  "actualizado": "2026-12-14T20:00:34.474282-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3791,
@@ -106844,7 +106844,7 @@
     },
     "SGC2026yonhxn": {
       "id": "SGC2026yonhxn",
-      "magnitud": 1.5,
+      "magnitud": 1.4,
       "profundidad": 1.0,
       "latitud": 5.962833333333333,
       "longitud": -73.20366666666666,
@@ -107488,11 +107488,11 @@
     },
     "SGC2026yovwkt": {
       "id": "SGC2026yovwkt",
-      "magnitud": 2.7,
-      "profundidad": 77.0,
-      "latitud": 7.128666666666667,
-      "longitud": -77.32583333333334,
-      "distancia_km": 449.17306645360986,
+      "magnitud": 2.4,
+      "profundidad": 68.0,
+      "latitud": 7.142166666666666,
+      "longitud": -77.26616666666666,
+      "distancia_km": 444.8113078429849,
       "lugar": "Riosucio - Chocó, Colombia",
       "hora_local": "2026-12-14 19:34:58",
       "candidato_acelerografico": false,
