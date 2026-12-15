@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T06:00:32.226855-05:00",
+  "actualizado": "2026-12-15T06:10:36.864100-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3807,
@@ -107713,10 +107713,10 @@
     "SGC2026ypccdb": {
       "id": "SGC2026ypccdb",
       "magnitud": 2.3,
-      "profundidad": 108.0,
-      "latitud": 6.871833333333333,
-      "longitud": -75.91583333333334,
-      "distancia_km": 315.1650684982973,
+      "profundidad": 107.0,
+      "latitud": 6.859,
+      "longitud": -75.92683333333333,
+      "distancia_km": 314.8716680022299,
       "lugar": "Buriticá - Antioquia, Colombia",
       "hora_local": "2026-12-14 22:42:37",
       "candidato_acelerografico": false,
