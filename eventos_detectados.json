@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-14T19:30:41.140949-05:00",
+  "actualizado": "2026-12-14T19:40:31.638048-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3792,
+    "total_eventos": 3791,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wluarc": {
-      "id": "SGC2026wluarc",
-      "magnitud": 1.4,
-      "profundidad": 43.0,
-      "latitud": 5.604828077021584,
-      "longitud": -76.48343401884131,
-      "distancia_km": 284.9355507582544,
-      "lugar": "Lloró - Chocó, Colombia",
-      "hora_local": "2026-11-14 19:33:23",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-14 19:33:23",
-      "lat": 5.637166666666666,
-      "lon": -76.56333333333333,
-      "distancia_bogota": 294.5,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-14T22:15:13.564988-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wluhxf": {
       "id": "SGC2026wluhxf",
@@ -107322,10 +107294,10 @@
       "id": "SGC2026yofeea",
       "magnitud": 1.8,
       "profundidad": 15.0,
-      "latitud": 4.366466111078027,
-      "longitud": -73.78428064129875,
-      "distancia_km": 49.85509611925109,
-      "lugar": "El Calvario - Meta, Colombia",
+      "latitud": 4.367523636241088,
+      "longitud": -73.81305106581965,
+      "distancia_km": 47.783015119224245,
+      "lugar": "Quetame - Cundinamarca, Colombia",
       "hora_local": "2026-12-14 11:11:00",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -107405,12 +107377,12 @@
     "SGC2026yogkvh": {
       "id": "SGC2026yogkvh",
       "magnitud": 2.0,
-      "profundidad": 133.0,
-      "latitud": 6.642260261983692,
-      "longitud": -73.08562087112583,
-      "distancia_km": 240.89276525385316,
-      "lugar": "Curití - Santander, Colombia",
-      "hora_local": "2026-12-14 11:48:57",
+      "profundidad": 137.0,
+      "latitud": 6.71417197307179,
+      "longitud": -73.12414527812838,
+      "distancia_km": 246.19870463044154,
+      "lugar": "Jordán - Santander, Colombia",
+      "hora_local": "2026-12-14 11:48:56",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -107419,7 +107391,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-14 11:48:57",
+      "fecha_local": "2026-12-14 11:48:56",
       "lat": 6.638030161331452,
       "lon": -73.10273383900659,
       "distancia_bogota": 239.6,
