@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-14T19:00:39.049397-05:00",
+  "actualizado": "2026-12-14T19:10:31.967977-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3789,
+    "total_eventos": 3790,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -107433,11 +107433,11 @@
     "SGC2026yogkvh": {
       "id": "SGC2026yogkvh",
       "magnitud": 2.0,
-      "profundidad": 132.0,
-      "latitud": 6.638030161331452,
-      "longitud": -73.10273383900659,
-      "distancia_km": 239.62025783576192,
-      "lugar": "San Gil - Santander, Colombia",
+      "profundidad": 133.0,
+      "latitud": 6.642260261983692,
+      "longitud": -73.08562087112583,
+      "distancia_km": 240.89276525385316,
+      "lugar": "Curití - Santander, Colombia",
       "hora_local": "2026-12-14 11:48:57",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -107456,6 +107456,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-14T19:00:24.245807-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yogmga": {
+      "id": "SGC2026yogmga",
+      "magnitud": 1.2,
+      "profundidad": 4.0,
+      "latitud": 3.7758383075088764,
+      "longitud": -75.66032260218621,
+      "distancia_km": 204.52342090773726,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-14 11:50:34",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-14 11:50:34",
+      "lat": 3.7758383075088764,
+      "lon": -75.66032260218621,
+      "distancia_bogota": 204.5,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-14T19:10:16.229156-05:00",
       "alerta_enviada": false
     }
   }
