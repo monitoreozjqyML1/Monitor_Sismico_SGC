@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-16T15:00:34.948159-05:00",
+  "actualizado": "2026-12-16T15:10:33.017120-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3832,
+    "total_eventos": 3833,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108660,6 +108660,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-16T15:00:20.269872-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ygogmi": {
+      "id": "SGC2026ygogmi",
+      "magnitud": 1.9,
+      "profundidad": 133.0,
+      "latitud": 6.743782677637477,
+      "longitud": -73.07707997140277,
+      "distancia_km": 251.4162269811365,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-12-10 07:09:27",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-10 07:09:27",
+      "lat": 6.743782677637477,
+      "lon": -73.07707997140277,
+      "distancia_bogota": 251.4,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-16T15:10:18.250212-05:00",
       "alerta_enviada": false
     }
   }
