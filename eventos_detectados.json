@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T20:50:29.243750-05:00",
+  "actualizado": "2026-12-15T21:00:44.746900-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3824,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wnsijp": {
-      "id": "SGC2026wnsijp",
-      "magnitud": 0.8,
-      "profundidad": -0.0,
-      "latitud": 3.8281858030803586,
-      "longitud": -75.57583157805729,
-      "distancia_km": 193.49164466664558,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-15 20:50:57",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-15 20:50:57",
-      "lat": 3.8281858030803586,
-      "lon": -75.57583157805729,
-      "distancia_bogota": 193.5,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-16T00:10:17.645055-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wnthdr": {
       "id": "SGC2026wnthdr",
@@ -90688,12 +90660,12 @@
     },
     "SGC2026yfdsvr": {
       "id": "SGC2026yfdsvr",
-      "magnitud": 1.1,
-      "profundidad": 3.0,
-      "latitud": 3.61,
-      "longitud": -75.64266666666667,
-      "distancia_km": 212.89747652288634,
-      "lugar": "Rioblanco - Tolima, Colombia",
+      "magnitud": 1.0,
+      "profundidad": 0.0,
+      "latitud": 3.597,
+      "longitud": -75.62116666666667,
+      "distancia_km": 211.7945268619098,
+      "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-09 12:47:26",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -108436,6 +108408,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-15T20:20:27.209694-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yfdrob": {
+      "id": "SGC2026yfdrob",
+      "magnitud": 1.6,
+      "profundidad": 13.0,
+      "latitud": 4.469833333333334,
+      "longitud": -75.66416666666667,
+      "distancia_km": 178.48769853572307,
+      "lugar": "Calarcá - Quindío, Colombia",
+      "hora_local": "2026-12-09 12:45:59",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-09 12:45:59",
+      "lat": 4.469833333333334,
+      "lon": -75.66416666666667,
+      "distancia_bogota": 178.5,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-15T21:00:29.186972-05:00",
       "alerta_enviada": false
     }
   }
