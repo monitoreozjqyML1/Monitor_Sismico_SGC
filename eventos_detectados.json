@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T12:50:31.136935-05:00",
+  "actualizado": "2026-12-16T13:00:42.834780-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3830,
@@ -38022,11 +38022,11 @@
     },
     "SGC2026xjauqy": {
       "id": "SGC2026xjauqy",
-      "magnitud": 1.6,
-      "profundidad": 124.0,
-      "latitud": 5.259017348700881,
-      "longitud": -73.7426329113877,
-      "distancia_km": 71.03007201162501,
+      "magnitud": 1.7,
+      "profundidad": 138.0,
+      "latitud": 5.2415,
+      "longitud": -73.71816666666666,
+      "distancia_km": 70.82999708557652,
       "lugar": "Cucunubá - Cundinamarca, Colombia",
       "hora_local": "2026-11-27 11:41:50",
       "candidato_acelerografico": false,
