@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-16T06:10:32.925359-05:00",
+  "actualizado": "2026-12-16T06:20:29.618021-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3816,
+    "total_eventos": 3815,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3242,34 +3242,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-16T10:35:16.281759-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wolcst": {
-      "id": "SGC2026wolcst",
-      "magnitud": 1.2,
-      "profundidad": 12.0,
-      "latitud": 3.8038627243299725,
-      "longitud": -75.65348771658755,
-      "distancia_km": 202.296822865067,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-16 06:17:40",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-16 06:17:40",
-      "lat": 3.8038627243299725,
-      "lon": -75.65348771658755,
-      "distancia_bogota": 202.3,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-16T11:05:18.120735-05:00",
       "alerta_enviada": false
     },
     "SGC2026woqqsi": {
@@ -107264,11 +107236,11 @@
     },
     "SGC2026yqrkbb": {
       "id": "SGC2026yqrkbb",
-      "magnitud": 1.9,
-      "profundidad": 32.0,
-      "latitud": 6.5425,
-      "longitud": -74.34933333333333,
-      "distancia_km": 205.95104658169444,
+      "magnitud": 1.8,
+      "profundidad": 28.0,
+      "latitud": 6.555333333333333,
+      "longitud": -74.353,
+      "distancia_km": 207.42259548962923,
       "lugar": "Cimitarra - Santander, Colombia",
       "hora_local": "2026-12-15 19:28:52",
       "candidato_acelerografico": false,
