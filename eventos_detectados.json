@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-16T01:40:35.023941-05:00",
+  "actualizado": "2026-12-16T01:50:38.941541-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3832,
+    "total_eventos": 3833,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3186,34 +3186,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-16T08:35:15.344666-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wocdcr": {
-      "id": "SGC2026wocdcr",
-      "magnitud": 1.3,
-      "profundidad": 14.0,
-      "latitud": 3.830300853406479,
-      "longitud": -75.65463422402091,
-      "distancia_km": 200.95561921547636,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-16 01:46:33",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-16 01:46:33",
-      "lat": 3.830300853406479,
-      "lon": -75.65463422402091,
-      "distancia_bogota": 201.0,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-16T09:10:18.829724-05:00",
       "alerta_enviada": false
     },
     "SGC2026wopxwu": {
@@ -108660,6 +108632,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-16T01:10:15.447607-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yqxugc": {
+      "id": "SGC2026yqxugc",
+      "magnitud": 1.3,
+      "profundidad": 25.0,
+      "latitud": 4.802166478258852,
+      "longitud": -74.71020213656242,
+      "distancia_km": 71.43231196217964,
+      "lugar": "Beltrán - Cundinamarca, Colombia",
+      "hora_local": "2026-12-15 22:41:44",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-15 22:41:44",
+      "lat": 4.802166478258852,
+      "lon": -74.71020213656242,
+      "distancia_bogota": 71.4,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-16T01:50:22.413943-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yqxugp": {
+      "id": "SGC2026yqxugp",
+      "magnitud": 1.2,
+      "profundidad": 25.0,
+      "latitud": 4.802166478258852,
+      "longitud": -74.71020213656242,
+      "distancia_km": 71.43231196217964,
+      "lugar": "Beltrán - Cundinamarca, Colombia",
+      "hora_local": "2026-12-15 22:41:44",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-15 22:41:44",
+      "lat": 4.802166478258852,
+      "lon": -74.71020213656242,
+      "distancia_bogota": 71.4,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-16T01:50:22.413943-05:00",
       "alerta_enviada": false
     }
   }
