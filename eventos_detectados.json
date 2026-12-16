@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-16T16:30:35.520928-05:00",
+  "actualizado": "2026-12-16T16:40:32.138348-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3840,
+    "total_eventos": 3841,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2962,34 +2962,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-16T17:55:16.641386-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wpfoay": {
-      "id": "SGC2026wpfoay",
-      "magnitud": 2.2,
-      "profundidad": 15.0,
-      "latitud": 3.8239557024281177,
-      "longitud": -75.64183687713312,
-      "distancia_km": 200.06518772752113,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-16 16:34:13",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-16 16:34:13",
-      "lat": 3.8239557024281177,
-      "lon": -75.64183687713312,
-      "distancia_bogota": 200.1,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-16T19:25:16.819483-05:00",
       "alerta_enviada": false
     },
     "SGC2026wpfuww": {
@@ -108833,10 +108805,10 @@
     "SGC2026yrsqya": {
       "id": "SGC2026yrsqya",
       "magnitud": 0.6,
-      "profundidad": 11.0,
-      "latitud": 3.7863333333333333,
-      "longitud": -75.60683333333333,
-      "distancia_km": 198.83177848761764,
+      "profundidad": 7.0,
+      "latitud": 3.8020120552946173,
+      "longitud": -75.59199100048532,
+      "distancia_km": 196.52117556596036,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-16 09:11:30",
       "candidato_acelerografico": false,
@@ -108884,6 +108856,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-16T16:30:20.652850-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ygrdmc": {
+      "id": "SGC2026ygrdmc",
+      "magnitud": 1.4,
+      "profundidad": 91.0,
+      "latitud": 5.582333333333334,
+      "longitud": -74.405,
+      "distancia_km": 103.6650578538193,
+      "lugar": "Yacopí - Cundinamarca, Colombia",
+      "hora_local": "2026-12-10 08:36:29",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-10 08:36:29",
+      "lat": 5.582333333333334,
+      "lon": -74.405,
+      "distancia_bogota": 103.7,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-16T16:40:17.707208-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ygreng": {
+      "id": "SGC2026ygreng",
+      "magnitud": 2.2,
+      "profundidad": 141.0,
+      "latitud": 6.807833333333333,
+      "longitud": -73.06933333333333,
+      "distancia_km": 258.202425870976,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-12-10 08:37:42",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-10 08:37:42",
+      "lat": 6.807833333333333,
+      "lon": -73.06933333333333,
+      "distancia_bogota": 258.2,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-16T16:40:17.707208-05:00",
       "alerta_enviada": false
     }
   }
