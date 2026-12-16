@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T22:10:31.145430-05:00",
+  "actualizado": "2026-12-15T22:20:35.256374-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3824,
@@ -108412,11 +108412,11 @@
     },
     "SGC2026yqwkba": {
       "id": "SGC2026yqwkba",
-      "magnitud": 2.7,
+      "magnitud": 3.0,
       "profundidad": 112.0,
-      "latitud": 4.163421279770458,
-      "longitud": -76.31936191025676,
-      "distancia_km": 256.4666446828039,
+      "latitud": 4.151788502976795,
+      "longitud": -76.32676954241761,
+      "distancia_km": 257.57553301959655,
       "lugar": "Riofrío - Valle del Cauca, Colombia",
       "hora_local": "2026-12-15 21:59:44",
       "candidato_acelerografico": false,
