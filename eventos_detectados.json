@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-16T07:50:33.433186-05:00",
+  "actualizado": "2026-12-16T08:00:37.153482-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3811,
+    "total_eventos": 3812,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108072,6 +108072,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-16T07:40:16.377728-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yrjrpi": {
+      "id": "SGC2026yrjrpi",
+      "magnitud": 2.4,
+      "profundidad": 52.0,
+      "latitud": 6.609476981928825,
+      "longitud": -74.43644999651941,
+      "distancia_km": 214.9160060960409,
+      "lugar": "Puerto Berrío - Antioquia, Colombia",
+      "hora_local": "2026-12-16 04:40:45",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-16 04:40:45",
+      "lat": 6.609476981928825,
+      "lon": -74.43644999651941,
+      "distancia_bogota": 214.9,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-16T08:00:21.310959-05:00",
       "alerta_enviada": false
     }
   }
