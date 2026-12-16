@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-15T21:20:42.149805-05:00",
+  "actualizado": "2026-12-15T21:30:30.116242-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3823,
+    "total_eventos": 3822,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wntkcf": {
-      "id": "SGC2026wntkcf",
-      "magnitud": 1.8,
-      "profundidad": 136.0,
-      "latitud": 6.684561268506103,
-      "longitud": -73.05567643409086,
-      "distancia_km": 246.58646038691683,
-      "lugar": "Aratoca - Santander, Colombia",
-      "hora_local": "2026-11-15 21:23:07",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-15 21:23:07",
-      "lat": 6.684561268506103,
-      "lon": -73.05567643409086,
-      "distancia_bogota": 246.6,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-16T00:30:17.659826-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wnuaii": {
       "id": "SGC2026wnuaii",
@@ -108272,11 +108244,11 @@
     },
     "SGC2026yqrkbb": {
       "id": "SGC2026yqrkbb",
-      "magnitud": 2.0,
-      "profundidad": 18.0,
-      "latitud": 6.571333333333333,
-      "longitud": -74.35183333333333,
-      "distancia_km": 209.16258545834765,
+      "magnitud": 1.9,
+      "profundidad": 32.0,
+      "latitud": 6.5425,
+      "longitud": -74.34933333333333,
+      "distancia_km": 205.95104658169444,
       "lugar": "Cimitarra - Santander, Colombia",
       "hora_local": "2026-12-15 19:28:52",
       "candidato_acelerografico": false,
