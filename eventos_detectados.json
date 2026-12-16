@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T20:40:32.148021-05:00",
+  "actualizado": "2026-12-15T20:50:29.243750-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3824,
@@ -81757,10 +81757,10 @@
     "SGC2026ydxiuf": {
       "id": "SGC2026ydxiuf",
       "magnitud": 3.7,
-      "profundidad": 139.0,
-      "latitud": 7.506333333333333,
-      "longitud": -73.18666666666667,
-      "distancia_km": 325.87595460053154,
+      "profundidad": 142.0,
+      "latitud": 7.4935,
+      "longitud": -73.19033333333333,
+      "distancia_km": 324.39347249552924,
       "lugar": "El Playón - Santander, Colombia",
       "hora_local": "2026-12-08 20:30:15",
       "candidato_acelerografico": false,
