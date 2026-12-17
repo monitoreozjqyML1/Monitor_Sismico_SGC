@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-17T15:00:42.848426-05:00",
+  "actualizado": "2026-12-17T15:03:06.027410-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3814,
+    "total_eventos": 3815,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108156,6 +108156,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-17T14:50:18.875820-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yttnvq": {
+      "id": "SGC2026yttnvq",
+      "magnitud": 1.5,
+      "profundidad": 5.0,
+      "latitud": 6.798,
+      "longitud": -72.0875,
+      "distancia_km": 319.46365587991664,
+      "lugar": "Cubará - Boyacá, Colombia",
+      "hora_local": "2026-12-17 11:47:02",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-17 11:47:02",
+      "lat": 6.798,
+      "lon": -72.0875,
+      "distancia_bogota": 319.5,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-17T15:02:51.418287-05:00",
       "alerta_enviada": false
     }
   }
