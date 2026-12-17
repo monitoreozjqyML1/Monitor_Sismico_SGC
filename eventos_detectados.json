@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T08:40:31.621180-05:00",
+  "actualizado": "2026-12-17T08:50:41.734347-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3816,
@@ -108022,11 +108022,11 @@
       "id": "SGC2026yteuhc",
       "magnitud": 3.3,
       "profundidad": 43.0,
-      "latitud": 4.414054743415739,
-      "longitud": -76.78611678961923,
-      "distancia_km": 302.63469833477706,
-      "lugar": "Istmina - Chocó, Colombia",
-      "hora_local": "2026-12-17 04:21:56",
+      "latitud": 4.369638686567208,
+      "longitud": -76.7262215117325,
+      "distancia_km": 296.6366546134038,
+      "lugar": "El Litoral del San Juán (Docordó) - Chocó, Colombia",
+      "hora_local": "2026-12-17 04:21:57",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -108035,7 +108035,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-17 04:21:56",
+      "fecha_local": "2026-12-17 04:21:57",
       "lat": 4.414054743415739,
       "lon": -76.78611678961923,
       "distancia_bogota": 302.6,
