@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-17T04:30:35.521269-05:00",
+  "actualizado": "2026-12-17T04:40:30.445602-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3825,
+    "total_eventos": 3824,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3102,34 +3102,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-17T12:00:15.463717-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wqdhuu": {
-      "id": "SGC2026wqdhuu",
-      "magnitud": 0.4,
-      "profundidad": 15.0,
-      "latitud": 1.977516767724914,
-      "longitud": -76.25410622905662,
-      "distancia_km": 388.64127531816706,
-      "lugar": "Isnos - Huila, Colombia",
-      "hora_local": "2026-11-17 04:31:10",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-17 04:31:10",
-      "lat": 1.977516767724914,
-      "lon": -76.25410622905662,
-      "distancia_bogota": 388.6,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-17T12:10:21.917857-05:00",
       "alerta_enviada": false
     },
     "SGC2026wqduoj": {
