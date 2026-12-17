@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T08:00:33.629120-05:00",
+  "actualizado": "2026-12-17T08:10:33.842375-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3814,
@@ -107993,12 +107993,12 @@
     "SGC2026yteeup": {
       "id": "SGC2026yteeup",
       "magnitud": 2.3,
-      "profundidad": 3.0,
-      "latitud": 1.8921666666666668,
-      "longitud": -74.82083333333334,
-      "distancia_km": 324.27097794098887,
+      "profundidad": 18.0,
+      "latitud": 2.0113575729428423,
+      "longitud": -74.82963108564232,
+      "distancia_km": 311.73955377586776,
       "lugar": "San Vicente del Caguán - Caquetá, Colombia",
-      "hora_local": "2026-12-17 04:03:59",
+      "hora_local": "2026-12-17 04:03:58",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -108007,7 +108007,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-17 04:03:59",
+      "fecha_local": "2026-12-17 04:03:58",
       "lat": 1.8921666666666668,
       "lon": -74.82083333333334,
       "distancia_bogota": 324.3,
