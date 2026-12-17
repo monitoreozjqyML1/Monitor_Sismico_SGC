@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-17T10:20:32.548759-05:00",
+  "actualizado": "2026-12-17T10:30:33.424955-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3812,
+    "total_eventos": 3811,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3018,62 +3018,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-17T15:55:17.011164-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wqoyon": {
-      "id": "SGC2026wqoyon",
-      "magnitud": 1.6,
-      "profundidad": 17.0,
-      "latitud": 3.850922594086154,
-      "longitud": -75.65203626501761,
-      "distancia_km": 199.59331615166107,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-17 10:22:28",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-17 10:22:28",
-      "lat": 3.850922594086154,
-      "lon": -75.65203626501761,
-      "distancia_bogota": 199.6,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-17T16:45:16.369374-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wqpfgp": {
-      "id": "SGC2026wqpfgp",
-      "magnitud": 1.6,
-      "profundidad": 13.0,
-      "latitud": 3.8297720908249495,
-      "longitud": -75.65197054902387,
-      "distancia_km": 200.72650020176474,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-17 10:30:14",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-17 10:30:14",
-      "lat": 3.8297720908249495,
-      "lon": -75.65197054902387,
-      "distancia_bogota": 200.7,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-17T16:50:19.885053-05:00",
       "alerta_enviada": false
     },
     "SGC2026wqpqvg": {
@@ -108100,6 +108044,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-17T10:20:17.509018-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yszfsd": {
+      "id": "SGC2026yszfsd",
+      "magnitud": 1.9,
+      "profundidad": 110.0,
+      "latitud": 6.398833333333333,
+      "longitud": -73.62383333333334,
+      "distancia_km": 194.12439072575103,
+      "lugar": "Santa Helena del Opón - Santander, Colombia",
+      "hora_local": "2026-12-17 01:34:09",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-17 01:34:09",
+      "lat": 6.398833333333333,
+      "lon": -73.62383333333334,
+      "distancia_bogota": 194.1,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-17T10:30:16.545932-05:00",
       "alerta_enviada": false
     }
   }
