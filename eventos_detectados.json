@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T15:10:31.946249-05:00",
+  "actualizado": "2026-12-17T15:20:31.649923-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3817,
@@ -2962,34 +2962,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-17T15:55:17.011164-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wqyngd": {
-      "id": "SGC2026wqyngd",
-      "magnitud": 1.6,
-      "profundidad": 12.0,
-      "latitud": 4.086221942867059,
-      "longitud": -75.8897864496704,
-      "distancia_km": 213.15990688929324,
-      "lugar": "Sevilla - Valle del Cauca, Colombia",
-      "hora_local": "2026-11-17 15:11:02",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-17 15:11:02",
-      "lat": 4.086221942867059,
-      "lon": -75.8897864496704,
-      "distancia_bogota": 213.2,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-17T19:30:18.779370-05:00",
       "alerta_enviada": false
     },
     "SGC2026wrdviv": {
@@ -108188,13 +108160,13 @@
     },
     "SGC2026yililv": {
       "id": "SGC2026yililv",
-      "magnitud": 2.1,
-      "profundidad": 22.0,
-      "latitud": 6.031166666666667,
-      "longitud": -76.83433333333333,
-      "distancia_km": 339.2003522844132,
-      "lugar": "Medio Atrato (Beté) - Chocó, Colombia",
-      "hora_local": "2026-12-11 07:50:12",
+      "magnitud": 1.9,
+      "profundidad": 17.0,
+      "latitud": 5.618575904141367,
+      "longitud": -76.59134021224376,
+      "distancia_km": 296.67780642981717,
+      "lugar": "Atrato (Yuto) - Chocó, Colombia",
+      "hora_local": "2026-12-11 07:50:15",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -108203,7 +108175,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-11 07:50:12",
+      "fecha_local": "2026-12-11 07:50:15",
       "lat": 6.031166666666667,
       "lon": -76.83433333333333,
       "distancia_bogota": 339.2,
@@ -108240,6 +108212,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-17T15:10:17.000441-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yilxfe": {
+      "id": "SGC2026yilxfe",
+      "magnitud": 1.9,
+      "profundidad": 144.0,
+      "latitud": 6.941166666666667,
+      "longitud": -73.52783333333333,
+      "distancia_km": 255.18639763398272,
+      "lugar": "San Vicente de Chucurí - Santander, Colombia",
+      "hora_local": "2026-12-11 08:07:18",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-11 08:07:18",
+      "lat": 6.941166666666667,
+      "lon": -73.52783333333333,
+      "distancia_bogota": 255.2,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-17T15:20:15.753429-05:00",
       "alerta_enviada": false
     }
   }
