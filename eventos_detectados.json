@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-17T06:20:31.719690-05:00",
+  "actualizado": "2026-12-17T06:30:35.935973-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3821,
+    "total_eventos": 3819,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3074,62 +3074,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-17T12:45:16.664897-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wqhewz": {
-      "id": "SGC2026wqhewz",
-      "magnitud": 2.0,
-      "profundidad": 132.0,
-      "latitud": 6.676101067201621,
-      "longitud": -73.09418429098994,
-      "distancia_km": 243.82979237697407,
-      "lugar": "Curití - Santander, Colombia",
-      "hora_local": "2026-11-17 06:28:26",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-17 06:28:26",
-      "lat": 6.781666666666666,
-      "lon": -73.1,
-      "distancia_bogota": 254.1,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-17T12:50:18.951118-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wqhgnl": {
-      "id": "SGC2026wqhgnl",
-      "magnitud": 2.1,
-      "profundidad": 0.0,
-      "latitud": 8.154521245159856,
-      "longitud": -74.29443711297448,
-      "distancia_km": 383.68915319355375,
-      "lugar": "Montecristo - Bolívar, Colombia",
-      "hora_local": "2026-11-17 06:30:20",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-17 06:30:20",
-      "lat": 8.154521245159856,
-      "lon": -74.29443711297448,
-      "distancia_bogota": 383.7,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-17T13:00:22.294114-05:00",
       "alerta_enviada": false
     },
     "SGC2026wqjpsi": {
