@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-17T02:40:29.497166-05:00",
+  "actualizado": "2026-12-17T02:50:35.254086-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3821,
+    "total_eventos": 3820,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3018,34 +3018,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-17T09:40:15.558025-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wpzumr": {
-      "id": "SGC2026wpzumr",
-      "magnitud": 1.9,
-      "profundidad": 115.0,
-      "latitud": 7.609833333333333,
-      "longitud": -73.45766666666667,
-      "distancia_km": 329.413595051592,
-      "lugar": "La Esperanza - Norte de Santander, Colombia",
-      "hora_local": "2026-11-17 02:45:10",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-17 02:45:10",
-      "lat": 7.560192103519993,
-      "lon": -73.53164103976827,
-      "distancia_bogota": 322.4,
-      "tipo_magnitud": "MLr_vmm",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-17T11:25:21.751866-05:00",
       "alerta_enviada": false
     },
     "SGC2026wqasby": {
