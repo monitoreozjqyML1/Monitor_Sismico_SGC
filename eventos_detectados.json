@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-17T18:36:32.027643-05:00",
+  "actualizado": "2026-12-17T18:40:30.927208-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3847,
+    "total_eventos": 3848,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -107937,10 +107937,10 @@
     "SGC2026ytsrdt": {
       "id": "SGC2026ytsrdt",
       "magnitud": 0.8,
-      "profundidad": 8.0,
-      "latitud": 3.805449012074563,
-      "longitud": -75.63272931806992,
-      "distancia_km": 200.2159177519865,
+      "profundidad": 7.0,
+      "latitud": 3.79434499786243,
+      "longitud": -75.63109827482288,
+      "distancia_km": 200.6849314139954,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-17 11:20:42",
       "candidato_acelerografico": false,
@@ -109080,6 +109080,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-17T18:30:15.456429-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yubzbt": {
+      "id": "SGC2026yubzbt",
+      "magnitud": 2.4,
+      "profundidad": 122.0,
+      "latitud": 6.764333333333333,
+      "longitud": -73.126,
+      "distancia_km": 251.1686079126756,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-12-17 16:01:27",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-17 16:01:27",
+      "lat": 6.764333333333333,
+      "lon": -73.126,
+      "distancia_bogota": 251.2,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-17T18:40:15.984816-05:00",
       "alerta_enviada": false
     }
   }
