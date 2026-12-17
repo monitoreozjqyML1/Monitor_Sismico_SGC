@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-17T03:40:37.348519-05:00",
+  "actualizado": "2026-12-17T03:50:30.713731-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3825,
+    "total_eventos": 3824,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3048,34 +3048,6 @@
       "fecha_deteccion": "2026-11-17T11:30:14.482259-05:00",
       "alerta_enviada": false
     },
-    "SGC2026wqbrcw": {
-      "id": "SGC2026wqbrcw",
-      "magnitud": 1.9,
-      "profundidad": 119.0,
-      "latitud": 5.611173227999945,
-      "longitud": -73.71210833433751,
-      "distancia_km": 107.74176962148918,
-      "lugar": "Chiquinquirá - Boyacá, Colombia",
-      "hora_local": "2026-11-17 03:41:35",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-17 03:41:35",
-      "lat": 5.6135,
-      "lon": -73.70216666666667,
-      "distancia_bogota": 108.4,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-17T11:40:17.182595-05:00",
-      "alerta_enviada": false
-    },
     "SGC2026wqiinc": {
       "id": "SGC2026wqiinc",
       "magnitud": 2.1,
@@ -3102,34 +3074,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-17T11:40:17.182595-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wqbtlr": {
-      "id": "SGC2026wqbtlr",
-      "magnitud": 2.0,
-      "profundidad": 131.0,
-      "latitud": 6.717344548560971,
-      "longitud": -73.12093674802037,
-      "distancia_km": 246.66901578797572,
-      "lugar": "Jordán - Santander, Colombia",
-      "hora_local": "2026-11-17 03:44:18",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-17 03:44:18",
-      "lat": 6.717344548560971,
-      "lon": -73.12093674802037,
-      "distancia_bogota": 246.7,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-17T11:55:24.395602-05:00",
       "alerta_enviada": false
     },
     "SGC2026wqcjkc": {
@@ -108464,6 +108408,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-17T03:40:22.033007-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ytddlb": {
+      "id": "SGC2026ytddlb",
+      "magnitud": 2.3,
+      "profundidad": 133.0,
+      "latitud": 6.700424145952006,
+      "longitud": -73.15088534229977,
+      "distancia_km": 243.5643512350084,
+      "lugar": "Villanueva - Santander, Colombia",
+      "hora_local": "2026-12-17 03:32:13",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-17 03:32:13",
+      "lat": 6.700424145952006,
+      "lon": -73.15088534229977,
+      "distancia_bogota": 243.6,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-17T03:50:15.921957-05:00",
       "alerta_enviada": false
     }
   }
