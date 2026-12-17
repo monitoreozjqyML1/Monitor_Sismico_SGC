@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-17T05:20:30.919245-05:00",
+  "actualizado": "2026-12-17T05:30:29.231215-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3824,
+    "total_eventos": 3823,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2962,34 +2962,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-17T06:40:18.049196-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wqfdpw": {
-      "id": "SGC2026wqfdpw",
-      "magnitud": 2.3,
-      "profundidad": 131.0,
-      "latitud": 6.717344548560971,
-      "longitud": -73.11879718831673,
-      "distancia_km": 246.77009487473774,
-      "lugar": "Jordán - Santander, Colombia",
-      "hora_local": "2026-11-17 05:26:37",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-17 05:26:37",
-      "lat": 6.836666666666667,
-      "lon": -73.121,
-      "distancia_bogota": 258.7,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-17T08:20:18.589642-05:00",
       "alerta_enviada": false
     },
     "SGC2026wqnihe": {
@@ -107769,12 +107741,12 @@
     "SGC2026yspfht": {
       "id": "SGC2026yspfht",
       "magnitud": 2.1,
-      "profundidad": 142.0,
-      "latitud": 6.722632174376272,
-      "longitud": -73.0856349440835,
-      "distancia_km": 248.88841186840224,
+      "profundidad": 138.0,
+      "latitud": 6.726862275028513,
+      "longitud": -73.14126533102258,
+      "distancia_km": 246.67884159189106,
       "lugar": "Jordán - Santander, Colombia",
-      "hora_local": "2026-12-16 20:31:58",
+      "hora_local": "2026-12-16 20:31:59",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -107783,7 +107755,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-16 20:31:58",
+      "fecha_local": "2026-12-16 20:31:59",
       "lat": 6.722632174376272,
       "lon": -73.0856349440835,
       "distancia_bogota": 248.9,
