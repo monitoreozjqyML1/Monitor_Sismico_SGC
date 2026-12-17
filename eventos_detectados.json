@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T09:50:29.719364-05:00",
+  "actualizado": "2026-12-17T10:00:34.642539-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3813,
@@ -3018,34 +3018,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-17T15:55:17.011164-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wqodhv": {
-      "id": "SGC2026wqodhv",
-      "magnitud": 1.3,
-      "profundidad": 46.0,
-      "latitud": 4.771498248530104,
-      "longitud": -75.96922612517095,
-      "distancia_km": 210.33648269632195,
-      "lugar": "Ansermanuevo - Valle del Cauca, Colombia",
-      "hora_local": "2026-11-17 09:57:48",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-17 09:57:48",
-      "lat": 4.771498248530104,
-      "lon": -75.96922612517095,
-      "distancia_bogota": 210.3,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-17T16:25:16.964051-05:00",
       "alerta_enviada": false
     },
     "SGC2026wqoooj": {
@@ -108128,6 +108100,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-17T09:40:16.575319-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ysxfjr": {
+      "id": "SGC2026ysxfjr",
+      "magnitud": 1.9,
+      "profundidad": 142.0,
+      "latitud": 6.777,
+      "longitud": -72.90333333333334,
+      "distancia_km": 263.6172820207299,
+      "lugar": "Cepitá - Santander, Colombia",
+      "hora_local": "2026-12-17 00:33:26",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-17 00:33:26",
+      "lat": 6.777,
+      "lon": -72.90333333333334,
+      "distancia_bogota": 263.6,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-17T10:00:18.661498-05:00",
       "alerta_enviada": false
     }
   }
