@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-17T04:10:41.344208-05:00",
+  "actualizado": "2026-12-17T04:20:31.341769-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3824,
+    "total_eventos": 3825,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108436,6 +108436,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-17T04:00:16.169046-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yteeup": {
+      "id": "SGC2026yteeup",
+      "magnitud": 2.3,
+      "profundidad": 3.0,
+      "latitud": 1.8921666666666668,
+      "longitud": -74.82083333333334,
+      "distancia_km": 324.27097794098887,
+      "lugar": "San Vicente del Caguán - Caquetá, Colombia",
+      "hora_local": "2026-12-17 04:03:59",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-17 04:03:59",
+      "lat": 1.8921666666666668,
+      "lon": -74.82083333333334,
+      "distancia_bogota": 324.3,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-17T04:20:17.099636-05:00",
       "alerta_enviada": false
     }
   }
