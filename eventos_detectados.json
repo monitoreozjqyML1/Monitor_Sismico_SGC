@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-18T05:30:32.014410-05:00",
+  "actualizado": "2026-12-18T05:40:35.735009-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3813,
+    "total_eventos": 3814,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -107573,11 +107573,11 @@
     "SGC2026yujwja": {
       "id": "SGC2026yujwja",
       "magnitud": 2.9,
-      "profundidad": 134.0,
-      "latitud": 6.683503743343042,
-      "longitud": -73.1551589367489,
-      "distancia_km": 241.65861263619385,
-      "lugar": "Villanueva - Santander, Colombia",
+      "profundidad": 139.0,
+      "latitud": 6.697251570462826,
+      "longitud": -73.1369777964796,
+      "distancia_km": 243.89285732402078,
+      "lugar": "Jordán - Santander, Colombia",
       "hora_local": "2026-12-17 19:59:41",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -108128,6 +108128,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-18T05:30:17.982287-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yujquv": {
+      "id": "SGC2026yujquv",
+      "magnitud": 0.9,
+      "profundidad": 13.0,
+      "latitud": 4.406123304692787,
+      "longitud": -75.41733191521045,
+      "distancia_km": 152.9147664895808,
+      "lugar": "Cajamarca - Tolima, Colombia",
+      "hora_local": "2026-12-17 19:53:13",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-17 19:53:13",
+      "lat": 4.406123304692787,
+      "lon": -75.41733191521045,
+      "distancia_bogota": 152.9,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-18T05:40:20.892313-05:00",
       "alerta_enviada": false
     }
   }
