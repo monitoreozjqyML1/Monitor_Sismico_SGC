@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-18T12:20:33.330161-05:00",
+  "actualizado": "2026-12-18T12:30:54.201012-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3817,
+    "total_eventos": 3818,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108240,6 +108240,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-18T12:20:18.361659-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yvarua": {
+      "id": "SGC2026yvarua",
+      "magnitud": 1.5,
+      "profundidad": 4.0,
+      "latitud": 6.021333333333334,
+      "longitud": -72.39816666666667,
+      "distancia_km": 235.73306903521916,
+      "lugar": "Chita - Boyacá, Colombia",
+      "hora_local": "2026-12-18 04:28:26",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-18 04:28:26",
+      "lat": 6.021333333333334,
+      "lon": -72.39816666666667,
+      "distancia_bogota": 235.7,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-18T12:30:38.128701-05:00",
       "alerta_enviada": false
     }
   }
