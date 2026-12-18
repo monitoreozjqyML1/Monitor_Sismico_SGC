@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-18T16:10:32.748338-05:00",
+  "actualizado": "2026-12-18T16:20:34.650802-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3825,
+    "total_eventos": 3826,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108440,12 +108440,12 @@
     },
     "SGC2026yvpzvk": {
       "id": "SGC2026yvpzvk",
-      "magnitud": 2.3,
-      "profundidad": 144.0,
-      "latitud": 6.8175,
-      "longitud": -73.1635,
-      "distancia_km": 254.8881107592819,
-      "lugar": "Los Santos - Santander, Colombia",
+      "magnitud": 2.2,
+      "profundidad": 133.0,
+      "latitud": 6.723689699539332,
+      "longitud": -73.1294966767049,
+      "distancia_km": 246.90556631552306,
+      "lugar": "Jordán - Santander, Colombia",
       "hora_local": "2026-12-18 12:09:13",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -108464,6 +108464,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-18T16:10:18.110099-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yvqgib": {
+      "id": "SGC2026yvqgib",
+      "magnitud": 1.4,
+      "profundidad": 10.0,
+      "latitud": 3.8276570404988286,
+      "longitud": -75.6381214502148,
+      "distancia_km": 199.50354925397104,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-18 12:16:44",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-18 12:16:44",
+      "lat": 3.8276570404988286,
+      "lon": -75.6381214502148,
+      "distancia_bogota": 199.5,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-18T16:20:20.368573-05:00",
       "alerta_enviada": false
     }
   }
