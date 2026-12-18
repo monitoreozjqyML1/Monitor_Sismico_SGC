@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-18T09:00:34.116301-05:00",
+  "actualizado": "2026-12-18T09:10:34.619999-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3797,
+    "total_eventos": 3798,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -107013,11 +107013,11 @@
     "SGC2026yutqfy": {
       "id": "SGC2026yutqfy",
       "magnitud": 2.6,
-      "profundidad": 144.0,
-      "latitud": 6.855666666666667,
-      "longitud": -73.13016666666667,
-      "distancia_km": 260.24646115151796,
-      "lugar": "Los Santos - Santander, Colombia",
+      "profundidad": 132.0,
+      "latitud": 6.708884347256488,
+      "longitud": -73.12949273621392,
+      "distancia_km": 245.41511800358046,
+      "lugar": "Jordán - Santander, Colombia",
       "hora_local": "2026-12-18 00:54:19",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -107680,6 +107680,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-18T08:50:17.200941-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yvidpz": {
+      "id": "SGC2026yvidpz",
+      "magnitud": 1.9,
+      "profundidad": 13.0,
+      "latitud": 3.7918333333333334,
+      "longitud": -75.60933333333334,
+      "distancia_km": 198.753421291003,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-18 08:12:14",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-18 08:12:14",
+      "lat": 3.7918333333333334,
+      "lon": -75.60933333333334,
+      "distancia_bogota": 198.8,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-18T09:10:20.506602-05:00",
       "alerta_enviada": false
     }
   }
