@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-19T12:30:34.023510-05:00",
+  "actualizado": "2026-12-19T12:40:34.170580-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3803,
+    "total_eventos": 3804,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
-    "porcentaje_m4_o_mayores": 1.53,
+    "porcentaje_m4_o_mayores": 1.52,
     "eventos_mayor_igual_4": 58,
     "total_candidatos_acelerograficos": 58,
     "total_alertas": 8,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wukrqn": {
-      "id": "SGC2026wukrqn",
-      "magnitud": 2.7,
-      "profundidad": 4.0,
-      "latitud": 7.2935,
-      "longitud": -74.66516666666666,
-      "distancia_km": 294.5538183024347,
-      "lugar": "Segovia - Antioquia, Colombia",
-      "hora_local": "2026-11-19 12:31:40",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-19 12:31:40",
-      "lat": 7.258333333333334,
-      "lon": -74.65466666666667,
-      "distancia_bogota": 290.5,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-19T12:40:17.298661-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wumcim": {
       "id": "SGC2026wumcim",
@@ -107848,6 +107820,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-19T12:30:19.405398-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ywqqun": {
+      "id": "SGC2026ywqqun",
+      "magnitud": 2.1,
+      "profundidad": 134.0,
+      "latitud": 6.71417197307179,
+      "longitud": -73.18833165073184,
+      "distancia_km": 243.25843078390162,
+      "lugar": "Barichara - Santander, Colombia",
+      "hora_local": "2026-12-19 01:33:23",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-19 01:33:23",
+      "lat": 6.71417197307179,
+      "lon": -73.18833165073184,
+      "distancia_bogota": 243.3,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-19T12:40:19.967542-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ywyrzj": {
+      "id": "SGC2026ywyrzj",
+      "magnitud": 1.2,
+      "profundidad": 14.0,
+      "latitud": 3.5638045123152953,
+      "longitud": -74.02728869984996,
+      "distancia_km": 127.65908940813766,
+      "lugar": "Lejanías - Meta, Colombia",
+      "hora_local": "2026-12-19 05:36:08",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-19 05:36:08",
+      "lat": 3.5638045123152953,
+      "lon": -74.02728869984996,
+      "distancia_bogota": 127.7,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-19T12:40:19.967542-05:00",
       "alerta_enviada": false
     }
   }
