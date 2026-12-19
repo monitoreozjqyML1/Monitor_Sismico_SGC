@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T09:00:39.502686-05:00",
+  "actualizado": "2026-12-19T09:10:34.883024-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3802,
@@ -98977,12 +98977,12 @@
     "SGC2026yrmjhd": {
       "id": "SGC2026yrmjhd",
       "magnitud": 1.7,
-      "profundidad": 5.0,
-      "latitud": 3.8110010191806296,
-      "longitud": -75.62609135788794,
-      "distancia_km": 199.2687834855019,
+      "profundidad": 14.0,
+      "latitud": 3.821311889520467,
+      "longitud": -75.65087956127721,
+      "distancia_km": 201.08289044286025,
       "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-12-16 06:01:36",
+      "hora_local": "2026-12-16 06:01:35",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -98991,7 +98991,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-16 06:01:36",
+      "fecha_local": "2026-12-16 06:01:35",
       "lat": 3.8110010191806296,
       "lon": -75.62609135788794,
       "distancia_bogota": 199.3,
@@ -99005,10 +99005,10 @@
     "SGC2026yrmqtb": {
       "id": "SGC2026yrmqtb",
       "magnitud": 2.0,
-      "profundidad": 14.0,
-      "latitud": 3.816024263705166,
-      "longitud": -75.5965585910802,
-      "distancia_km": 196.159400726653,
+      "profundidad": 16.0,
+      "latitud": 3.8070352998191535,
+      "longitud": -75.60558213057459,
+      "distancia_km": 197.52988645529356,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-16 06:10:14",
       "candidato_acelerografico": false,
