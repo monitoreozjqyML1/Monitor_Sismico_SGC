@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-19T18:20:42.075683-05:00",
+  "actualizado": "2026-12-19T18:30:35.943437-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3814,
+    "total_eventos": 3816,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108156,6 +108156,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-19T18:20:22.357592-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yxhovu": {
+      "id": "SGC2026yxhovu",
+      "magnitud": 2.1,
+      "profundidad": 114.0,
+      "latitud": 6.726862275028513,
+      "longitud": -73.2995958490266,
+      "distancia_km": 239.8945115775197,
+      "lugar": "Zapatoca - Santander, Colombia",
+      "hora_local": "2026-12-19 10:04:02",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-19 10:04:02",
+      "lat": 6.726862275028513,
+      "lon": -73.2995958490266,
+      "distancia_bogota": 239.9,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-19T18:30:21.256982-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yxpnlw": {
+      "id": "SGC2026yxpnlw",
+      "magnitud": 1.9,
+      "profundidad": 95.0,
+      "latitud": 10.5145,
+      "longitud": -73.56233333333333,
+      "distancia_km": 647.75872871193,
+      "lugar": "Pueblo Bello - Cesar, Colombia",
+      "hora_local": "2026-12-19 14:03:48",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-19 14:03:48",
+      "lat": 10.5145,
+      "lon": -73.56233333333333,
+      "distancia_bogota": 647.8,
+      "tipo_magnitud": "MLr_4",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-19T18:30:21.256982-05:00",
       "alerta_enviada": false
     }
   }
