@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T14:00:36.246554-05:00",
+  "actualizado": "2026-12-19T14:10:36.537166-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3803,
@@ -102981,11 +102981,11 @@
     "SGC2026yujwja": {
       "id": "SGC2026yujwja",
       "magnitud": 2.9,
-      "profundidad": 139.0,
-      "latitud": 6.697251570462826,
-      "longitud": -73.1369777964796,
-      "distancia_km": 243.89285732402078,
-      "lugar": "Jordán - Santander, Colombia",
+      "profundidad": 138.0,
+      "latitud": 6.689848894321404,
+      "longitud": -73.13804543902864,
+      "distancia_km": 243.09776246991837,
+      "lugar": "Villanueva - Santander, Colombia",
       "hora_local": "2026-12-17 19:59:41",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -103009,11 +103009,11 @@
     "SGC2026yutqfy": {
       "id": "SGC2026yutqfy",
       "magnitud": 2.6,
-      "profundidad": 132.0,
-      "latitud": 6.708884347256488,
-      "longitud": -73.12949273621392,
-      "distancia_km": 245.41511800358046,
-      "lugar": "Jordán - Santander, Colombia",
+      "profundidad": 129.0,
+      "latitud": 6.683503743343042,
+      "longitud": -73.13804364675542,
+      "distancia_km": 242.45966886212315,
+      "lugar": "Villanueva - Santander, Colombia",
       "hora_local": "2026-12-18 00:54:19",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
