@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-19T16:30:38.875606-05:00",
+  "actualizado": "2026-12-19T16:40:55.396880-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3807,
+    "total_eventos": 3809,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -82960,13 +82960,13 @@
     },
     "SGC2026yjuwgu": {
       "id": "SGC2026yjuwgu",
-      "magnitud": 1.0,
-      "profundidad": 11.0,
-      "latitud": 4.4738049151286425,
-      "longitud": -75.43780162870844,
-      "distancia_km": 153.65201103620413,
+      "magnitud": 1.2,
+      "profundidad": 13.0,
+      "latitud": 4.375455074964039,
+      "longitud": -75.42575689882055,
+      "distancia_km": 154.61591191657857,
       "lugar": "Cajamarca - Tolima, Colombia",
-      "hora_local": "2026-12-12 01:42:15",
+      "hora_local": "2026-12-12 01:42:13",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -82975,7 +82975,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-12 01:42:15",
+      "fecha_local": "2026-12-12 01:42:13",
       "lat": 4.4738049151286425,
       "lon": -75.43780162870844,
       "distancia_bogota": 153.7,
@@ -102504,7 +102504,7 @@
     },
     "SGC2026yjhmhw": {
       "id": "SGC2026yjhmhw",
-      "magnitud": 2.1,
+      "magnitud": 2.0,
       "profundidad": 15.0,
       "latitud": 3.845634968270853,
       "longitud": -75.62326929100233,
@@ -107960,6 +107960,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-19T16:20:23.283857-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yxmmyb": {
+      "id": "SGC2026yxmmyb",
+      "magnitud": 2.1,
+      "profundidad": 0.0,
+      "latitud": 9.5225,
+      "longitud": -73.15933333333334,
+      "distancia_km": 544.4054352030338,
+      "lugar": "La Jagua de Ibirico - Cesar, Colombia",
+      "hora_local": "2026-12-19 12:32:41",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-19 12:32:41",
+      "lat": 9.5225,
+      "lon": -73.15933333333334,
+      "distancia_bogota": 544.4,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-19T16:40:39.887550-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yxumaf": {
+      "id": "SGC2026yxumaf",
+      "magnitud": 3.3,
+      "profundidad": 53.0,
+      "latitud": 4.549417964287451,
+      "longitud": -76.70581760582711,
+      "distancia_km": 292.4524561154968,
+      "lugar": "Medio San Juan (Andagoya) - Chocó, Colombia",
+      "hora_local": "2026-12-19 16:33:00",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-19 16:33:00",
+      "lat": 4.549417964287451,
+      "lon": -76.70581760582711,
+      "distancia_bogota": 292.5,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-19T16:40:39.887550-05:00",
       "alerta_enviada": false
     }
   }
