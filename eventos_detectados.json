@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T17:40:45.488745-05:00",
+  "actualizado": "2026-12-19T17:50:30.627578-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3806,
@@ -77360,13 +77360,13 @@
     },
     "SGC2026ygyuym": {
       "id": "SGC2026ygyuym",
-      "magnitud": 2.1,
-      "profundidad": 60.0,
+      "magnitud": 2.5,
+      "profundidad": 70.0,
       "latitud": 4.364351060751907,
-      "longitud": -76.6036597803858,
-      "distancia_km": 283.248657098831,
-      "lugar": "Sipí - Chocó, Colombia",
-      "hora_local": "2026-12-10 12:28:07",
+      "longitud": -76.74004708677145,
+      "distancia_km": 298.23310773421707,
+      "lugar": "El Litoral del San Juán (Docordó) - Chocó, Colombia",
+      "hora_local": "2026-12-10 12:28:05",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -77375,7 +77375,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-10 12:28:07",
+      "fecha_local": "2026-12-10 12:28:05",
       "lat": 4.404537016948196,
       "lon": -76.6613950669519,
       "distancia_bogota": 289.0,
