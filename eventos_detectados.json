@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-19T08:10:33.023075-05:00",
+  "actualizado": "2026-12-19T08:20:34.639523-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3803,
+    "total_eventos": 3802,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wucdpd": {
-      "id": "SGC2026wucdpd",
-      "magnitud": 1.5,
-      "profundidad": 9.0,
-      "latitud": 2.9144840621962986,
-      "longitud": -76.00532058040831,
-      "distancia_km": 293.0988478189241,
-      "lugar": "Páez (Belalcázar) - Cauca, Colombia",
-      "hora_local": "2026-11-19 08:13:56",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-19 08:13:56",
-      "lat": 2.9144840621962986,
-      "lon": -76.00532058040831,
-      "distancia_bogota": 293.1,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-19T12:05:17.939557-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wujuqs": {
       "id": "SGC2026wujuqs",
@@ -105305,12 +105277,12 @@
     "SGC2026yveadv": {
       "id": "SGC2026yveadv",
       "magnitud": 1.7,
-      "profundidad": 120.0,
-      "latitud": 5.741248823056357,
-      "longitud": -73.44425315435824,
-      "distancia_km": 134.00363293945708,
+      "profundidad": 130.0,
+      "latitud": 5.768166666666667,
+      "longitud": -73.46183333333333,
+      "distancia_km": 135.5898995415932,
       "lugar": "Arcabuco - Boyacá, Colombia",
-      "hora_local": "2026-12-18 06:07:31",
+      "hora_local": "2026-12-18 06:07:32",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -105319,7 +105291,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-18 06:07:31",
+      "fecha_local": "2026-12-18 06:07:32",
       "lat": 5.741248823056357,
       "lon": -73.44425315435824,
       "distancia_bogota": 134.0,
