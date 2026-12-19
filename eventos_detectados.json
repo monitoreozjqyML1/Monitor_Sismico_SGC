@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-19T06:00:34.428708-05:00",
+  "actualizado": "2026-12-19T06:10:30.588281-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3811,
+    "total_eventos": 3810,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -4250,34 +4250,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-19T20:40:18.833277-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wtxypu": {
-      "id": "SGC2026wtxypu",
-      "magnitud": 1.7,
-      "profundidad": 132.0,
-      "latitud": 6.697251570462826,
-      "longitud": -73.0813515383556,
-      "distancia_km": 246.56658538056607,
-      "lugar": "Aratoca - Santander, Colombia",
-      "hora_local": "2026-11-19 06:07:31",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-19 06:07:31",
-      "lat": 6.697251570462826,
-      "lon": -73.0813515383556,
-      "distancia_bogota": 246.6,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-19T22:10:17.301708-05:00",
       "alerta_enviada": false
     },
     "SGC2026wtylgo": {
