@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-19T04:10:36.928854-05:00",
+  "actualizado": "2026-12-19T04:20:53.129920-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3819,
+    "total_eventos": 3818,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3186,34 +3186,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-19T13:25:14.426711-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wtuinv": {
-      "id": "SGC2026wtuinv",
-      "magnitud": 2.2,
-      "profundidad": 138.0,
-      "latitud": 6.720517124050152,
-      "longitud": -73.02786608268907,
-      "distancia_km": 251.54773511191277,
-      "lugar": "Aratoca - Santander, Colombia",
-      "hora_local": "2026-11-19 04:18:20",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-19 04:18:20",
-      "lat": 6.809166666666666,
-      "lon": -73.0425,
-      "distancia_bogota": 259.6,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-19T13:35:14.544801-05:00",
       "alerta_enviada": false
     },
     "SGC2026wtvwzz": {
@@ -101525,12 +101497,12 @@
     "SGC2026ysriot": {
       "id": "SGC2026ysriot",
       "magnitud": 0.9,
-      "profundidad": 2.0,
+      "profundidad": 0.0,
       "latitud": 4.499714281623619,
       "longitud": -75.37660917793787,
       "distancia_km": 146.4827023042586,
       "lugar": "Ibagué - Tolima, Colombia",
-      "hora_local": "2026-12-16 21:36:06",
+      "hora_local": "2026-12-16 21:36:07",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -101539,7 +101511,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-16 21:36:06",
+      "fecha_local": "2026-12-16 21:36:07",
       "lat": 4.507645720346571,
       "lon": -75.39315394672978,
       "distancia_bogota": 148.2,
@@ -101692,11 +101664,11 @@
     },
     "SGC2026ystiyo": {
       "id": "SGC2026ystiyo",
-      "magnitud": 2.0,
+      "magnitud": 2.1,
       "profundidad": 22.0,
-      "latitud": 6.010917739636722,
-      "longitud": -72.38577345970877,
-      "distancia_km": 236.10363077640645,
+      "latitud": 6.008802689310601,
+      "longitud": -72.38577584677458,
+      "distancia_km": 235.95978084049415,
       "lugar": "Chita - Boyacá, Colombia",
       "hora_local": "2026-12-16 22:36:51",
       "candidato_acelerografico": false,
