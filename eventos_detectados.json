@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-19T16:20:38.040786-05:00",
+  "actualizado": "2026-12-19T16:30:38.875606-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3808,
+    "total_eventos": 3807,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wusnkv": {
-      "id": "SGC2026wusnkv",
-      "magnitud": 1.4,
-      "profundidad": 12.0,
-      "latitud": 3.8281858030803586,
-      "longitud": -75.58009082599946,
-      "distancia_km": 193.89878678514276,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-19 16:28:08",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-19 16:28:08",
-      "lat": 3.8281858030803586,
-      "lon": -75.58009082599946,
-      "distancia_bogota": 193.9,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-19T18:00:19.028069-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wuszgw": {
       "id": "SGC2026wuszgw",
@@ -85956,13 +85928,13 @@
     },
     "SGC2026ylenid": {
       "id": "SGC2026ylenid",
-      "magnitud": 0.7,
-      "profundidad": -2.0,
-      "latitud": 3.8633485147521123,
-      "longitud": -75.57673648723497,
-      "distancia_km": 191.62179486608025,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-12-12 19:38:03",
+      "magnitud": 0.9,
+      "profundidad": 2.0,
+      "latitud": 3.95826139813677,
+      "longitud": -75.64758300175102,
+      "distancia_km": 193.70097812053285,
+      "lugar": "Roncesvalles - Tolima, Colombia",
+      "hora_local": "2026-12-12 19:38:01",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -85971,7 +85943,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-12 19:38:03",
+      "fecha_local": "2026-12-12 19:38:01",
       "lat": 3.8633485147521123,
       "lon": -75.57673648723497,
       "distancia_bogota": 191.6,
