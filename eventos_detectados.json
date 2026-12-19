@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-18T20:30:57.398973-05:00",
+  "actualizado": "2026-12-18T20:40:32.377170-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3848,
+    "total_eventos": 3847,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,62 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wtexkj": {
-      "id": "SGC2026wtexkj",
-      "magnitud": 0.7,
-      "profundidad": 7.0,
-      "latitud": 3.818139314031286,
-      "longitud": -75.62957377096816,
-      "distancia_km": 199.20535338227705,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-18 20:32:50",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-18 20:32:50",
-      "lat": 3.818139314031286,
-      "lon": -75.62957377096816,
-      "distancia_bogota": 199.2,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-19T03:10:15.829694-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wtfdmb": {
-      "id": "SGC2026wtfdmb",
-      "magnitud": 1.2,
-      "profundidad": 9.0,
-      "latitud": 3.821311889520467,
-      "longitud": -75.6349075096002,
-      "distancia_km": 199.54288695080885,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-18 20:39:53",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-18 20:39:53",
-      "lat": 3.821311889520467,
-      "lon": -75.6349075096002,
-      "distancia_bogota": 199.5,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-19T03:15:15.286837-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wtfonr": {
       "id": "SGC2026wtfonr",
@@ -108469,10 +108413,10 @@
     "SGC2026yvtdya": {
       "id": "SGC2026yvtdya",
       "magnitud": 1.4,
-      "profundidad": 14.0,
-      "latitud": 3.8340021914771905,
-      "longitud": -75.64452992848277,
-      "distancia_km": 199.77641258595332,
+      "profundidad": 16.0,
+      "latitud": 3.8382322921294314,
+      "longitud": -75.64880231817803,
+      "distancia_km": 199.9609016349804,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-18 13:44:29",
       "candidato_acelerografico": false,
@@ -109108,6 +109052,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-18T20:30:42.689285-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ywchsg": {
+      "id": "SGC2026ywchsg",
+      "magnitud": 1.9,
+      "profundidad": 15.0,
+      "latitud": 3.825541990172708,
+      "longitud": -75.58700411894553,
+      "distancia_km": 194.70898811271965,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-18 18:20:26",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-18 18:20:26",
+      "lat": 3.825541990172708,
+      "lon": -75.58700411894553,
+      "distancia_bogota": 194.7,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-18T20:40:17.921165-05:00",
       "alerta_enviada": false
     }
   }
