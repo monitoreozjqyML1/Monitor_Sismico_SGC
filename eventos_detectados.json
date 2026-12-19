@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-19T11:40:35.644825-05:00",
+  "actualizado": "2026-12-19T11:50:36.151347-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3798,
+    "total_eventos": 3799,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -107708,6 +107708,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-19T11:40:21.086340-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ywoyoz": {
+      "id": "SGC2026ywoyoz",
+      "magnitud": 2.0,
+      "profundidad": 9.0,
+      "latitud": 2.969475370675432,
+      "longitud": -76.02249065616746,
+      "distancia_km": 290.37786573833625,
+      "lugar": "Planadas - Tolima, Colombia",
+      "hora_local": "2026-12-19 00:42:02",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-19 00:42:02",
+      "lat": 2.969475370675432,
+      "lon": -76.02249065616746,
+      "distancia_bogota": 290.4,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-19T11:50:21.338414-05:00",
       "alerta_enviada": false
     }
   }
