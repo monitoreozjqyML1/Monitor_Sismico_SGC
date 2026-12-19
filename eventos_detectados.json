@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T09:30:37.373118-05:00",
+  "actualizado": "2026-12-19T09:40:34.140062-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3801,
@@ -97380,11 +97380,11 @@
     },
     "SGC2026yrodde": {
       "id": "SGC2026yrodde",
-      "magnitud": 3.2,
+      "magnitud": 3.1,
       "profundidad": 14.0,
-      "latitud": 3.813909213379045,
-      "longitud": -75.64127355866191,
-      "distancia_km": 200.56505601843395,
+      "latitud": 3.814966738542106,
+      "longitud": -75.64234160460087,
+      "distancia_km": 200.60928060161189,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-16 06:54:46",
       "candidato_acelerografico": false,
