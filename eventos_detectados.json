@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T22:40:35.470346-05:00",
+  "actualizado": "2026-12-18T22:50:35.017507-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3839,
@@ -102337,10 +102337,10 @@
     "SGC2026ysnvqj": {
       "id": "SGC2026ysnvqj",
       "magnitud": 2.0,
-      "profundidad": 139.0,
-      "latitud": 6.684561268506103,
-      "longitud": -73.09846475162642,
-      "distancia_km": 244.4637597818698,
+      "profundidad": 136.0,
+      "latitud": 6.661295714918777,
+      "longitud": -73.11343527370572,
+      "distancia_km": 241.4128373053101,
       "lugar": "Curití - Santander, Colombia",
       "hora_local": "2026-12-16 19:50:36",
       "candidato_acelerografico": false,
