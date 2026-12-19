@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-19T10:50:35.428594-05:00",
+  "actualizado": "2026-12-19T11:00:37.842439-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3797,
+    "total_eventos": 3798,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -21643,10 +21643,10 @@
     "SGC2026xggfbm": {
       "id": "SGC2026xggfbm",
       "magnitud": 0.7,
-      "profundidad": 12.0,
-      "latitud": 3.656866726664597,
-      "longitud": -75.50932239167476,
-      "distancia_km": 197.8441986382084,
+      "profundidad": 10.0,
+      "latitud": 3.7816666666666667,
+      "longitud": -75.64633333333333,
+      "distancia_km": 202.85771048985652,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-11-25 23:10:26",
       "candidato_acelerografico": false,
@@ -107680,6 +107680,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-19T10:40:39.247510-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ywnxpb": {
+      "id": "SGC2026ywnxpb",
+      "magnitud": 1.7,
+      "profundidad": 18.0,
+      "latitud": 7.406850954876257,
+      "longitud": -75.88312436157989,
+      "distancia_km": 360.4887293757207,
+      "lugar": "Puerto Libertador - Córdoba, Colombia",
+      "hora_local": "2026-12-19 00:10:42",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-19 00:10:42",
+      "lat": 7.406850954876257,
+      "lon": -75.88312436157989,
+      "distancia_bogota": 360.5,
+      "tipo_magnitud": "MLr_4",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-19T11:00:22.326700-05:00",
       "alerta_enviada": false
     }
   }
