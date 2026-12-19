@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T10:00:36.984448-05:00",
+  "actualizado": "2026-12-19T10:10:37.438956-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3798,
@@ -101078,9 +101078,9 @@
       "id": "SGC2026ytcmvf",
       "magnitud": 1.9,
       "profundidad": 16.0,
-      "latitud": 3.8371747669663705,
-      "longitud": -75.63069704460185,
-      "distancia_km": 198.2656992907098,
+      "latitud": 3.841404867618612,
+      "longitud": -75.62325627946841,
+      "distancia_km": 197.3155917936349,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-17 03:12:55",
       "candidato_acelerografico": false,
@@ -101133,11 +101133,11 @@
     "SGC2026ytddlb": {
       "id": "SGC2026ytddlb",
       "magnitud": 2.3,
-      "profundidad": 133.0,
-      "latitud": 6.696194045299766,
-      "longitud": -73.13590776621176,
-      "distancia_km": 243.8366843337066,
-      "lugar": "Jordán - Santander, Colombia",
+      "profundidad": 135.0,
+      "latitud": 6.687733843995284,
+      "longitud": -73.1187899735345,
+      "distancia_km": 243.79907397743958,
+      "lugar": "Villanueva - Santander, Colombia",
       "hora_local": "2026-12-17 03:32:13",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
