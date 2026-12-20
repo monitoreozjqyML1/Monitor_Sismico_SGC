@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T23:30:50.534355-05:00",
+  "actualizado": "2026-12-19T23:40:36.853586-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3811,
@@ -2962,34 +2962,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-20T04:55:24.706504-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wvgrcv": {
-      "id": "SGC2026wvgrcv",
-      "magnitud": 1.8,
-      "profundidad": 16.0,
-      "latitud": 3.900626276749986,
-      "longitud": -75.5712595105202,
-      "distancia_km": 189.07967941182906,
-      "lugar": "San Antonio - Tolima, Colombia",
-      "hora_local": "2026-11-19 23:34:48",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-19 23:34:48",
-      "lat": 3.900626276749986,
-      "lon": -75.5712595105202,
-      "distancia_bogota": 189.1,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-20T05:05:16.205353-05:00",
       "alerta_enviada": false
     },
     "SGC2026wvklmu": {
@@ -105277,10 +105249,10 @@
     "SGC2026ywicst": {
       "id": "SGC2026ywicst",
       "magnitud": 2.8,
-      "profundidad": 33.0,
-      "latitud": 1.975401717398794,
-      "longitud": -75.86927151084141,
-      "distancia_km": 363.75734961632844,
+      "profundidad": 30.0,
+      "latitud": 1.9865057316109263,
+      "longitud": -75.87832688176312,
+      "distancia_km": 363.2786539358715,
       "lugar": "Timaná - Huila, Colombia",
       "hora_local": "2026-12-18 21:15:40",
       "candidato_acelerografico": false,
@@ -108072,6 +108044,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-19T21:00:19.243897-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026ywjpaf": {
+      "id": "SGC2026ywjpaf",
+      "magnitud": 1.6,
+      "profundidad": 101.0,
+      "latitud": 5.927373251754961,
+      "longitud": -73.75202693911098,
+      "distancia_km": 139.81966415800392,
+      "lugar": "Guavatá - Santander, Colombia",
+      "hora_local": "2026-12-18 22:00:06",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-18 22:00:06",
+      "lat": 5.927373251754961,
+      "lon": -73.75202693911098,
+      "distancia_bogota": 139.8,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-19T23:40:21.742889-05:00",
       "alerta_enviada": false
     }
   }
