@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T06:13:38.431473-05:00",
+  "actualizado": "2026-12-20T06:20:44.725442-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3829,
@@ -107853,10 +107853,10 @@
     "SGC2026yybjmv": {
       "id": "SGC2026yybjmv",
       "magnitud": 2.7,
-      "profundidad": 23.0,
-      "latitud": 6.5914990541568,
-      "longitud": -76.63209316286947,
-      "distancia_km": 352.08046859228324,
+      "profundidad": 24.0,
+      "latitud": 6.59255657931986,
+      "longitud": -76.63530943417322,
+      "distancia_km": 352.4364218430311,
       "lugar": "Vigia del Fuerte - Antioquia, Colombia",
       "hora_local": "2026-12-19 20:01:15",
       "candidato_acelerografico": false,
