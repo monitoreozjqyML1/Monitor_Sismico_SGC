@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T00:50:51.939676-05:00",
+  "actualizado": "2026-12-20T01:00:37.928727-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3813,
@@ -108021,10 +108021,10 @@
     "SGC2026ywjpaf": {
       "id": "SGC2026ywjpaf",
       "magnitud": 1.6,
-      "profundidad": 101.0,
-      "latitud": 5.927373251754961,
-      "longitud": -73.75202693911098,
-      "distancia_km": 139.81966415800392,
+      "profundidad": 120.0,
+      "latitud": 5.969833333333334,
+      "longitud": -73.72366666666667,
+      "distancia_km": 145.19394332255612,
       "lugar": "Guavatá - Santander, Colombia",
       "hora_local": "2026-12-18 22:00:06",
       "candidato_acelerografico": false,
