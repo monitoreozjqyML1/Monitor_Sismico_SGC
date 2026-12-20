@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T12:00:36.768336-05:00",
+  "actualizado": "2026-12-20T12:10:37.493490-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3828,
@@ -107769,10 +107769,10 @@
     "SGC2026yyrlwj": {
       "id": "SGC2026yyrlwj",
       "magnitud": 2.2,
-      "profundidad": 140.0,
-      "latitud": 5.248442097070278,
-      "longitud": -73.71914830456488,
-      "distancia_km": 71.4144455290824,
+      "profundidad": 138.0,
+      "latitud": 5.249499622233339,
+      "longitud": -73.72235025709719,
+      "distancia_km": 71.3195558171916,
       "lugar": "Lenguazaque - Cundinamarca, Colombia",
       "hora_local": "2026-12-20 04:06:54",
       "candidato_acelerografico": false,
