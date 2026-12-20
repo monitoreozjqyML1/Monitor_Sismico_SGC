@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-20T01:00:37.928727-05:00",
+  "actualizado": "2026-12-20T01:10:34.186105-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3813,
+    "total_eventos": 3814,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108128,6 +108128,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-20T00:50:36.569129-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yylcdx": {
+      "id": "SGC2026yylcdx",
+      "magnitud": 2.7,
+      "profundidad": 29.0,
+      "latitud": 8.394579457174533,
+      "longitud": -75.43038296793907,
+      "distancia_km": 436.204678347874,
+      "lugar": "Planeta Rica - Córdoba, Colombia",
+      "hora_local": "2026-12-20 00:54:27",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-20 00:54:27",
+      "lat": 8.394579457174533,
+      "lon": -75.43038296793907,
+      "distancia_bogota": 436.2,
+      "tipo_magnitud": "MLr_4",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-20T01:10:19.504909-05:00",
       "alerta_enviada": false
     }
   }
