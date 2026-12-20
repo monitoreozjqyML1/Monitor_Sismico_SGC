@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-20T02:20:34.942364-05:00",
+  "actualizado": "2026-12-20T02:30:36.334806-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3814,
+    "total_eventos": 3813,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2962,34 +2962,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-20T10:50:15.372593-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wvmisx": {
-      "id": "SGC2026wvmisx",
-      "magnitud": 2.1,
-      "profundidad": 18.0,
-      "latitud": 7.339169344440402,
-      "longitud": -72.33697134805168,
-      "distancia_km": 349.58796625126456,
-      "lugar": "Toledo - Norte de Santander, Colombia",
-      "hora_local": "2026-11-20 02:26:07",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-20 02:26:07",
-      "lat": 7.339169344440402,
-      "lon": -72.33697134805168,
-      "distancia_bogota": 349.6,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-20T11:10:14.993468-05:00",
       "alerta_enviada": false
     },
     "SGC2026wvvxvc": {
@@ -108132,11 +108104,11 @@
     },
     "SGC2026yycofb": {
       "id": "SGC2026yycofb",
-      "magnitud": 1.4,
-      "profundidad": 36.0,
-      "latitud": 6.015166666666667,
-      "longitud": -74.2105,
-      "distancia_km": 145.82387226307085,
+      "magnitud": 1.2,
+      "profundidad": 52.0,
+      "latitud": 5.991833333333333,
+      "longitud": -74.21016666666667,
+      "distancia_km": 143.24003458680593,
       "lugar": "Bolivar - Santander, Colombia",
       "hora_local": "2026-12-19 20:36:55",
       "candidato_acelerografico": false,
