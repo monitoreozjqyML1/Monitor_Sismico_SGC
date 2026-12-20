@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T16:50:42.856769-05:00",
+  "actualizado": "2026-12-20T17:00:34.634136-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3831,
@@ -108076,13 +108076,13 @@
     },
     "SGC2026yzippi": {
       "id": "SGC2026yzippi",
-      "magnitud": 2.2,
-      "profundidad": 67.0,
-      "latitud": 4.0065,
-      "longitud": -76.94783333333334,
-      "distancia_km": 328.32227915810296,
-      "lugar": "Buenaventura - Valle del Cauca, Colombia",
-      "hora_local": "2026-12-20 12:44:02",
+      "magnitud": 2.1,
+      "profundidad": 42.0,
+      "latitud": 4.078819266725637,
+      "longitud": -76.83027307725608,
+      "distancia_km": 313.76701137487237,
+      "lugar": "El Litoral del San Juán (Docordó) - Chocó, Colombia",
+      "hora_local": "2026-12-20 12:44:01",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -108091,7 +108091,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-20 12:44:02",
+      "fecha_local": "2026-12-20 12:44:01",
       "lat": 4.0065,
       "lon": -76.94783333333334,
       "distancia_bogota": 328.3,
@@ -108106,10 +108106,10 @@
       "id": "SGC2026yzjcfh",
       "magnitud": 3.1,
       "profundidad": 43.0,
-      "latitud": 4.524037360374005,
-      "longitud": -76.6737146537789,
-      "distancia_km": 289.09558948992236,
-      "lugar": "Medio San Juan (Andagoya) - Chocó, Colombia",
+      "latitud": 4.553648064939692,
+      "longitud": -76.67386537442455,
+      "distancia_km": 288.8881785321799,
+      "lugar": "Sipí - Chocó, Colombia",
       "hora_local": "2026-12-20 12:58:43",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
