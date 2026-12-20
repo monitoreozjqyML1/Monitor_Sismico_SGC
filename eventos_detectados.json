@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T22:30:33.826960-05:00",
+  "actualizado": "2026-12-19T22:40:33.630740-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3813,
@@ -105472,12 +105472,12 @@
     },
     "SGC2026ywfgrj": {
       "id": "SGC2026ywfgrj",
-      "magnitud": 2.3,
-      "profundidad": 132.0,
-      "latitud": 6.717344548560971,
-      "longitud": -73.11879718831673,
-      "distancia_km": 246.77009487473774,
-      "lugar": "Jordán - Santander, Colombia",
+      "magnitud": 2.4,
+      "profundidad": 137.0,
+      "latitud": 6.742725152474417,
+      "longitud": -73.11452405527416,
+      "distancia_km": 249.52374962042748,
+      "lugar": "Los Santos - Santander, Colombia",
       "hora_local": "2026-12-18 19:49:45",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
