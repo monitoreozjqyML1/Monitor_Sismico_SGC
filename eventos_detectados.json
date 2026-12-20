@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-20T14:00:38.185279-05:00",
+  "actualizado": "2026-12-20T14:20:54.335228-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3836,
+    "total_eventos": 3834,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3018,62 +3018,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-20T19:40:17.433390-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wwjjya": {
-      "id": "SGC2026wwjjya",
-      "magnitud": 2.1,
-      "profundidad": 139.0,
-      "latitud": 6.726862275028513,
-      "longitud": -73.14982373740118,
-      "distancia_km": 246.28504786215527,
-      "lugar": "Villanueva - Santander, Colombia",
-      "hora_local": "2026-11-20 14:01:29",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-20 14:01:29",
-      "lat": 6.726862275028513,
-      "lon": -73.14982373740118,
-      "distancia_bogota": 246.3,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T00:00:15.999679-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wwjvaj": {
-      "id": "SGC2026wwjvaj",
-      "magnitud": 1.7,
-      "profundidad": 0.0,
-      "latitud": 6.906166666666667,
-      "longitud": -76.06633333333333,
-      "distancia_km": 329.00338259549125,
-      "lugar": "Cañasgordas - Antioquia, Colombia",
-      "hora_local": "2026-11-20 14:14:21",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-20 14:14:21",
-      "lat": 6.965862961880131,
-      "lon": -76.16182631472972,
-      "distancia_bogota": 341.0,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T00:10:17.054172-05:00",
       "alerta_enviada": false
     },
     "SGC2026wwkdvy": {
