@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T23:00:36.062898-05:00",
+  "actualizado": "2026-12-19T23:10:33.023949-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3812,
@@ -105724,13 +105724,13 @@
     },
     "SGC2026ywjmwr": {
       "id": "SGC2026ywjmwr",
-      "magnitud": 1.1,
-      "profundidad": 35.0,
-      "latitud": 5.367666666666667,
-      "longitud": -74.78733333333334,
-      "distancia_km": 107.7396221496124,
-      "lugar": "La Dorada - Caldas, Colombia",
-      "hora_local": "2026-12-18 21:57:38",
+      "magnitud": 1.2,
+      "profundidad": 18.0,
+      "latitud": 5.249499622233339,
+      "longitud": -74.70604223147448,
+      "distancia_km": 92.28728896520815,
+      "lugar": "Guaduas - Cundinamarca, Colombia",
+      "hora_local": "2026-12-18 21:57:37",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -105739,7 +105739,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-18 21:57:38",
+      "fecha_local": "2026-12-18 21:57:37",
       "lat": 5.367666666666667,
       "lon": -74.78733333333334,
       "distancia_bogota": 107.7,
