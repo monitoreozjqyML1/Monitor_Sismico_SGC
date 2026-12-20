@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-20T11:00:34.466864-05:00",
+  "actualizado": "2026-12-20T11:10:35.421112-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3829,
+    "total_eventos": 3830,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108576,6 +108576,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-20T11:00:19.908210-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yypbke": {
+      "id": "SGC2026yypbke",
+      "magnitud": 1.9,
+      "profundidad": 109.0,
+      "latitud": 6.131,
+      "longitud": -73.7325,
+      "distancia_km": 162.31004351934516,
+      "lugar": "Bolivar - Santander, Colombia",
+      "hora_local": "2026-12-20 02:54:17",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-20 02:54:17",
+      "lat": 6.131,
+      "lon": -73.7325,
+      "distancia_bogota": 162.3,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-20T11:10:20.823066-05:00",
       "alerta_enviada": false
     }
   }
