@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-20T15:40:33.265216-05:00",
+  "actualizado": "2026-12-20T15:50:32.659541-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3828,
+    "total_eventos": 3829,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
-    "porcentaje_m4_o_mayores": 1.52,
+    "porcentaje_m4_o_mayores": 1.51,
     "eventos_mayor_igual_4": 58,
     "total_candidatos_acelerograficos": 58,
     "total_alertas": 8,
@@ -67336,7 +67336,7 @@
     },
     "SGC2026yedrvd": {
       "id": "SGC2026yedrvd",
-      "magnitud": 2.0,
+      "magnitud": 2.1,
       "profundidad": 136.0,
       "latitud": 6.79560141062743,
       "longitud": -73.14021547238609,
@@ -108548,6 +108548,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-20T15:40:19.112945-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yeeeqt": {
+      "id": "SGC2026yeeeqt",
+      "magnitud": 1.4,
+      "profundidad": 64.0,
+      "latitud": 5.78,
+      "longitud": -76.0105,
+      "distancia_km": 245.3514623505404,
+      "lugar": "Ciudad Bolívar - Antioquia, Colombia",
+      "hora_local": "2026-12-08 23:56:40",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-08 23:56:40",
+      "lat": 5.78,
+      "lon": -76.0105,
+      "distancia_bogota": 245.4,
+      "tipo_magnitud": "MLr_1",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-20T15:50:18.675002-05:00",
       "alerta_enviada": false
     }
   }
