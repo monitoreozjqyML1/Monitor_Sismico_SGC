@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-19T22:00:53.024295-05:00",
+  "actualizado": "2026-12-19T22:10:30.602569-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3814,
+    "total_eventos": 3813,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wvdvzh": {
-      "id": "SGC2026wvdvzh",
-      "magnitud": 1.6,
-      "profundidad": 31.0,
-      "latitud": 7.122666666666666,
-      "longitud": -76.136,
-      "distancia_km": 352.15464468459487,
-      "lugar": "Dabeiba - Antioquia, Colombia",
-      "hora_local": "2026-11-19 22:09:58",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-19 22:09:58",
-      "lat": 7.122666666666666,
-      "lon": -76.136,
-      "distancia_bogota": 352.2,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-20T04:20:14.111860-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wvfhxj": {
       "id": "SGC2026wvfhxj",
