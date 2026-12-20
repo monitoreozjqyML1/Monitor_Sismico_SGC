@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-19T18:50:36.240888-05:00",
+  "actualizado": "2026-12-19T19:00:34.383064-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3817,
+    "total_eventos": 3818,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108240,6 +108240,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-19T18:50:21.698652-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yxqlvy": {
+      "id": "SGC2026yxqlvy",
+      "magnitud": 1.0,
+      "profundidad": 19.0,
+      "latitud": 4.401364441459015,
+      "longitud": -75.189815424086,
+      "distancia_km": 128.58650735153583,
+      "lugar": "Ibagué - Tolima, Colombia",
+      "hora_local": "2026-12-19 14:32:06",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-19 14:32:06",
+      "lat": 4.401364441459015,
+      "lon": -75.189815424086,
+      "distancia_bogota": 128.6,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-19T19:00:19.575297-05:00",
       "alerta_enviada": false
     }
   }
