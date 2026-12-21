@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-21T15:30:32.775036-05:00",
+  "actualizado": "2026-12-21T15:40:34.987491-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3841,
+    "total_eventos": 3842,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108888,11 +108888,11 @@
     },
     "SGC2026zbboti": {
       "id": "SGC2026zbboti",
-      "magnitud": 1.7,
+      "magnitud": 1.8,
       "profundidad": 15.0,
-      "latitud": 3.8233333333333333,
-      "longitud": -75.65683333333334,
-      "distancia_km": 201.54754719466015,
+      "latitud": 3.841404867618612,
+      "longitud": -75.63496939244997,
+      "distancia_km": 198.44876853292948,
       "lugar": "Chaparral - Tolima, Colombia",
       "hora_local": "2026-12-21 11:20:48",
       "candidato_acelerografico": false,
@@ -108912,6 +108912,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-21T15:20:23.752150-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zbjunb": {
+      "id": "SGC2026zbjunb",
+      "magnitud": 2.6,
+      "profundidad": 113.0,
+      "latitud": 6.787833333333333,
+      "longitud": -73.50983333333333,
+      "distancia_km": 239.16404074507622,
+      "lugar": "El Carmen - Santander, Colombia",
+      "hora_local": "2026-12-21 15:28:49",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-21 15:28:49",
+      "lat": 6.787833333333333,
+      "lon": -73.50983333333333,
+      "distancia_bogota": 239.2,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-21T15:40:20.818158-05:00",
       "alerta_enviada": false
     }
   }
