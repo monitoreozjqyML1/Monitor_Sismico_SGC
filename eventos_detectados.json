@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-21T08:30:48.005047-05:00",
+  "actualizado": "2026-12-21T08:40:32.815593-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3812,
+    "total_eventos": 3813,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2962,34 +2962,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-21T09:10:15.716748-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wxueiv": {
-      "id": "SGC2026wxueiv",
-      "magnitud": 1.8,
-      "profundidad": 71.0,
-      "latitud": 4.433666666666666,
-      "longitud": -76.81133333333334,
-      "distancia_km": 305.1810721094957,
-      "lugar": "Istmina - Chocó, Colombia",
-      "hora_local": "2026-11-21 08:31:22",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-21 08:31:22",
-      "lat": 4.433666666666666,
-      "lon": -76.81133333333334,
-      "distancia_bogota": 305.2,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T13:30:17.084555-05:00",
       "alerta_enviada": false
     },
     "SGC2026wxutfj": {
@@ -108100,6 +108072,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-21T08:30:32.737422-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zafdrb": {
+      "id": "SGC2026zafdrb",
+      "magnitud": 1.7,
+      "profundidad": 136.0,
+      "latitud": 6.6585,
+      "longitud": -72.83716666666666,
+      "distancia_km": 256.0552047012058,
+      "lugar": "Molagavita - Santander, Colombia",
+      "hora_local": "2026-12-21 00:04:09",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-21 00:04:09",
+      "lat": 6.6585,
+      "lon": -72.83716666666666,
+      "distancia_bogota": 256.1,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-21T08:40:18.637750-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zafftk": {
+      "id": "SGC2026zafftk",
+      "magnitud": 1.4,
+      "profundidad": 21.0,
+      "latitud": 2.3561107761004854,
+      "longitud": -75.56375211192578,
+      "distancia_km": 309.78836964673076,
+      "lugar": "Gigante - Huila, Colombia",
+      "hora_local": "2026-12-21 00:06:34",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-21 00:06:34",
+      "lat": 2.3561107761004854,
+      "lon": -75.56375211192578,
+      "distancia_bogota": 309.8,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-21T08:40:18.637750-05:00",
       "alerta_enviada": false
     }
   }
