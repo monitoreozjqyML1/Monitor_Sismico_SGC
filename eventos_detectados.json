@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-21T03:40:42.018504-05:00",
+  "actualizado": "2026-12-21T03:50:41.242307-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3824,
+    "total_eventos": 3822,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3216,34 +3216,6 @@
       "fecha_deteccion": "2026-11-21T11:40:23.005812-05:00",
       "alerta_enviada": false
     },
-    "SGC2026wxkscu": {
-      "id": "SGC2026wxkscu",
-      "magnitud": 1.4,
-      "profundidad": 10.0,
-      "latitud": 6.9945,
-      "longitud": -72.131,
-      "distancia_km": 332.5183666942135,
-      "lugar": "Cubará - Boyacá, Colombia",
-      "hora_local": "2026-11-21 03:45:38",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-21 03:45:38",
-      "lat": 6.9945,
-      "lon": -72.131,
-      "distancia_bogota": 332.5,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T12:10:24.054538-05:00",
-      "alerta_enviada": false
-    },
     "SGC2026wxtlyi": {
       "id": "SGC2026wxtlyi",
       "magnitud": 1.4,
@@ -3606,34 +3578,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-21T13:40:18.878996-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wxkvjm": {
-      "id": "SGC2026wxkvjm",
-      "magnitud": 1.9,
-      "profundidad": 15.0,
-      "latitud": 3.814966738542106,
-      "longitud": -75.64553599132708,
-      "distancia_km": 200.91679537543243,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-21 03:49:22",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-21 03:49:22",
-      "lat": 3.814966738542106,
-      "lon": -75.64553599132708,
-      "distancia_bogota": 200.9,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T14:00:16.591881-05:00",
       "alerta_enviada": false
     },
     "SGC2026wxlkut": {
@@ -108385,10 +108329,10 @@
     "SGC2026zaeinj": {
       "id": "SGC2026zaeinj",
       "magnitud": 2.0,
-      "profundidad": 142.0,
-      "latitud": 6.822833333333334,
-      "longitud": -73.13433333333333,
-      "distancia_km": 256.71981808354974,
+      "profundidad": 133.0,
+      "latitud": 6.735322476332994,
+      "longitud": -73.15410562618302,
+      "distancia_km": 246.9460137918297,
       "lugar": "Los Santos - Santander, Colombia",
       "hora_local": "2026-12-20 23:39:37",
       "candidato_acelerografico": false,
