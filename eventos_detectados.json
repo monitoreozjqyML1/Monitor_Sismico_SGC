@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T19:20:36.680774-05:00",
+  "actualizado": "2026-12-20T19:30:33.740553-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3840,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wwubtk": {
-      "id": "SGC2026wwubtk",
-      "magnitud": 2.5,
-      "profundidad": 97.0,
-      "latitud": 7.834,
-      "longitud": -73.57983333333334,
-      "distancia_km": 351.49737026382644,
-      "lugar": "San Martín - Cesar, Colombia",
-      "hora_local": "2026-11-20 19:23:53",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-20 19:23:53",
-      "lat": 7.811833333333333,
-      "lon": -73.64883333333333,
-      "distancia_bogota": 348.0,
-      "tipo_magnitud": "MLr_vmm",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-20T19:40:17.433390-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wwvbjy": {
       "id": "SGC2026wwvbjy",
@@ -108804,13 +108776,13 @@
     },
     "SGC2026yzeqer": {
       "id": "SGC2026yzeqer",
-      "magnitud": 1.9,
-      "profundidad": 3.0,
-      "latitud": 3.1711666666666667,
-      "longitud": -75.25016666666667,
-      "distancia_km": 215.3937055495778,
-      "lugar": "Villavieja - Huila, Colombia",
-      "hora_local": "2026-12-20 10:44:02",
+      "magnitud": 1.8,
+      "profundidad": 40.0,
+      "latitud": 3.2084760575270495,
+      "longitud": -75.28468286812397,
+      "distancia_km": 214.48917557165424,
+      "lugar": "Aipe - Huila, Colombia",
+      "hora_local": "2026-12-20 10:44:01",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -108819,7 +108791,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-20 10:44:02",
+      "fecha_local": "2026-12-20 10:44:01",
       "lat": 3.1711666666666667,
       "lon": -75.25016666666667,
       "distancia_bogota": 215.4,
@@ -108884,6 +108856,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-20T19:20:21.609800-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yzquvp": {
+      "id": "SGC2026yzquvp",
+      "magnitud": 1.6,
+      "profundidad": 13.0,
+      "latitud": 3.814966738542106,
+      "longitud": -75.64234160460087,
+      "distancia_km": 200.60928060161189,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-20 16:51:29",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-20 16:51:29",
+      "lat": 3.814966738542106,
+      "lon": -75.64234160460087,
+      "distancia_bogota": 200.6,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-20T19:30:19.462328-05:00",
       "alerta_enviada": false
     }
   }
