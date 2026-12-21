@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T19:40:35.252032-05:00",
+  "actualizado": "2026-12-20T19:50:41.304402-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3840,
@@ -3046,34 +3046,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-21T02:50:14.845613-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wwuwpw": {
-      "id": "SGC2026wwuwpw",
-      "magnitud": 1.7,
-      "profundidad": 11.0,
-      "latitud": 3.8472212560154433,
-      "longitud": -75.65042748482084,
-      "distancia_km": 199.634804428608,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-20 19:48:05",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-20 19:48:05",
-      "lat": 3.8245,
-      "lon": -75.66833333333334,
-      "distancia_bogota": 202.6,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T03:20:16.908941-05:00",
       "alerta_enviada": false
     },
     "SGC2026wwvjhy": {
@@ -108884,6 +108856,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-20T19:40:20.964505-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yzrvqd": {
+      "id": "SGC2026yzrvqd",
+      "magnitud": 1.3,
+      "profundidad": 13.0,
+      "latitud": 3.796988810770081,
+      "longitud": -75.64548076970028,
+      "distancia_km": 201.91199296297478,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-20 17:22:35",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-20 17:22:35",
+      "lat": 3.796988810770081,
+      "lon": -75.64548076970028,
+      "distancia_bogota": 201.9,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-20T19:50:26.578675-05:00",
       "alerta_enviada": false
     }
   }
