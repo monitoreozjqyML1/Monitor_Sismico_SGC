@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-20T18:50:33.310136-05:00",
+  "actualizado": "2026-12-20T19:00:37.858730-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3838,
+    "total_eventos": 3837,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2990,34 +2990,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-20T19:40:17.433390-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wwszhz": {
-      "id": "SGC2026wwszhz",
-      "magnitud": 1.5,
-      "profundidad": 149.0,
-      "latitud": 5.219833333333334,
-      "longitud": -73.729,
-      "distancia_km": 68.16042952072802,
-      "lugar": "Cucunubá - Cundinamarca, Colombia",
-      "hora_local": "2026-11-20 18:51:00",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-20 18:51:00",
-      "lat": 5.219833333333334,
-      "lon": -73.729,
-      "distancia_bogota": 68.2,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T01:30:24.989315-05:00",
       "alerta_enviada": false
     },
     "SGC2026wwvbjy": {
@@ -6434,34 +6406,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-21T19:50:12.656589-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wwszhd": {
-      "id": "SGC2026wwszhd",
-      "magnitud": 1.4,
-      "profundidad": 11.0,
-      "latitud": 3.8472212560154433,
-      "longitud": -75.6376494562215,
-      "distancia_km": 198.39386191256773,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-20 18:50:50",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-20 18:50:50",
-      "lat": 3.8472212560154433,
-      "lon": -75.6376494562215,
-      "distancia_bogota": 198.4,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T22:50:17.724104-05:00",
       "alerta_enviada": false
     },
     "SGC2026wylhif": {
@@ -108828,6 +108772,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-20T18:50:18.724002-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yzemvf": {
+      "id": "SGC2026yzemvf",
+      "magnitud": 1.4,
+      "profundidad": 25.0,
+      "latitud": 2.063176305932795,
+      "longitud": -75.91514088229282,
+      "distancia_km": 358.5118828749695,
+      "lugar": "Tarqui - Huila, Colombia",
+      "hora_local": "2026-12-20 10:40:07",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-20 10:40:07",
+      "lat": 2.063176305932795,
+      "lon": -75.91514088229282,
+      "distancia_bogota": 358.5,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-20T19:00:22.639850-05:00",
       "alerta_enviada": false
     }
   }
