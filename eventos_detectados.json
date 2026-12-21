@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-21T07:50:36.185226-05:00",
+  "actualizado": "2026-12-21T08:00:33.929432-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3813,
+    "total_eventos": 3812,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2962,34 +2962,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-21T09:10:15.716748-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wxtcmy": {
-      "id": "SGC2026wxtcmy",
-      "magnitud": 1.8,
-      "profundidad": 78.0,
-      "latitud": 4.715449414887911,
-      "longitud": -76.14061826320848,
-      "distancia_km": 229.23139975251394,
-      "lugar": "Argelia - Valle del Cauca, Colombia",
-      "hora_local": "2026-11-21 07:59:03",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-21 07:59:03",
-      "lat": 4.739833333333333,
-      "lon": -76.1195,
-      "distancia_bogota": 226.9,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T11:40:23.005812-05:00",
       "alerta_enviada": false
     },
     "SGC2026wxtlyi": {
@@ -107880,13 +107852,13 @@
     },
     "SGC2026zamkhp": {
       "id": "SGC2026zamkhp",
-      "magnitud": 2.8,
-      "profundidad": 151.0,
-      "latitud": 6.812333333333333,
-      "longitud": -73.14266666666667,
-      "distancia_km": 255.27999031203086,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-12-21 03:43:02",
+      "magnitud": 2.7,
+      "profundidad": 136.0,
+      "latitud": 6.67292849171244,
+      "longitud": -73.14873748857104,
+      "distancia_km": 240.89271173756256,
+      "lugar": "Villanueva - Santander, Colombia",
+      "hora_local": "2026-12-21 03:43:03",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -107895,7 +107867,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-21 03:43:02",
+      "fecha_local": "2026-12-21 03:43:03",
       "lat": 6.812333333333333,
       "lon": -73.14266666666667,
       "distancia_bogota": 255.3,
@@ -108105,12 +108077,12 @@
     "SGC2026zauamk": {
       "id": "SGC2026zauamk",
       "magnitud": 2.2,
-      "profundidad": 42.0,
-      "latitud": 4.546666666666667,
-      "longitud": -75.89083333333333,
-      "distancia_km": 202.4007321901697,
-      "lugar": "Obando - Valle del Cauca, Colombia",
-      "hora_local": "2026-12-21 07:33:02",
+      "profundidad": 45.0,
+      "latitud": 4.513462108743402,
+      "longitud": -75.90419597811075,
+      "distancia_km": 204.2444662172901,
+      "lugar": "La Victoria - Valle del Cauca, Colombia",
+      "hora_local": "2026-12-21 07:33:00",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -108119,7 +108091,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-21 07:33:02",
+      "fecha_local": "2026-12-21 07:33:00",
       "lat": 4.546666666666667,
       "lon": -75.89083333333333,
       "distancia_bogota": 202.4,
