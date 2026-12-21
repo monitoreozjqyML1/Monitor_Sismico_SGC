@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-21T05:50:33.646196-05:00",
+  "actualizado": "2026-12-21T06:00:38.709757-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3819,
+    "total_eventos": 3820,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3298,34 +3298,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-21T13:10:18.129850-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wxpama": {
-      "id": "SGC2026wxpama",
-      "magnitud": 2.1,
-      "profundidad": 119.0,
-      "latitud": 6.688791369158344,
-      "longitud": -73.23111053636244,
-      "distancia_km": 238.79414709072887,
-      "lugar": "Barichara - Santander, Colombia",
-      "hora_local": "2026-11-21 05:56:02",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-21 05:56:02",
-      "lat": 6.688791369158344,
-      "lon": -73.23111053636244,
-      "distancia_bogota": 238.8,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T13:30:17.084555-05:00",
       "alerta_enviada": false
     },
     "SGC2026wxueiv": {
@@ -108296,6 +108268,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-21T04:40:40.181404-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yzxsnb": {
+      "id": "SGC2026yzxsnb",
+      "magnitud": 2.3,
+      "profundidad": 16.0,
+      "latitud": 6.066966573278915,
+      "longitud": -72.88893584868205,
+      "distancia_km": 199.7213298509065,
+      "lugar": "Tutazá - Boyacá, Colombia",
+      "hora_local": "2026-12-20 20:19:58",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-20 20:19:58",
+      "lat": 6.066966573278915,
+      "lon": -72.88893584868205,
+      "distancia_bogota": 199.7,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-21T06:00:23.920474-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yzygcf": {
+      "id": "SGC2026yzygcf",
+      "magnitud": 1.7,
+      "profundidad": 0.0,
+      "latitud": 6.823166666666666,
+      "longitud": -76.09566666666667,
+      "distancia_km": 324.45769905550856,
+      "lugar": "Cañasgordas - Antioquia, Colombia",
+      "hora_local": "2026-12-20 20:35:46",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-20 20:35:46",
+      "lat": 6.823166666666666,
+      "lon": -76.09566666666667,
+      "distancia_bogota": 324.5,
+      "tipo_magnitud": "MLr_1",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-21T06:00:23.920474-05:00",
       "alerta_enviada": false
     }
   }
