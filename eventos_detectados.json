@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T06:20:36.101677-05:00",
+  "actualizado": "2026-12-21T06:30:50.389885-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3821,
@@ -107265,12 +107265,12 @@
     "SGC2026yzxrqd": {
       "id": "SGC2026yzxrqd",
       "magnitud": 3.3,
-      "profundidad": 19.0,
-      "latitud": 6.92038937986854,
-      "longitud": -76.31456409701649,
-      "distancia_km": 349.1197088091822,
+      "profundidad": 18.0,
+      "latitud": 6.92250443019466,
+      "longitud": -76.30173609335712,
+      "distancia_km": 348.27861828385613,
       "lugar": "Dabeiba - Antioquia, Colombia",
-      "hora_local": "2026-12-20 20:18:56",
+      "hora_local": "2026-12-20 20:18:57",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -107279,7 +107279,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-20 20:18:56",
+      "fecha_local": "2026-12-20 20:18:57",
       "lat": 6.860166666666666,
       "lon": -76.279,
       "distancia_bogota": 341.6,
@@ -107572,12 +107572,12 @@
     },
     "SGC2026yzyijq": {
       "id": "SGC2026yzyijq",
-      "magnitud": 2.3,
-      "profundidad": 18.0,
-      "latitud": 6.803166666666667,
-      "longitud": -76.13916666666667,
-      "distancia_km": 326.2096650347827,
-      "lugar": "Frontino - Antioquia, Colombia",
+      "magnitud": 2.1,
+      "profundidad": 82.0,
+      "latitud": 6.746833333333333,
+      "longitud": -76.042,
+      "distancia_km": 314.23214476934146,
+      "lugar": "Cañasgordas - Antioquia, Colombia",
       "hora_local": "2026-12-20 20:38:28",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -108104,12 +108104,12 @@
     },
     "SGC2026zaeinj": {
       "id": "SGC2026zaeinj",
-      "magnitud": 2.0,
+      "magnitud": 2.1,
       "profundidad": 133.0,
-      "latitud": 6.735322476332994,
-      "longitud": -73.15410562618302,
-      "distancia_km": 246.9460137918297,
-      "lugar": "Los Santos - Santander, Colombia",
+      "latitud": 6.688791369158344,
+      "longitud": -73.12413881663049,
+      "distancia_km": 243.6497227665031,
+      "lugar": "Villanueva - Santander, Colombia",
       "hora_local": "2026-12-20 23:39:37",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
