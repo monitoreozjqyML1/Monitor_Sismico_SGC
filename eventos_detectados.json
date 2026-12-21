@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-21T01:50:34.693711-05:00",
+  "actualizado": "2026-12-21T02:00:38.026658-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3818,
+    "total_eventos": 3817,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3186,34 +3186,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-21T10:50:15.126757-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wxhcms": {
-      "id": "SGC2026wxhcms",
-      "magnitud": 0.9,
-      "profundidad": 12.0,
-      "latitud": 4.431503908606232,
-      "longitud": -75.73710123011976,
-      "distancia_km": 187.1490707108535,
-      "lugar": "Calarcá - Quindío, Colombia",
-      "hora_local": "2026-11-21 01:56:59",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-21 01:56:59",
-      "lat": 4.431503908606232,
-      "lon": -75.73710123011976,
-      "distancia_bogota": 187.1,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T11:00:17.438276-05:00",
       "alerta_enviada": false
     },
     "SGC2026wxslna": {
