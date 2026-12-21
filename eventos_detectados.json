@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-21T00:00:36.649022-05:00",
+  "actualizado": "2026-12-21T00:10:34.730300-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3823,
+    "total_eventos": 3822,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2990,34 +2990,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-21T09:00:16.093500-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wxdgmx": {
-      "id": "SGC2026wxdgmx",
-      "magnitud": 1.6,
-      "profundidad": 145.0,
-      "latitud": 6.746,
-      "longitud": -72.9565,
-      "distancia_km": 257.7529814036082,
-      "lugar": "Cepitá - Santander, Colombia",
-      "hora_local": "2026-11-21 00:00:57",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-21 00:00:57",
-      "lat": 6.746,
-      "lon": -72.9565,
-      "distancia_bogota": 257.8,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T09:10:15.716748-05:00",
       "alerta_enviada": false
     },
     "SGC2026wxvatl": {
@@ -108105,12 +108077,12 @@
     "SGC2026yzxrqd": {
       "id": "SGC2026yzxrqd",
       "magnitud": 3.3,
-      "profundidad": 0.0,
-      "latitud": 6.860166666666666,
-      "longitud": -76.279,
-      "distancia_km": 341.62809307582205,
+      "profundidad": 19.0,
+      "latitud": 6.92038937986854,
+      "longitud": -76.31456409701649,
+      "distancia_km": 349.1197088091822,
       "lugar": "Dabeiba - Antioquia, Colombia",
-      "hora_local": "2026-12-20 20:18:59",
+      "hora_local": "2026-12-20 20:18:56",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -108119,7 +108091,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-20 20:18:59",
+      "fecha_local": "2026-12-20 20:18:56",
       "lat": 6.860166666666666,
       "lon": -76.279,
       "distancia_bogota": 341.6,
