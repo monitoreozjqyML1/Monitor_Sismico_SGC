@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-21T16:00:53.654030-05:00",
+  "actualizado": "2026-12-21T16:10:32.075361-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3844,
+    "total_eventos": 3843,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wyjeyu": {
-      "id": "SGC2026wyjeyu",
-      "magnitud": 1.7,
-      "profundidad": 12.0,
-      "latitud": 3.938697182620155,
-      "longitud": -75.58415599341738,
-      "distancia_km": 188.36720196182858,
-      "lugar": "San Antonio - Tolima, Colombia",
-      "hora_local": "2026-11-21 16:04:41",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-21 16:04:41",
-      "lat": 3.938697182620155,
-      "lon": -75.58415599341738,
-      "distancia_bogota": 188.4,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T19:30:15.934091-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wykabp": {
       "id": "SGC2026wykabp",
