@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-21T09:20:55.391285-05:00",
+  "actualizado": "2026-12-21T09:30:37.726428-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3814,
+    "total_eventos": 3816,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108156,6 +108156,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-21T09:10:34.207078-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zafwfa": {
+      "id": "SGC2026zafwfa",
+      "magnitud": 1.4,
+      "profundidad": 13.0,
+      "latitud": 3.4918928012271975,
+      "longitud": -74.2102881259085,
+      "distancia_km": 136.42216875522263,
+      "lugar": "Mesetas - Meta, Colombia",
+      "hora_local": "2026-12-21 00:25:40",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-21 00:25:40",
+      "lat": 3.4918928012271975,
+      "lon": -74.2102881259085,
+      "distancia_bogota": 136.4,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-21T09:30:23.406142-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zafyvn": {
+      "id": "SGC2026zafyvn",
+      "magnitud": 1.7,
+      "profundidad": 136.0,
+      "latitud": 5.465,
+      "longitud": -73.63333333333334,
+      "distancia_km": 96.90656610109544,
+      "lugar": "Ráquira - Boyacá, Colombia",
+      "hora_local": "2026-12-21 00:28:43",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-21 00:28:43",
+      "lat": 5.465,
+      "lon": -73.63333333333334,
+      "distancia_bogota": 96.9,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-21T09:30:23.406142-05:00",
       "alerta_enviada": false
     }
   }
