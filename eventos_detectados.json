@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T13:50:36.841518-05:00",
+  "actualizado": "2026-12-21T14:00:33.880326-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3832,
@@ -108273,10 +108273,10 @@
     "SGC2026zapozl": {
       "id": "SGC2026zapozl",
       "magnitud": 1.2,
-      "profundidad": -0.0,
-      "latitud": 6.996166666666666,
-      "longitud": -75.41033333333333,
-      "distancia_km": 294.0676898384873,
+      "profundidad": 0.0,
+      "latitud": 6.996333333333333,
+      "longitud": -75.4095,
+      "distancia_km": 294.0373099192694,
       "lugar": "Yarumal - Antioquia, Colombia",
       "hora_local": "2026-12-21 05:19:01",
       "candidato_acelerografico": false,
