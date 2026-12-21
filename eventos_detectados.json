@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T00:10:34.730300-05:00",
+  "actualizado": "2026-12-21T00:20:51.029897-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3822,
@@ -3018,34 +3018,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-21T09:10:15.716748-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wxdpak": {
-      "id": "SGC2026wxdpak",
-      "magnitud": 0.8,
-      "profundidad": 9.0,
-      "latitud": 3.8466924934339133,
-      "longitud": -75.6179483708611,
-      "distancia_km": 196.51404529116923,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-21 00:10:50",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-21 00:10:50",
-      "lat": 3.8466924934339133,
-      "lon": -75.6179483708611,
-      "distancia_bogota": 196.5,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T09:40:25.386703-05:00",
       "alerta_enviada": false
     },
     "SGC2026wxdynn": {
@@ -108357,11 +108329,11 @@
     "SGC2026yzziam": {
       "id": "SGC2026yzziam",
       "magnitud": 2.2,
-      "profundidad": 102.0,
-      "latitud": 6.528047544373186,
-      "longitud": -73.5561237800202,
-      "distancia_km": 209.95880285196503,
-      "lugar": "Simacota - Santander, Colombia",
+      "profundidad": 113.0,
+      "latitud": 6.587166666666667,
+      "longitud": -73.56066666666666,
+      "distancia_km": 216.15925200877118,
+      "lugar": "El Carmen - Santander, Colombia",
       "hora_local": "2026-12-20 21:08:08",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -108380,6 +108352,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-20T21:30:21.305923-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yzyijq": {
+      "id": "SGC2026yzyijq",
+      "magnitud": 2.0,
+      "profundidad": 18.0,
+      "latitud": 6.803166666666667,
+      "longitud": -76.15266666666666,
+      "distancia_km": 327.2583303864935,
+      "lugar": "Frontino - Antioquia, Colombia",
+      "hora_local": "2026-12-20 20:38:28",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-20 20:38:28",
+      "lat": 6.803166666666667,
+      "lon": -76.15266666666666,
+      "distancia_bogota": 327.3,
+      "tipo_magnitud": "MLr_1",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-21T00:20:36.397216-05:00",
       "alerta_enviada": false
     }
   }
