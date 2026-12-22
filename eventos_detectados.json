@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-22T04:00:37.713216-05:00",
+  "actualizado": "2026-12-22T04:10:51.540371-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3843,
+    "total_eventos": 3841,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2936,34 +2936,6 @@
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
     },
-    "SGC2026wzhegk": {
-      "id": "SGC2026wzhegk",
-      "magnitud": 3.0,
-      "profundidad": 135.0,
-      "latitud": 6.683503743343042,
-      "longitud": -73.14232246925378,
-      "distancia_km": 242.25826546540316,
-      "lugar": "Villanueva - Santander, Colombia",
-      "hora_local": "2026-11-22 04:07:58",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-22 04:07:58",
-      "lat": 6.808333333333334,
-      "lon": -73.14383333333333,
-      "distancia_bogota": 254.8,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-22T04:20:23.079332-05:00",
-      "alerta_enviada": false
-    },
     "SGC2026wznale": {
       "id": "SGC2026wznale",
       "magnitud": 0.8,
@@ -3522,62 +3494,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-22T12:40:15.475132-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wzgzto": {
-      "id": "SGC2026wzgzto",
-      "magnitud": 1.8,
-      "profundidad": 2.0,
-      "latitud": 6.948,
-      "longitud": -76.36116666666666,
-      "distancia_km": 354.94099512244696,
-      "lugar": "Dabeiba - Antioquia, Colombia",
-      "hora_local": "2026-11-22 04:02:46",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-22 04:02:46",
-      "lat": 6.952666666666667,
-      "lon": -76.33916666666667,
-      "distancia_bogota": 353.6,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-22T12:54:26.925250-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wzhgfd": {
-      "id": "SGC2026wzhgfd",
-      "magnitud": 2.2,
-      "profundidad": 132.0,
-      "latitud": 6.683503743343042,
-      "longitud": -73.07172189803067,
-      "distancia_km": 245.67697927326196,
-      "lugar": "Aratoca - Santander, Colombia",
-      "hora_local": "2026-11-22 04:10:15",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-22 04:10:15",
-      "lat": 6.701481671115067,
-      "lon": -73.10274714404919,
-      "distancia_bogota": 245.9,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-22T13:00:24.637759-05:00",
       "alerta_enviada": false
     },
     "SGC2026wzhkag": {
@@ -108968,6 +108884,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-22T04:00:22.908760-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zbvvig": {
+      "id": "SGC2026zbvvig",
+      "magnitud": 1.7,
+      "profundidad": 12.0,
+      "latitud": 3.8234269398465877,
+      "longitud": -75.64130284461554,
+      "distancia_km": 200.04272163860435,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-21 21:31:52",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-21 21:31:52",
+      "lat": 3.8234269398465877,
+      "lon": -75.64130284461554,
+      "distancia_bogota": 200.0,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-22T04:10:36.494961-05:00",
       "alerta_enviada": false
     }
   }
