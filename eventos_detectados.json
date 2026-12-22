@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T08:10:42.901393-05:00",
+  "actualizado": "2026-12-22T08:20:33.184096-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3827,
@@ -3018,34 +3018,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-22T09:30:13.599504-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wzphdn": {
-      "id": "SGC2026wzphdn",
-      "magnitud": 1.4,
-      "profundidad": 34.0,
-      "latitud": 5.890359871047853,
-      "longitud": -76.43391412137164,
-      "distancia_km": 292.5344258385085,
-      "lugar": "Quibdó - Chocó, Colombia",
-      "hora_local": "2026-11-22 08:12:42",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-22 08:12:42",
-      "lat": 5.890359871047853,
-      "lon": -76.43391412137164,
-      "distancia_bogota": 292.5,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-22T11:10:17.087358-05:00",
       "alerta_enviada": false
     },
     "SGC2026wzqfbc": {
@@ -108520,6 +108492,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-22T07:50:20.365241-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zccsjo": {
+      "id": "SGC2026zccsjo",
+      "magnitud": 2.0,
+      "profundidad": 144.0,
+      "latitud": 6.764933180898682,
+      "longitud": -73.05996518327028,
+      "distancia_km": 254.35961234102055,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-12-22 00:59:40",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-22 00:59:40",
+      "lat": 6.764933180898682,
+      "lon": -73.05996518327028,
+      "distancia_bogota": 254.4,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-22T08:20:19.213141-05:00",
       "alerta_enviada": false
     }
   }
