@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-22T12:20:37.928894-05:00",
+  "actualizado": "2026-12-22T12:30:44.593343-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3825,
+    "total_eventos": 3826,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wzxpbm": {
-      "id": "SGC2026wzxpbm",
-      "magnitud": 1.9,
-      "profundidad": 126.0,
-      "latitud": 5.284397952614326,
-      "longitud": -73.76400268446588,
-      "distancia_km": 72.31842854245026,
-      "lugar": "Cucunubá - Cundinamarca, Colombia",
-      "hora_local": "2026-11-22 12:23:17",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-22 12:23:17",
-      "lat": 5.284397952614326,
-      "lon": -73.76400268446588,
-      "distancia_bogota": 72.3,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-22T17:50:14.398976-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wzzhdy": {
       "id": "SGC2026wzzhdy",
@@ -108464,6 +108436,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-22T12:20:23.378145-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zcltpg": {
+      "id": "SGC2026zcltpg",
+      "magnitud": 1.7,
+      "profundidad": 112.0,
+      "latitud": 6.570833333333333,
+      "longitud": -73.2245,
+      "distancia_km": 227.07736122021635,
+      "lugar": "Barichara - Santander, Colombia",
+      "hora_local": "2026-12-22 05:32:37",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-22 05:32:37",
+      "lat": 6.570833333333333,
+      "lon": -73.2245,
+      "distancia_bogota": 227.1,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-22T12:30:28.120965-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zcmgwz": {
+      "id": "SGC2026zcmgwz",
+      "magnitud": 1.7,
+      "profundidad": 144.0,
+      "latitud": 6.782333333333334,
+      "longitud": -73.05116666666666,
+      "distancia_km": 256.5245599059909,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-12-22 05:48:03",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-22 05:48:03",
+      "lat": 6.782333333333334,
+      "lon": -73.05116666666666,
+      "distancia_bogota": 256.5,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-22T12:30:28.120965-05:00",
       "alerta_enviada": false
     }
   }
