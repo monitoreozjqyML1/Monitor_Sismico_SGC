@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T06:30:58.473338-05:00",
+  "actualizado": "2026-12-22T06:40:34.025933-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3835,
@@ -10718,34 +10718,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-25T06:30:15.768976-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026wzmfaq": {
-      "id": "SGC2026wzmfaq",
-      "magnitud": 1.0,
-      "profundidad": 12.0,
-      "latitud": 3.9683078871858424,
-      "longitud": -75.59809315633122,
-      "distancia_km": 188.2737172887821,
-      "lugar": "San Antonio - Tolima, Colombia",
-      "hora_local": "2026-11-22 06:39:44",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-22 06:39:44",
-      "lat": 3.9683078871858424,
-      "lon": -75.59809315633122,
-      "distancia_bogota": 188.3,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-25T06:50:15.440987-05:00",
       "alerta_enviada": false
     },
     "SGC2026xezfxo": {
@@ -108636,12 +108608,12 @@
     },
     "SGC2026zbsrfw": {
       "id": "SGC2026zbsrfw",
-      "magnitud": 1.9,
-      "profundidad": 129.0,
-      "latitud": 6.650720463288175,
-      "longitud": -73.00433015406091,
-      "distancia_km": 245.92348685364917,
-      "lugar": "Aratoca - Santander, Colombia",
+      "magnitud": 2.0,
+      "profundidad": 141.0,
+      "latitud": 6.780333333333333,
+      "longitud": -73.18283333333333,
+      "distancia_km": 250.24842540427045,
+      "lugar": "Los Santos - Santander, Colombia",
       "hora_local": "2026-12-21 19:56:37",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -108744,6 +108716,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-22T06:30:43.254358-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zbzzgo": {
+      "id": "SGC2026zbzzgo",
+      "magnitud": 1.8,
+      "profundidad": 16.0,
+      "latitud": 6.8625,
+      "longitud": -71.9005,
+      "distancia_km": 339.03124793350906,
+      "lugar": "Saravena - Arauca, Colombia",
+      "hora_local": "2026-12-21 23:37:08",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-21 23:37:08",
+      "lat": 6.8625,
+      "lon": -71.9005,
+      "distancia_bogota": 339.0,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-22T06:40:20.153109-05:00",
       "alerta_enviada": false
     }
   }
