@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-22T14:30:47.391152-05:00",
+  "actualizado": "2026-12-22T14:40:37.705107-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3826,
+    "total_eventos": 3825,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2962,34 +2962,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-22T18:10:17.117722-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xabxqp": {
-      "id": "SGC2026xabxqp",
-      "magnitud": 1.5,
-      "profundidad": 53.0,
-      "latitud": 4.265,
-      "longitud": -76.72166666666666,
-      "distancia_km": 297.87148303243447,
-      "lugar": "El Litoral del San Juán (Docordó) - Chocó, Colombia",
-      "hora_local": "2026-11-22 14:33:55",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-22 14:33:55",
-      "lat": 4.265,
-      "lon": -76.72166666666666,
-      "distancia_bogota": 297.9,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-22T18:26:55.849772-05:00",
       "alerta_enviada": false
     },
     "SGC2026xacnwy": {
