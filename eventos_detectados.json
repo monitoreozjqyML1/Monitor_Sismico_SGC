@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-22T12:10:41.642752-05:00",
+  "actualizado": "2026-12-22T12:20:37.928894-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3824,
+    "total_eventos": 3825,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wzxgmi": {
-      "id": "SGC2026wzxgmi",
-      "magnitud": 0.8,
-      "profundidad": 1.0,
-      "latitud": 3.812,
-      "longitud": -75.65,
-      "distancia_km": 201.51051763848355,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-22 12:13:19",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-22 12:13:19",
-      "lat": 3.812,
-      "lon": -75.65,
-      "distancia_bogota": 201.5,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-22T17:50:14.398976-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wzxpbm": {
       "id": "SGC2026wzxpbm",
@@ -108436,6 +108408,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-22T12:10:26.616394-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zckvwr": {
+      "id": "SGC2026zckvwr",
+      "magnitud": 1.2,
+      "profundidad": 9.0,
+      "latitud": 3.808621587563744,
+      "longitud": -75.63167423099148,
+      "distancia_km": 199.9372316493129,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-22 05:05:06",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-22 05:05:06",
+      "lat": 3.808621587563744,
+      "lon": -75.63167423099148,
+      "distancia_bogota": 199.9,
+      "tipo_magnitud": "M",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-22T12:20:23.378145-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zclcvq": {
+      "id": "SGC2026zclcvq",
+      "magnitud": 1.2,
+      "profundidad": 52.0,
+      "latitud": 5.816166666666667,
+      "longitud": -76.2025,
+      "distancia_km": 265.9780334722397,
+      "lugar": "El Carmen - Chocó, Colombia",
+      "hora_local": "2026-12-22 05:13:11",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-22 05:13:11",
+      "lat": 5.816166666666667,
+      "lon": -76.2025,
+      "distancia_bogota": 266.0,
+      "tipo_magnitud": "MLr_1",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-22T12:20:23.378145-05:00",
       "alerta_enviada": false
     }
   }
