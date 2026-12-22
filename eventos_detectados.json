@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-21T20:40:36.733046-05:00",
+  "actualizado": "2026-12-21T20:50:47.392092-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3858,
+    "total_eventos": 3857,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wysluz": {
-      "id": "SGC2026wysluz",
-      "magnitud": 2.0,
-      "profundidad": 133.0,
-      "latitud": 6.685618793669163,
-      "longitud": -73.1123711979251,
-      "distancia_km": 243.89549658716763,
-      "lugar": "Curití - Santander, Colombia",
-      "hora_local": "2026-11-21 20:44:11",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-21 20:44:11",
-      "lat": 6.798833333333334,
-      "lon": -73.13716666666667,
-      "distancia_bogota": 254.2,
-      "tipo_magnitud": "M",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-21T23:50:16.549144-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wyunlw": {
       "id": "SGC2026wyunlw",
@@ -64985,12 +64957,12 @@
     "SGC2026xumizn": {
       "id": "SGC2026xumizn",
       "magnitud": 2.4,
-      "profundidad": 130.0,
-      "latitud": 7.577112506128957,
-      "longitud": -73.21869784415487,
-      "distancia_km": 332.3667865472674,
+      "profundidad": 145.0,
+      "latitud": 7.608,
+      "longitud": -73.121,
+      "distancia_km": 338.8543592031663,
       "lugar": "El Playón - Santander, Colombia",
-      "hora_local": "2026-12-03 17:18:19",
+      "hora_local": "2026-12-03 17:18:18",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -64999,7 +64971,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-03 17:18:19",
+      "fecha_local": "2026-12-03 17:18:18",
       "lat": 7.577112506128957,
       "lon": -73.21869784415487,
       "distancia_bogota": 332.4,
