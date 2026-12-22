@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-21T21:40:34.072885-05:00",
+  "actualizado": "2026-12-21T21:50:35.817797-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3854,
+    "total_eventos": 3853,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
-    "porcentaje_m4_o_mayores": 1.5,
+    "porcentaje_m4_o_mayores": 1.51,
     "eventos_mayor_igual_4": 58,
     "total_candidatos_acelerograficos": 58,
     "total_alertas": 8,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026wyunlw": {
-      "id": "SGC2026wyunlw",
-      "magnitud": 1.9,
-      "profundidad": 136.0,
-      "latitud": 6.722632174376272,
-      "longitud": -73.16693909690281,
-      "distancia_km": 245.07736657202327,
-      "lugar": "Villanueva - Santander, Colombia",
-      "hora_local": "2026-11-21 21:46:25",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-21 21:46:25",
-      "lat": 6.722632174376272,
-      "lon": -73.16693909690281,
-      "distancia_bogota": 245.1,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-22T00:10:16.491042-05:00",
-      "alerta_enviada": false
     },
     "SGC2026wzcfiw": {
       "id": "SGC2026wzcfiw",
