@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T16:50:53.494355-05:00",
+  "actualizado": "2026-12-22T17:00:54.213675-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3835,
@@ -108721,10 +108721,10 @@
     "SGC2026zdbgnv": {
       "id": "SGC2026zdbgnv",
       "magnitud": 2.1,
-      "profundidad": 129.0,
-      "latitud": 5.5745,
-      "longitud": -73.87033333333333,
-      "distancia_km": 98.58257473656367,
+      "profundidad": 121.0,
+      "latitud": 5.54772171821633,
+      "longitud": -73.86147233460962,
+      "distancia_km": 95.9188755122018,
       "lugar": "Caldas - Boyacá, Colombia",
       "hora_local": "2026-12-22 13:20:13",
       "candidato_acelerografico": false,
