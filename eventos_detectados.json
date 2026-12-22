@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-22T05:10:32.218141-05:00",
+  "actualizado": "2026-12-22T05:20:36.290481-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3837,
+    "total_eventos": 3838,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108049,11 +108049,11 @@
     "SGC2026zbtgpk": {
       "id": "SGC2026zbtgpk",
       "magnitud": 2.7,
-      "profundidad": 134.0,
-      "latitud": 6.691963944647525,
-      "longitud": -73.11237265734886,
-      "distancia_km": 244.53052142515273,
-      "lugar": "Jordán - Santander, Colombia",
+      "profundidad": 136.0,
+      "latitud": 6.685618793669163,
+      "longitud": -73.09739525438926,
+      "distancia_km": 244.62142049188134,
+      "lugar": "Curití - Santander, Colombia",
       "hora_local": "2026-12-21 20:14:25",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
@@ -108800,6 +108800,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-22T05:10:17.486388-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zbsrfw": {
+      "id": "SGC2026zbsrfw",
+      "magnitud": 1.9,
+      "profundidad": 129.0,
+      "latitud": 6.650720463288175,
+      "longitud": -73.00433015406091,
+      "distancia_km": 245.92348685364917,
+      "lugar": "Aratoca - Santander, Colombia",
+      "hora_local": "2026-12-21 19:56:37",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-21 19:56:37",
+      "lat": 6.650720463288175,
+      "lon": -73.00433015406091,
+      "distancia_bogota": 245.9,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-22T05:20:21.666171-05:00",
       "alerta_enviada": false
     }
   }
