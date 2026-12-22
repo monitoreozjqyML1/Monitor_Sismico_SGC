@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T13:00:57.072820-05:00",
+  "actualizado": "2026-12-22T13:10:35.075468-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3830,
@@ -107740,7 +107740,7 @@
     },
     "SGC2026zcpnwr": {
       "id": "SGC2026zcpnwr",
-      "magnitud": 0.7,
+      "magnitud": 0.8,
       "profundidad": 15.0,
       "latitud": 4.115832647432747,
       "longitud": -73.67644275978815,
