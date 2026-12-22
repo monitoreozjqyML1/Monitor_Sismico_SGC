@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-22T12:50:56.350499-05:00",
+  "actualizado": "2026-12-22T13:00:57.072820-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3829,
+    "total_eventos": 3830,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -108216,7 +108216,7 @@
     },
     "SGC2026zcigir": {
       "id": "SGC2026zcigir",
-      "magnitud": 1.8,
+      "magnitud": 1.7,
       "profundidad": 142.0,
       "latitud": 6.803333333333334,
       "longitud": -73.1725,
@@ -108496,13 +108496,13 @@
     },
     "SGC2026zcmqge": {
       "id": "SGC2026zcmqge",
-      "magnitud": 1.7,
-      "profundidad": 0.0,
-      "latitud": 4.503,
-      "longitud": -73.6955,
-      "distancia_km": 47.72016920305742,
+      "magnitud": 1.8,
+      "profundidad": 12.0,
+      "latitud": 4.492311605482197,
+      "longitud": -73.70448582877917,
+      "distancia_km": 47.449729307824676,
       "lugar": "San Juanito - Meta, Colombia",
-      "hora_local": "2026-12-22 05:58:54",
+      "hora_local": "2026-12-22 05:58:53",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -108511,7 +108511,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-22 05:58:54",
+      "fecha_local": "2026-12-22 05:58:53",
       "lat": 4.503,
       "lon": -73.6955,
       "distancia_bogota": 47.7,
@@ -108576,6 +108576,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-22T12:50:41.581595-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zcnvbq": {
+      "id": "SGC2026zcnvbq",
+      "magnitud": 1.7,
+      "profundidad": 14.0,
+      "latitud": 3.817081788868226,
+      "longitud": -75.65725528543375,
+      "distancia_km": 201.9302149154928,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-22 06:34:40",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-22 06:34:40",
+      "lat": 3.817081788868226,
+      "lon": -75.65725528543375,
+      "distancia_bogota": 201.9,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-22T13:00:42.759501-05:00",
       "alerta_enviada": false
     }
   }
