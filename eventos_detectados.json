@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T02:40:41.744818-05:00",
+  "actualizado": "2026-12-23T02:50:32.493037-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3798,
@@ -3746,34 +3746,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-23T13:20:16.960831-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xazzyn": {
-      "id": "SGC2026xazzyn",
-      "magnitud": 2.0,
-      "profundidad": 135.0,
-      "latitud": 6.690906419484465,
-      "longitud": -73.06637437536489,
-      "distancia_km": 246.6781079825034,
-      "lugar": "Aratoca - Santander, Colombia",
-      "hora_local": "2026-11-23 02:40:43",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 02:40:43",
-      "lat": 6.690906419484465,
-      "lon": -73.06637437536489,
-      "distancia_bogota": 246.7,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T13:30:22.545158-05:00",
       "alerta_enviada": false
     },
     "SGC2026xbbxzo": {
@@ -107708,6 +107680,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-23T01:50:31.800822-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zdpeit": {
+      "id": "SGC2026zdpeit",
+      "magnitud": 2.5,
+      "profundidad": 19.0,
+      "latitud": 4.043392173763119,
+      "longitud": -72.96650115183219,
+      "distancia_km": 143.30409991560353,
+      "lugar": "Puerto López - Meta, Colombia",
+      "hora_local": "2026-12-22 20:20:00",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-22 20:20:00",
+      "lat": 4.043392173763119,
+      "lon": -72.96650115183219,
+      "distancia_bogota": 143.3,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-23T02:50:18.399456-05:00",
       "alerta_enviada": false
     }
   }
