@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-23T00:50:36.811285-05:00",
+  "actualizado": "2026-12-23T01:00:35.458085-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3814,
+    "total_eventos": 3811,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3636,34 +3636,6 @@
       "fecha_deteccion": "2026-11-23T12:00:15.678566-05:00",
       "alerta_enviada": false
     },
-    "SGC2026xawkdv": {
-      "id": "SGC2026xawkdv",
-      "magnitud": 1.1,
-      "profundidad": 8.0,
-      "latitud": 3.826070752754238,
-      "longitud": -75.62267682892153,
-      "distancia_km": 198.10241132358175,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-23 00:51:53",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 00:51:53",
-      "lat": 3.826070752754238,
-      "lon": -75.62267682892153,
-      "distancia_bogota": 198.1,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T12:10:16.682759-05:00",
-      "alerta_enviada": false
-    },
     "SGC2026xbdxwj": {
       "id": "SGC2026xbdxwj",
       "magnitud": 0.5,
@@ -3690,34 +3662,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-23T12:10:16.682759-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xawktk": {
-      "id": "SGC2026xawktk",
-      "magnitud": 0.7,
-      "profundidad": 8.0,
-      "latitud": 3.8683717592766484,
-      "longitud": -75.59938007516813,
-      "distancia_km": 193.5402837677938,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-23 00:52:35",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 00:52:35",
-      "lat": 3.8683717592766484,
-      "lon": -75.59938007516813,
-      "distancia_bogota": 193.5,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T12:20:15.911049-05:00",
       "alerta_enviada": false
     },
     "SGC2026xbdnky": {
@@ -3830,34 +3774,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-23T12:30:19.658892-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xawmmm": {
-      "id": "SGC2026xawmmm",
-      "magnitud": 0.4,
-      "profundidad": -2.0,
-      "latitud": 3.83453095405872,
-      "longitud": -75.61418419749394,
-      "distancia_km": 196.81733450797356,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-23 00:54:36",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 00:54:36",
-      "lat": 3.83453095405872,
-      "lon": -75.61418419749394,
-      "distancia_bogota": 196.8,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T12:40:17.475020-05:00",
       "alerta_enviada": false
     },
     "SGC2026xbczwj": {
@@ -107881,12 +107797,12 @@
     "SGC2026zdnbgl": {
       "id": "SGC2026zdnbgl",
       "magnitud": 2.8,
-      "profundidad": 40.0,
-      "latitud": 4.342143032327641,
-      "longitud": -76.68772750821574,
-      "distancia_km": 292.8233153545353,
+      "profundidad": 43.0,
+      "latitud": 4.3823289885239305,
+      "longitud": -76.69431812654777,
+      "distancia_km": 292.94783477835813,
       "lugar": "El Litoral del San Juán (Docordó) - Chocó, Colombia",
-      "hora_local": "2026-12-22 19:16:08",
+      "hora_local": "2026-12-22 19:16:07",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -107895,7 +107811,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-22 19:16:08",
+      "fecha_local": "2026-12-22 19:16:07",
       "lat": 4.342143032327641,
       "lon": -76.68772750821574,
       "distancia_bogota": 292.8,
