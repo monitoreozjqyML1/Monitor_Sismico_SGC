@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T15:54:06.280960-05:00",
+  "actualizado": "2026-12-23T16:00:57.633176-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3827,
@@ -107684,13 +107684,13 @@
     },
     "SGC2026zesqwa": {
       "id": "SGC2026zesqwa",
-      "magnitud": 3.0,
-      "profundidad": 14.0,
-      "latitud": 3.8287145656618886,
-      "longitud": -75.64983764750954,
-      "distancia_km": 200.5777130770274,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-12-23 11:09:34",
+      "magnitud": 1.8,
+      "profundidad": 100.0,
+      "latitud": 8.257166666666667,
+      "longitud": -75.52766666666666,
+      "distancia_km": 425.83822649485927,
+      "lugar": "Buenavista - Córdoba, Colombia",
+      "hora_local": "2026-12-23 11:08:46",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -107699,7 +107699,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-23 11:09:34",
+      "fecha_local": "2026-12-23 11:08:46",
       "lat": 3.8234269398465877,
       "lon": -75.64982129318597,
       "distancia_bogota": 200.9,
