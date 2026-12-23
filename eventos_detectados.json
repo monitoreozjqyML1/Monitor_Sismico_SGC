@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T05:20:33.221647-05:00",
+  "actualizado": "2026-12-23T05:30:35.892329-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3795,
@@ -107208,11 +107208,11 @@
     },
     "SGC2026zdpeit": {
       "id": "SGC2026zdpeit",
-      "magnitud": 2.5,
-      "profundidad": 19.0,
-      "latitud": 4.043392173763119,
-      "longitud": -72.96650115183219,
-      "distancia_km": 143.30409991560353,
+      "magnitud": 2.4,
+      "profundidad": 16.0,
+      "latitud": 4.057668763464433,
+      "longitud": -72.94892631202684,
+      "distancia_km": 144.16688702443255,
       "lugar": "Puerto López - Meta, Colombia",
       "hora_local": "2026-12-22 20:20:00",
       "candidato_acelerografico": false,
