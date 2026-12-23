@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T13:30:36.832632-05:00",
+  "actualizado": "2026-12-23T13:40:36.494535-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3836,
@@ -106509,12 +106509,12 @@
     "SGC2026zehzar": {
       "id": "SGC2026zehzar",
       "magnitud": 2.9,
-      "profundidad": 143.0,
-      "latitud": 6.822,
-      "longitud": -73.1325,
-      "distancia_km": 256.7171456583258,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-12-23 05:47:12",
+      "profundidad": 133.0,
+      "latitud": 6.694078994973645,
+      "longitud": -73.14446500752035,
+      "distancia_km": 243.22286430087476,
+      "lugar": "Villanueva - Santander, Colombia",
+      "hora_local": "2026-12-23 05:47:11",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -106523,7 +106523,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-23 05:47:12",
+      "fecha_local": "2026-12-23 05:47:11",
       "lat": 6.822,
       "lon": -73.1325,
       "distancia_bogota": 256.7,
