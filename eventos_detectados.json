@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-23T07:50:35.380983-05:00",
+  "actualizado": "2026-12-23T08:00:32.027055-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3791,
+    "total_eventos": 3792,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -107512,6 +107512,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-23T07:50:21.705559-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zeirlv": {
+      "id": "SGC2026zeirlv",
+      "magnitud": 2.5,
+      "profundidad": 25.0,
+      "latitud": 6.79665893579049,
+      "longitud": -76.15214002071531,
+      "distancia_km": 326.7042691084838,
+      "lugar": "Frontino - Antioquia, Colombia",
+      "hora_local": "2026-12-23 06:08:34",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-23 06:08:34",
+      "lat": 6.79665893579049,
+      "lon": -76.15214002071531,
+      "distancia_bogota": 326.7,
+      "tipo_magnitud": "MLr_1",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-23T08:00:17.363372-05:00",
       "alerta_enviada": false
     }
   }
