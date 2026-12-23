@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-22T21:10:38.941665-05:00",
+  "actualizado": "2026-12-22T21:20:35.992605-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3827,
+    "total_eventos": 3825,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,62 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026xapici": {
-      "id": "SGC2026xapici",
-      "magnitud": 3.0,
-      "profundidad": 18.0,
-      "latitud": 7.036717147805168,
-      "longitud": -76.31966992699284,
-      "distancia_km": 358.711968873666,
-      "lugar": "Dabeiba - Antioquia, Colombia",
-      "hora_local": "2026-11-22 21:18:15",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-22 21:18:15",
-      "lat": 7.0255,
-      "lon": -76.3295,
-      "distancia_bogota": 358.6,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-22T21:30:20.073445-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xapdtm": {
-      "id": "SGC2026xapdtm",
-      "magnitud": 2.0,
-      "profundidad": 94.0,
-      "latitud": 4.169666666666667,
-      "longitud": -76.78183333333334,
-      "distancia_km": 306.3742346240961,
-      "lugar": "El Litoral del San Juán (Docordó) - Chocó, Colombia",
-      "hora_local": "2026-11-22 21:13:15",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-22 21:13:15",
-      "lat": 4.169666666666667,
-      "lon": -76.78183333333334,
-      "distancia_bogota": 306.4,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T00:40:18.662732-05:00",
-      "alerta_enviada": false
     },
     "SGC2026xapmom": {
       "id": "SGC2026xapmom",
