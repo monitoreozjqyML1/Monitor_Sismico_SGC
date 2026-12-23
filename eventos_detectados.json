@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-23T06:50:35.139270-05:00",
+  "actualizado": "2026-12-23T07:00:38.745024-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3792,
+    "total_eventos": 3791,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026xbiktt": {
-      "id": "SGC2026xbiktt",
-      "magnitud": 1.5,
-      "profundidad": 16.0,
-      "latitud": 3.472857348292113,
-      "longitud": -74.28902857321033,
-      "distancia_km": 139.76161816624958,
-      "lugar": "Uribe - Meta, Colombia",
-      "hora_local": "2026-11-23 06:54:38",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 06:54:38",
-      "lat": 3.472857348292113,
-      "lon": -74.28902857321033,
-      "distancia_bogota": 139.8,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T08:50:21.642493-05:00",
-      "alerta_enviada": false
     },
     "SGC2026xbrucf": {
       "id": "SGC2026xbrucf",
