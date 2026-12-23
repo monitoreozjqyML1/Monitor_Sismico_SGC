@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-22T21:30:52.011510-05:00",
+  "actualizado": "2026-12-22T21:40:38.561141-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3823,
+    "total_eventos": 3821,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,62 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026xapwbg": {
-      "id": "SGC2026xapwbg",
-      "magnitud": 1.7,
-      "profundidad": 95.0,
-      "latitud": 4.542,
-      "longitud": -76.5785,
-      "distancia_km": 278.42551846672177,
-      "lugar": "Sipí - Chocó, Colombia",
-      "hora_local": "2026-11-22 21:34:29",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-22 21:34:29",
-      "lat": 4.542,
-      "lon": -76.5785,
-      "distancia_bogota": 278.4,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T01:00:15.503641-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xapxbp": {
-      "id": "SGC2026xapxbp",
-      "magnitud": 2.0,
-      "profundidad": 100.0,
-      "latitud": 6.901833333333333,
-      "longitud": -76.01516666666667,
-      "distancia_km": 324.87465467559485,
-      "lugar": "Cañasgordas - Antioquia, Colombia",
-      "hora_local": "2026-11-22 21:35:40",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-22 21:35:40",
-      "lat": 6.901833333333333,
-      "lon": -76.01516666666667,
-      "distancia_bogota": 324.9,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T01:00:15.503641-05:00",
-      "alerta_enviada": false
     },
     "SGC2026xaqmxn": {
       "id": "SGC2026xaqmxn",
