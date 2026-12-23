@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T05:50:36.668819-05:00",
+  "actualizado": "2026-12-23T06:00:34.389818-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3794,
@@ -3130,34 +3130,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-23T10:00:26.282268-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xbglqw": {
-      "id": "SGC2026xbglqw",
-      "magnitud": 0.9,
-      "profundidad": 8.0,
-      "latitud": 3.8387610547109614,
-      "longitud": -75.59715993829295,
-      "distancia_km": 194.94469267309591,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-23 05:55:21",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 05:55:21",
-      "lat": 3.8387610547109614,
-      "lon": -75.59715993829295,
-      "distancia_bogota": 194.9,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T10:10:19.533342-05:00",
       "alerta_enviada": false
     },
     "SGC2026xbrucf": {
@@ -107181,10 +107153,10 @@
     "SGC2026zdquku": {
       "id": "SGC2026zdquku",
       "magnitud": 2.5,
-      "profundidad": 134.0,
-      "latitud": 6.698309095625886,
-      "longitud": -73.13376887922509,
-      "distancia_km": 244.15005771714888,
+      "profundidad": 137.0,
+      "latitud": 6.702539196278127,
+      "longitud": -73.12949105015225,
+      "distancia_km": 244.7769653176848,
       "lugar": "Jordán - Santander, Colombia",
       "hora_local": "2026-12-22 21:08:57",
       "candidato_acelerografico": false,
@@ -107596,6 +107568,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-23T05:40:20.268702-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zehzar": {
+      "id": "SGC2026zehzar",
+      "magnitud": 2.9,
+      "profundidad": 143.0,
+      "latitud": 6.822,
+      "longitud": -73.1325,
+      "distancia_km": 256.7171456583258,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-12-23 05:47:12",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-23 05:47:12",
+      "lat": 6.822,
+      "lon": -73.1325,
+      "distancia_bogota": 256.7,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-23T06:00:20.016735-05:00",
       "alerta_enviada": false
     }
   }
