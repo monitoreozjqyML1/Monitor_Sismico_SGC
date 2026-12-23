@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-23T11:30:36.287298-05:00",
+  "actualizado": "2026-12-23T11:40:34.218657-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3819,
+    "total_eventos": 3818,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2936,34 +2936,6 @@
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
     },
-    "SGC2026xbrucf": {
-      "id": "SGC2026xbrucf",
-      "magnitud": 3.0,
-      "profundidad": 20.0,
-      "latitud": 7.030371996826807,
-      "longitud": -76.3260474770975,
-      "distancia_km": 358.6945833498276,
-      "lugar": "Dabeiba - Antioquia, Colombia",
-      "hora_local": "2026-11-23 11:36:47",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 11:36:47",
-      "lat": 7.04940744976189,
-      "lon": -76.33474816852323,
-      "distancia_bogota": 360.9,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T11:50:16.224129-05:00",
-      "alerta_enviada": false
-    },
     "SGC2026xbtogn": {
       "id": "SGC2026xbtogn",
       "magnitud": 2.6,
@@ -3018,34 +2990,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-23T13:20:16.960831-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xbrqbp": {
-      "id": "SGC2026xbrqbp",
-      "magnitud": 2.4,
-      "profundidad": 18.0,
-      "latitud": 6.92038937986854,
-      "longitud": -76.23750730127007,
-      "distancia_km": 343.1160361354313,
-      "lugar": "Dabeiba - Antioquia, Colombia",
-      "hora_local": "2026-11-23 11:32:20",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 11:32:20",
-      "lat": 6.92038937986854,
-      "lon": -76.23750730127007,
-      "distancia_bogota": 343.1,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T15:40:23.439039-05:00",
       "alerta_enviada": false
     },
     "SGC2026xcbnnh": {
@@ -3270,34 +3214,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-23T18:50:17.029634-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xbrrzm": {
-      "id": "SGC2026xbrrzm",
-      "magnitud": 1.8,
-      "profundidad": 0.0,
-      "latitud": 6.8445,
-      "longitud": -76.24433333333333,
-      "distancia_km": 337.674617843965,
-      "lugar": "Frontino - Antioquia, Colombia",
-      "hora_local": "2026-11-23 11:34:35",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 11:34:35",
-      "lat": 6.8445,
-      "lon": -76.24433333333333,
-      "distancia_bogota": 337.7,
-      "tipo_magnitud": "MLr_1",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T19:10:12.476115-05:00",
       "alerta_enviada": false
     },
     "SGC2026xbyxio": {
@@ -108216,13 +108132,13 @@
     },
     "SGC2026zedswb": {
       "id": "SGC2026zedswb",
-      "magnitud": 2.0,
-      "profundidad": 42.0,
-      "latitud": 4.358005909773545,
-      "longitud": -76.69952585962695,
-      "distancia_km": 293.87439363413546,
+      "magnitud": 1.9,
+      "profundidad": 41.0,
+      "latitud": 4.344258082653762,
+      "longitud": -76.71117878953645,
+      "distancia_km": 295.3644542721024,
       "lugar": "El Litoral del San Juán (Docordó) - Chocó, Colombia",
-      "hora_local": "2026-12-23 03:39:15",
+      "hora_local": "2026-12-23 03:39:16",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -108231,7 +108147,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-23 03:39:15",
+      "fecha_local": "2026-12-23 03:39:16",
       "lat": 4.358005909773545,
       "lon": -76.69952585962695,
       "distancia_bogota": 293.9,
@@ -108296,6 +108212,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-23T11:30:21.774055-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026yqnhve": {
+      "id": "SGC2026yqnhve",
+      "magnitud": 2.5,
+      "profundidad": 145.0,
+      "latitud": 6.775666666666667,
+      "longitud": -73.0745,
+      "distancia_km": 254.73050764768726,
+      "lugar": "Los Santos - Santander, Colombia",
+      "hora_local": "2026-12-15 17:25:36",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-15 17:25:36",
+      "lat": 6.775666666666667,
+      "lon": -73.0745,
+      "distancia_bogota": 254.7,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-23T11:40:19.779162-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zeecip": {
+      "id": "SGC2026zeecip",
+      "magnitud": 1.7,
+      "profundidad": 155.0,
+      "latitud": 6.718833333333333,
+      "longitud": -73.08566666666667,
+      "distancia_km": 248.5074743473906,
+      "lugar": "Jordán - Santander, Colombia",
+      "hora_local": "2026-12-23 03:50:20",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-23 03:50:20",
+      "lat": 6.718833333333333,
+      "lon": -73.08566666666667,
+      "distancia_bogota": 248.5,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-23T11:40:19.779162-05:00",
       "alerta_enviada": false
     }
   }
