@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-23T05:10:37.891927-05:00",
+  "actualizado": "2026-12-23T05:20:33.221647-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3796,
+    "total_eventos": 3795,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3214,34 +3214,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-23T10:20:20.244339-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xbffkp": {
-      "id": "SGC2026xbffkp",
-      "magnitud": 0.9,
-      "profundidad": 11.0,
-      "latitud": 3.8297720908249495,
-      "longitud": -75.63386871172762,
-      "distancia_km": 198.977108460036,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-23 05:17:55",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 05:17:55",
-      "lat": 3.8297720908249495,
-      "lon": -75.63386871172762,
-      "distancia_bogota": 199.0,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T10:40:19.166495-05:00",
       "alerta_enviada": false
     },
     "SGC2026xbrucf": {
@@ -107208,11 +107180,11 @@
     },
     "SGC2026zdopaz": {
       "id": "SGC2026zdopaz",
-      "magnitud": 2.5,
-      "profundidad": 135.0,
-      "latitud": 6.696194045299766,
-      "longitud": -73.1166525647442,
-      "distancia_km": 244.74924081239413,
+      "magnitud": 2.6,
+      "profundidad": 136.0,
+      "latitud": 6.702539196278127,
+      "longitud": -73.10809610354785,
+      "distancia_km": 245.79480714771523,
       "lugar": "Jordán - Santander, Colombia",
       "hora_local": "2026-12-22 20:02:20",
       "candidato_acelerografico": false,
