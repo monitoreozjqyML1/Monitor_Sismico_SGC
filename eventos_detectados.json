@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-23T14:30:53.694742-05:00",
+  "actualizado": "2026-12-23T14:40:37.496361-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3838,
+    "total_eventos": 3836,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2964,34 +2964,6 @@
       "fecha_deteccion": "2026-11-23T16:50:25.220817-05:00",
       "alerta_enviada": false
     },
-    "SGC2026xbxntt": {
-      "id": "SGC2026xbxntt",
-      "magnitud": 2.2,
-      "profundidad": 14.0,
-      "latitud": 3.8424623927816723,
-      "longitud": -75.65094510509017,
-      "distancia_km": 199.94064554444776,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-23 14:30:41",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 14:30:41",
-      "lat": 3.8424623927816723,
-      "lon": -75.65094510509017,
-      "distancia_bogota": 199.9,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T17:00:25.672487-05:00",
-      "alerta_enviada": false
-    },
     "SGC2026xcbuaa": {
       "id": "SGC2026xcbuaa",
       "magnitud": 1.5,
@@ -3270,34 +3242,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-23T20:10:16.427465-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xbxqyp": {
-      "id": "SGC2026xbxqyp",
-      "magnitud": 1.9,
-      "profundidad": 131.0,
-      "latitud": 6.722632174376272,
-      "longitud": -73.13698493533781,
-      "distancia_km": 246.45009719974658,
-      "lugar": "Jordán - Santander, Colombia",
-      "hora_local": "2026-11-23 14:34:25",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 14:34:25",
-      "lat": 6.722632174376272,
-      "lon": -73.13698493533781,
-      "distancia_bogota": 246.5,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T20:40:16.418404-05:00",
       "alerta_enviada": false
     },
     "SGC2026xbyjdb": {
