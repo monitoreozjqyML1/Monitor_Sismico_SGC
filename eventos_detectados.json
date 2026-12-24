@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T07:30:34.774031-05:00",
+  "actualizado": "2026-12-24T07:40:36.901251-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3816,
@@ -108132,11 +108132,11 @@
     },
     "SGC2026zgafxe": {
       "id": "SGC2026zgafxe",
-      "magnitud": 2.3,
-      "profundidad": 95.0,
-      "latitud": 8.288666666666666,
-      "longitud": -73.64883333333333,
-      "distancia_km": 400.5564455135863,
+      "magnitud": 2.4,
+      "profundidad": 98.0,
+      "latitud": 8.294833333333333,
+      "longitud": -73.60833333333333,
+      "distancia_km": 401.7832957260512,
       "lugar": "Aguachica - Cesar, Colombia",
       "hora_local": "2026-12-24 04:02:44",
       "candidato_acelerografico": false,
