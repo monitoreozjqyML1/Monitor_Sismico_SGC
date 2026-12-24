@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-23T21:40:45.791949-05:00",
+  "actualizado": "2026-12-23T21:50:38.395650-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3840,
+    "total_eventos": 3839,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026xclwpd": {
-      "id": "SGC2026xclwpd",
-      "magnitud": 1.5,
-      "profundidad": 36.0,
-      "latitud": 3.4655,
-      "longitud": -74.19766666666666,
-      "distancia_km": 139.1917320057478,
-      "lugar": "Mesetas - Meta, Colombia",
-      "hora_local": "2026-11-23 21:43:01",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 21:43:01",
-      "lat": 3.4655,
-      "lon": -74.19766666666666,
-      "distancia_bogota": 139.2,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-24T00:00:26.263088-05:00",
-      "alerta_enviada": false
     },
     "SGC2026xcnuux": {
       "id": "SGC2026xcnuux",
