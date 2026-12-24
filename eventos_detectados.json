@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-23T23:50:29.568471-05:00",
+  "actualizado": "2026-12-24T00:00:36.362934-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3847,
+    "total_eventos": 3849,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -109080,6 +109080,62 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-23T23:50:14.686297-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zfokbw": {
+      "id": "SGC2026zfokbw",
+      "magnitud": 1.7,
+      "profundidad": 138.0,
+      "latitud": 5.370333333333333,
+      "longitud": -73.71316666666667,
+      "distancia_km": 83.40046181921794,
+      "lugar": "Guachetá - Cundinamarca, Colombia",
+      "hora_local": "2026-12-23 22:05:31",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-23 22:05:31",
+      "lat": 5.370333333333333,
+      "lon": -73.71316666666667,
+      "distancia_bogota": 83.4,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-24T00:00:19.783508-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zfolqi": {
+      "id": "SGC2026zfolqi",
+      "magnitud": 1.6,
+      "profundidad": 13.0,
+      "latitud": 5.501190611041679,
+      "longitud": -72.62541091275719,
+      "distancia_km": 182.7355215436647,
+      "lugar": "Labranzagrande - Boyacá, Colombia",
+      "hora_local": "2026-12-23 22:07:18",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-23 22:07:18",
+      "lat": 5.501190611041679,
+      "lon": -72.62541091275719,
+      "distancia_bogota": 182.7,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-24T00:00:19.783508-05:00",
       "alerta_enviada": false
     }
   }
