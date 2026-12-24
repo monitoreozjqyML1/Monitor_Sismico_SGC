@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-24T08:00:35.664277-05:00",
+  "actualizado": "2026-12-24T08:10:32.220539-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3815,
+    "total_eventos": 3814,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -7162,34 +7162,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-26T16:50:14.906314-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xdgjvn": {
-      "id": "SGC2026xdgjvn",
-      "magnitud": 1.9,
-      "profundidad": 144.0,
-      "latitud": 6.774833333333333,
-      "longitud": -73.16416666666667,
-      "distancia_km": 250.50728202853767,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-11-24 08:02:11",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-24 08:02:11",
-      "lat": 6.774833333333333,
-      "lon": -73.16416666666667,
-      "distancia_bogota": 250.5,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-12-02T11:20:16.102018-05:00",
       "alerta_enviada": false
     },
     "SGC2026xdgzjm": {
@@ -107909,10 +107881,10 @@
     "SGC2026zfufjr": {
       "id": "SGC2026zfufjr",
       "magnitud": 2.8,
-      "profundidad": 126.0,
-      "latitud": 6.589666666666667,
-      "longitud": -73.46466666666667,
-      "distancia_km": 219.44462281823883,
+      "profundidad": 125.0,
+      "latitud": 6.577,
+      "longitud": -73.47866666666667,
+      "distancia_km": 217.63211206770197,
       "lugar": "El Carmen - Santander, Colombia",
       "hora_local": "2026-12-24 01:01:06",
       "candidato_acelerografico": false,
