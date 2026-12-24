@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-24T07:50:34.839843-05:00",
+  "actualizado": "2026-12-24T08:00:35.664277-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3816,
+    "total_eventos": 3815,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -7162,34 +7162,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-26T16:50:14.906314-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xdgapb": {
-      "id": "SGC2026xdgapb",
-      "magnitud": 1.8,
-      "profundidad": 23.0,
-      "latitud": 2.0193333333333334,
-      "longitud": -75.8905,
-      "distancia_km": 360.99226072894436,
-      "lugar": "Elías - Huila, Colombia",
-      "hora_local": "2026-11-24 07:51:27",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-24 07:51:27",
-      "lat": 2.0193333333333334,
-      "lon": -75.8905,
-      "distancia_bogota": 361.0,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-26T17:20:18.308214-05:00",
       "alerta_enviada": false
     },
     "SGC2026xdgjvn": {
@@ -16966,7 +16938,7 @@
     },
     "SGC2026xmyuke": {
       "id": "SGC2026xmyuke",
-      "magnitud": 3.7,
+      "magnitud": 3.4,
       "profundidad": 12.0,
       "latitud": 3.821311889520467,
       "longitud": -75.65833318539313,
