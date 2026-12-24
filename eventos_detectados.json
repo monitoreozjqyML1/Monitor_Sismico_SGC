@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T20:20:37.675348-05:00",
+  "actualizado": "2026-12-23T20:30:38.919983-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3842,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026xcjefr": {
-      "id": "SGC2026xcjefr",
-      "magnitud": 1.3,
-      "profundidad": 126.0,
-      "latitud": 6.013666666666666,
-      "longitud": -73.73416666666667,
-      "distancia_km": 149.6031355517759,
-      "lugar": "Bolivar - Santander, Colombia",
-      "hora_local": "2026-11-23 20:21:42",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 20:21:42",
-      "lat": 6.013666666666666,
-      "lon": -73.73416666666667,
-      "distancia_bogota": 149.6,
-      "tipo_magnitud": "MLr_vmm",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T22:10:14.759036-05:00",
-      "alerta_enviada": false
     },
     "SGC2026xcjpxl": {
       "id": "SGC2026xcjpxl",
@@ -108216,13 +108188,13 @@
     },
     "SGC2026zeteir": {
       "id": "SGC2026zeteir",
-      "magnitud": 1.7,
-      "profundidad": 14.0,
-      "latitud": 3.7234908119373933,
-      "longitud": -74.09454610318727,
-      "distancia_km": 109.83421984110521,
-      "lugar": "Lejanías - Meta, Colombia",
-      "hora_local": "2026-12-23 11:25:13",
+      "magnitud": 1.6,
+      "profundidad": 7.0,
+      "latitud": 3.7571666666666665,
+      "longitud": -74.05733333333333,
+      "distancia_km": 106.07406725250623,
+      "lugar": "Cubarral - Meta, Colombia",
+      "hora_local": "2026-12-23 11:25:15",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -108231,7 +108203,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-23 11:25:13",
+      "fecha_local": "2026-12-23 11:25:15",
       "lat": 3.7234908119373933,
       "lon": -74.09454610318727,
       "distancia_bogota": 109.8,
@@ -108244,11 +108216,11 @@
     },
     "SGC2026zetgft": {
       "id": "SGC2026zetgft",
-      "magnitud": 1.7,
+      "magnitud": 1.5,
       "profundidad": 16.0,
-      "latitud": 3.777424595253467,
-      "longitud": -74.06373591512144,
-      "distancia_km": 103.81299187536321,
+      "latitud": 3.754159041666141,
+      "longitud": -74.06157804336692,
+      "distancia_km": 106.40225770868005,
       "lugar": "Cubarral - Meta, Colombia",
       "hora_local": "2026-12-23 11:27:24",
       "candidato_acelerografico": false,
@@ -108940,6 +108912,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-23T20:10:19.921508-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zffwyy": {
+      "id": "SGC2026zffwyy",
+      "magnitud": 2.0,
+      "profundidad": 141.0,
+      "latitud": 6.829666666666666,
+      "longitud": -73.19633333333333,
+      "distancia_km": 254.72797949530946,
+      "lugar": "Zapatoca - Santander, Colombia",
+      "hora_local": "2026-12-23 17:48:56",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-23 17:48:56",
+      "lat": 6.829666666666666,
+      "lon": -73.19633333333333,
+      "distancia_bogota": 254.7,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-23T20:30:22.671118-05:00",
       "alerta_enviada": false
     }
   }
