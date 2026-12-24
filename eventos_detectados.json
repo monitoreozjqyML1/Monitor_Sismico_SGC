@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T19:30:37.674955-05:00",
+  "actualizado": "2026-12-23T19:40:34.709935-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3840,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026xchngj": {
-      "id": "SGC2026xchngj",
-      "magnitud": 1.4,
-      "profundidad": 12.0,
-      "latitud": 3.803333961748442,
-      "longitud": -75.66573107213576,
-      "distancia_km": 203.50397311384566,
-      "lugar": "Chaparral - Tolima, Colombia",
-      "hora_local": "2026-11-23 19:31:50",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 19:31:50",
-      "lat": 3.803333961748442,
-      "lon": -75.66573107213576,
-      "distancia_bogota": 203.5,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T21:50:15.490238-05:00",
-      "alerta_enviada": false
     },
     "SGC2026xciscs": {
       "id": "SGC2026xciscs",
@@ -107208,13 +107180,13 @@
     },
     "SGC2026zesqwa": {
       "id": "SGC2026zesqwa",
-      "magnitud": 1.8,
-      "profundidad": 100.0,
-      "latitud": 8.257166666666667,
-      "longitud": -75.52766666666666,
-      "distancia_km": 425.83822649485927,
-      "lugar": "Buenavista - Córdoba, Colombia",
-      "hora_local": "2026-12-23 11:08:46",
+      "magnitud": 3.0,
+      "profundidad": 14.0,
+      "latitud": 3.8287145656618886,
+      "longitud": -75.64983764750954,
+      "distancia_km": 200.5777130770274,
+      "lugar": "Chaparral - Tolima, Colombia",
+      "hora_local": "2026-12-23 11:09:34",
       "candidato_acelerografico": false,
       "acelerografia_bogota": {
         "estado": "PENDIENTE",
@@ -107223,7 +107195,7 @@
         "estacion_critica": null,
         "componente_critica": null
       },
-      "fecha_local": "2026-12-23 11:08:46",
+      "fecha_local": "2026-12-23 11:09:34",
       "lat": 3.8234269398465877,
       "lon": -75.64982129318597,
       "distancia_bogota": 200.9,
@@ -108884,6 +108856,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-23T19:30:22.348120-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zfclta": {
+      "id": "SGC2026zfclta",
+      "magnitud": 1.7,
+      "profundidad": 5.0,
+      "latitud": 7.157333333333334,
+      "longitud": -73.37133333333334,
+      "distancia_km": 282.844039974201,
+      "lugar": "Lebrija - Santander, Colombia",
+      "hora_local": "2026-12-23 16:05:23",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-23 16:05:23",
+      "lat": 7.157333333333334,
+      "lon": -73.37133333333334,
+      "distancia_bogota": 282.8,
+      "tipo_magnitud": "MLr_3",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-23T19:40:19.788354-05:00",
       "alerta_enviada": false
     }
   }
