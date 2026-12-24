@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-23T20:10:35.705553-05:00",
+  "actualizado": "2026-12-23T20:15:26.990076-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3843,
+    "total_eventos": 3842,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026xciybx": {
-      "id": "SGC2026xciybx",
-      "magnitud": 1.5,
-      "profundidad": 112.0,
-      "latitud": 6.251833333333333,
-      "longitud": -73.86583333333333,
-      "distancia_km": 172.84722802725432,
-      "lugar": "Landázuri - Santander, Colombia",
-      "hora_local": "2026-11-23 20:14:34",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-23 20:14:34",
-      "lat": 6.251833333333333,
-      "lon": -73.6275,
-      "distancia_bogota": 178.3,
-      "tipo_magnitud": "MLr_vmm",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-23T22:00:14.890738-05:00",
-      "alerta_enviada": false
     },
     "SGC2026xcjefr": {
       "id": "SGC2026xcjefr",
