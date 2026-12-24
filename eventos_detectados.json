@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T01:20:50.992334-05:00",
+  "actualizado": "2026-12-24T01:30:35.181429-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
     "total_eventos": 3847,
@@ -3746,34 +3746,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-24T13:40:17.450739-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xctgtn": {
-      "id": "SGC2026xctgtn",
-      "magnitud": 1.3,
-      "profundidad": -1.0,
-      "latitud": 5.205333333333333,
-      "longitud": -73.2175,
-      "distancia_km": 109.4717501938947,
-      "lugar": "Miraflores - Boyacá, Colombia",
-      "hora_local": "2026-11-24 01:26:23",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-24 01:26:23",
-      "lat": 5.205333333333333,
-      "lon": -73.2175,
-      "distancia_bogota": 109.5,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-24T13:50:17.206419-05:00",
       "alerta_enviada": false
     },
     "SGC2026xdljox": {
@@ -109080,6 +109052,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-24T01:20:34.127419-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zfrprk": {
+      "id": "SGC2026zfrprk",
+      "magnitud": 1.3,
+      "profundidad": 0.0,
+      "latitud": 6.429833333333334,
+      "longitud": -73.84283333333333,
+      "distancia_km": 192.80225356418657,
+      "lugar": "Cimitarra - Santander, Colombia",
+      "hora_local": "2026-12-23 23:42:31",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-23 23:42:31",
+      "lat": 6.429833333333334,
+      "lon": -73.84283333333333,
+      "distancia_bogota": 192.8,
+      "tipo_magnitud": "MLr_vmm",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-24T01:30:20.018669-05:00",
       "alerta_enviada": false
     }
   }
