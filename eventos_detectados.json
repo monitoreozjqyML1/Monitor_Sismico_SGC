@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-24T00:20:35.954689-05:00",
+  "actualizado": "2026-12-24T00:30:35.787129-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3848,
+    "total_eventos": 3847,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -3244,34 +3244,6 @@
       "fecha_deteccion": "2026-11-24T10:20:15.809958-05:00",
       "alerta_enviada": false
     },
-    "SGC2026xcrfya": {
-      "id": "SGC2026xcrfya",
-      "magnitud": 1.1,
-      "profundidad": 13.0,
-      "latitud": 3.8641416586244075,
-      "longitud": -75.54186483245964,
-      "distancia_km": 188.22062750021797,
-      "lugar": "San Antonio - Tolima, Colombia",
-      "hora_local": "2026-11-24 00:25:04",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-24 00:25:04",
-      "lat": 3.8641416586244075,
-      "lon": -75.54186483245964,
-      "distancia_bogota": 188.2,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-24T10:30:19.120067-05:00",
-      "alerta_enviada": false
-    },
     "SGC2026xcvejw": {
       "id": "SGC2026xcvejw",
       "magnitud": 1.9,
@@ -3410,34 +3382,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-24T10:50:15.391486-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xcrkhg": {
-      "id": "SGC2026xcrkhg",
-      "magnitud": 1.7,
-      "profundidad": 147.0,
-      "latitud": 6.812333333333333,
-      "longitud": -73.32816666666666,
-      "distancia_km": 247.72766124675752,
-      "lugar": "Zapatoca - Santander, Colombia",
-      "hora_local": "2026-11-24 00:30:08",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-24 00:30:08",
-      "lat": 6.812333333333333,
-      "lon": -73.32816666666666,
-      "distancia_bogota": 247.7,
-      "tipo_magnitud": "MLr_2",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-24T11:00:20.042679-05:00",
       "alerta_enviada": false
     },
     "SGC2026xcwomx": {
@@ -109108,6 +109052,34 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-12-24T00:20:20.471647-05:00",
+      "alerta_enviada": false
+    },
+    "SGC2026zfsrcx": {
+      "id": "SGC2026zfsrcx",
+      "magnitud": 2.1,
+      "profundidad": 126.0,
+      "latitud": 3.904,
+      "longitud": -76.21583333333334,
+      "distancia_km": 254.0709467620472,
+      "lugar": "Buga - Valle del Cauca, Colombia",
+      "hora_local": "2026-12-24 00:14:23",
+      "candidato_acelerografico": false,
+      "acelerografia_bogota": {
+        "estado": "PENDIENTE",
+        "estaciones": [],
+        "pga_maximo_cm_s2": null,
+        "estacion_critica": null,
+        "componente_critica": null
+      },
+      "fecha_local": "2026-12-24 00:14:23",
+      "lat": 3.904,
+      "lon": -76.21583333333334,
+      "distancia_bogota": 254.1,
+      "tipo_magnitud": "MLr_2",
+      "agencia": "SGC",
+      "alertas": [],
+      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
+      "fecha_deteccion": "2026-12-24T00:30:20.414643-05:00",
       "alerta_enviada": false
     }
   }
