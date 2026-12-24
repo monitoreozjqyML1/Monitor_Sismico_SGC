@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-24T05:30:35.567379-05:00",
+  "actualizado": "2026-12-24T05:40:45.282167-05:00",
   "periodo_retencion_dias": 30,
   "resumen": {
-    "total_eventos": 3824,
+    "total_eventos": 3822,
     "eventos_m4_o_mayores": 58,
     "candidatos_acelerograficos": 58,
     "alertas_telegram": 48,
@@ -2935,34 +2935,6 @@
       "fecha_deteccion": "2026-11-13T15:10:17.960362-05:00",
       "alerta_enviada": true,
       "reporte_pga_actualizado_enviado": true
-    },
-    "SGC2026xdbkuh": {
-      "id": "SGC2026xdbkuh",
-      "magnitud": 1.5,
-      "profundidad": 144.0,
-      "latitud": 6.777,
-      "longitud": -73.1685,
-      "distancia_km": 250.53625793095483,
-      "lugar": "Los Santos - Santander, Colombia",
-      "hora_local": "2026-11-24 05:32:26",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-24 05:32:26",
-      "lat": 6.777,
-      "lon": -73.1685,
-      "distancia_bogota": 250.5,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-11-24T12:20:21.911766-05:00",
-      "alerta_enviada": false
     },
     "SGC2026xdcpyf": {
       "id": "SGC2026xdcpyf",
@@ -7470,34 +7442,6 @@
       "alertas": [],
       "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
       "fecha_deteccion": "2026-11-26T17:20:18.308214-05:00",
-      "alerta_enviada": false
-    },
-    "SGC2026xdbmkg": {
-      "id": "SGC2026xdbmkg",
-      "magnitud": 1.7,
-      "profundidad": 138.0,
-      "latitud": 6.753166666666667,
-      "longitud": -73.05666666666667,
-      "distancia_km": 253.34763600885526,
-      "lugar": "Aratoca - Santander, Colombia",
-      "hora_local": "2026-11-24 05:34:18",
-      "candidato_acelerografico": false,
-      "acelerografia_bogota": {
-        "estado": "PENDIENTE",
-        "estaciones": [],
-        "pga_maximo_cm_s2": null,
-        "estacion_critica": null,
-        "componente_critica": null
-      },
-      "fecha_local": "2026-11-24 05:34:18",
-      "lat": 6.753166666666667,
-      "lon": -73.05666666666667,
-      "distancia_bogota": 253.3,
-      "tipo_magnitud": "MLr_3",
-      "agencia": "SGC",
-      "alertas": [],
-      "categoria": "SISMO SIN CRITERIO DE MAGNITUD",
-      "fecha_deteccion": "2026-12-02T11:20:16.102018-05:00",
       "alerta_enviada": false
     },
     "SGC2026xdgjvn": {
